@@ -11,4 +11,4 @@
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
 
 ## Sion
-- His W Passive when minion is killed by him instead granting him **`2` Health** on any level gives **`10` Health**
+- His W Passive when minion is killed by him instead granting him **`2` Health** on any level gives **`10` Health** , and on champion kill gives instead of **`10` Health** -> **`30` Health**
