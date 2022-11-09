@@ -1,9 +1,9 @@
-- Ezreal -> **Q , W , E , R**
-- Taric -> **Q , W , R**
-- Lulu -> **W , R**
-- Katarina -> **Q , W , E , R**
-- Yasuo -> **Q , W , E , R**
-- Sion -> **Passive , W**
-- Akali -> **Q , E , R**
+- Ezreal -> **Q , W , E , R** - Not Reccomended
+- Taric -> **Q , W , R** - Not Reccomended
+- Lulu -> **W , R** - Not Reccomended
+- Katarina -> **Q , W , E , R** - Reccomended
+- Yasuo -> **Q , W , E , R** - Reccomended
+- Sion -> **Passive , W** - Optional , Strong
+- Akali -> **Q , E , R**  - Reccomended
 - Lucian -> **Q , W , E**
 - Zed -> 
