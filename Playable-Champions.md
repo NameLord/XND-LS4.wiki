@@ -1,0 +1,8 @@
+- Ezreal
+- Taric
+- Lulu
+- Katarina
+- Yasuo
+- Akali
+- Lucian
+- Zed
