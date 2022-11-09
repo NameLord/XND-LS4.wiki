@@ -1,8 +1,9 @@
-- Ezreal -> **Q W E R**
-- Taric -> **Q W R**
-- Lulu -> **W R**
-- Katarina -> **Q W E R**
-- Yasuo -> **Q W E R**
-- Akali -> **Q E R**
-- Lucian -> **Q W E**
+- Ezreal -> **Q , W , E , R**
+- Taric -> **Q , W , R**
+- Lulu -> **W , R**
+- Katarina -> **Q , W , E , R**
+- Yasuo -> **Q , W , E , R**
+- Sion -> **Passive , W**
+- Akali -> **Q , E , R**
+- Lucian -> **Q , W , E**
 - Zed -> 
