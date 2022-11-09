@@ -9,3 +9,6 @@
 
 ## Katarina
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
+
+## Sion
+- His W Passive when minion is killed by him instead granting him 2 health on any level gives 10
