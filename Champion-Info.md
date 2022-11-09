@@ -12,3 +12,4 @@
 
 ## Sion
 - His W Passive when minion is killed by him instead granting him **`2` Health** on any level gives **`10` Health** , and on champion kill gives instead of **`10` Health** -> **`30` Health**
+- When hes in Death Passive on any spell casted gives movement speed duration from **`1.5` Seconds** to **`3.5` Seconds**
