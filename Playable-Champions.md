@@ -3,7 +3,7 @@
 - Lulu -> **W , R** - Not Reccomended
 - Katarina -> **Q , W , E , R** - Reccomended
 - Yasuo -> **Q , W , E , R** - Reccomended
-- Sion -> **Passive , W** - Optional , Strong
+- Sion -> **W** - Optional , Strong
 - Akali -> **Q , E , R**  - Reccomended
 - Lucian -> **Q , W , E**
 - Zed -> 
