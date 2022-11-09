@@ -12,4 +12,4 @@
 
 ## Sion
 - His W Passive when minion is killed by him instead granting him **`2` Max Health** on any level gives **`10` Max Health** , and on champion kill gives instead of **`10` Max Health** -> **`30` Max Health**
-- His W Active Gives instead of shield -> **`30%` Movement Speed** for **`3.5` Seconds** And Gives **`200` Health**
+- His W Active Gives instead of shield -> **`30%+0.0005% Max Health` Movement Speed** for **`3.5` Seconds** And Gives **`200` Health**
