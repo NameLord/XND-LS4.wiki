@@ -5,3 +5,4 @@
 ## Lulu
 - Her Q and E Doesn't work.
 - Her W won't Debuff enemies, But buffed her movement speed from **30% to 40%+0.005% Ap Ratio**
+- Her W Duration increased from 2.5 + 0.5 Per level -> 3.5 + 0.5 Per level
