@@ -13,4 +13,4 @@
 ## Sion
 - His W Passive now stacks 2 Ap Permanently on minion , jungle camp kill
 - His W Passive when minion is killed by him instead granting him **`2` Max Health** on any level gives **`10` Max Health** , and on champion kill gives instead of **`10` Max Health** -> **`30` Max Health**
-- His W Active Gives instead of shield -> **`30%+0.00005% Max Health` Movement Speed** for **`3.5` Seconds** And Gives **`200+50% Ad Ratio` Health**
+- His W Active Gives instead of shield -> **`30%+0.00005% Max Health` Movement Speed** for **`3.5` Seconds** And Gives **`25+5% Ad Ratio & 2% Ap Ratio` Health**
