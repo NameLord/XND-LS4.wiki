@@ -1,2 +1,2 @@
 ## Regeneration Potion
-- Now actually renews instead of continuation after using again
+- The Duration is increased from 15 to 25
