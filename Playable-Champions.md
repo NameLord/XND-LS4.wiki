@@ -2,8 +2,6 @@
 - Taric -> **Q , W , R** - Not Reccomended
 - Lulu -> **W , R** - Not Reccomended
 - Katarina -> **Q , W , E , R** - Reccomended
-- Yasuo -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
 - Akali -> **Q , E , R**  - Reccomended
 - Lucian -> **Q , W , E**
-- Zed -> 
