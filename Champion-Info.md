@@ -16,4 +16,4 @@
 - His W Active Gives instead of shield -> **`30%+0.00005% Max Health` Movement Speed** for **`3.5` Seconds** And Gives **`25+30% Ad Ratio & 45% Ap Ratio` Health**
 
 ## Yasuo
-- His Q Passive can stack **`0.09%`** Attack Speed** Permanently on each Champion Kill and `**4** Ad`
+- His Q Passive can stack **`0.09%`** Attack Speed** Permanently on each Champion Kill and **`4` AD**
