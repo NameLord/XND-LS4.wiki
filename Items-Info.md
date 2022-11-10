@@ -6,4 +6,4 @@
 - **`400` Health**
 - **`40` AR and MR**
 - **`20%` Cooldown Reduction**
-- On Self Activate grants **`200` extra AD & `50%` Attack Speed & 1.5% Size But slows your movement speed by 10$** for 5 seconds
+- On Self Activate grants **`200` extra AD & `50%` Attack Speed & 1.5% Size But slows your movement speed by 10$** for 20 seconds
