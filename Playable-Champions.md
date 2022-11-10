@@ -4,4 +4,3 @@
 - Katarina -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
 - Akali -> **Q , E , R**  - Reccomended
-- Lucian -> **Q , W , E**
