@@ -6,6 +6,7 @@
 - Her W Duration increased from **`2.5 + 0.5` Per level -> `3.5 + 0.5` Per level**
 
 ## Katarina
+- Having Ult unlocked you can permanently increase your AP by 5 permanently on minion,jungle camp any monster killed
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
 
 ## Sion
