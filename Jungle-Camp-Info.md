@@ -1,0 +1,1 @@
+- All Monsters gold drop are doubled.
