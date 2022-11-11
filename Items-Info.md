@@ -1,5 +1,8 @@
 ## Regeneration Potion
-- The Duration is increased from **`15` to `25`**
+- The Duration is increased from **`15` to `25` Seconds**
+
+## Mana Regeneration Potion
+- The Duration is increased from **`15` to `25` Seconds**
 
 ## Banner of Command
 - This item is semi-reworked item
