@@ -4,4 +4,4 @@
 
 ## Banner of Command
 - This item is semi-reworked item
-- On Self Activate grants **`2K` extra HP & `1.5%` Size** But slows your movement speed by`10%` for `20` seconds**
+- On Self Activate grants **`2K` extra HP & `1.5%` Size** But slows your movement speed by **`10%` for `20` seconds**
