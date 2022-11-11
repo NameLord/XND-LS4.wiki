@@ -13,4 +13,4 @@
 - His W Passive now stacks **`4` Ap Permanently on minion , jungle camp kill** and **`25` Ap on champion kill**
 - His W Passive when minion is killed by him instead granting him **`2` Max Health** on any level gives **`10` Max Health** , and on champion kill gives instead of **`10` Max Health** -> **`30` Max Health**
 - His W Active Gives instead of shield -> **`50+0.05% Max Health` Movement Speed** for **`3.5` Seconds** And Gives **`25+25% Ad Ratio & 60% Ap Ratio` Health** But after the buff end another buff will give a debuff
-- His W Debuff Slows him for 150 for 6 Seconds
+- His W Debuff Slows him for **`150` for `6` Seconds**
