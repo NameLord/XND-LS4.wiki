@@ -5,3 +5,12 @@
 - `Frozen Heart` For a lot of AR
 - `Banner of Command` Second item build since you can activate on yourself to gain powerful stats.
 - `Mercury's Treads` for more MR or `Ninja Tabi` for AR
+
+## Katarina Build
+- If you have a SION in enemy team build this
+- `Hextech Gunblade` for Healing and dmg
+- `Rylai's Crystal Scepter` for slow.
+- `Rabadon's Deathcap` for a lot of AP
+- `Lich Bane` for on-hit ap damage
+- `Liandry's Torment` for burn damage
+- `Ninja Tabi` for AR
