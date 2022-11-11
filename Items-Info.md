@@ -3,5 +3,9 @@
 - The Duration is increased from **`15` to `30` Seconds**
 
 ## Banner of Command
-- This item is semi-reworked item
+- This item is semi-reworked
 - On Self Activate grants **`2K` extra HP & `1.5%` Size** But slows your movement speed by **`10%` for `20` seconds**
+
+## Locket of the Iron Solari
+- This item is semi-reworked
+- On Activate gives **`500` Health** And **`35` Ar & Mr for `5` Seconds**
