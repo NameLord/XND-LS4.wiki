@@ -10,4 +10,4 @@
 
 ## OmhWrecker
 - This item is reworked entirely
-- On Self Activate grants **`125` AR and MR for 10 seconds** but decreases your **AD and AP by `30%`**
+- On Self Activate increases **`125` AR and MR** and decreases your **AD and AP by `30%`** for **`10` seconds**
