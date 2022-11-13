@@ -11,6 +11,6 @@
 - On Activate gives **`500` Health** And **`35` Ar & Mr for `5` Seconds** doesn't work for allies
 
 ## Ravenous Hydra
-- On-hit damage applies Ad for **`60%` of total attack damage** and **`25%` Ap of total abbility power**
-- Gives DeBuff on on-hit which slows target by **`2%` for `5` seconds**
-- Stacks to max 10 times. but it won't renew the duration of the slow
+- Activate , damage applies Ad for **`80%` of total attack damage**
+- On-hit , damage applies Ad for **`60%` of total attack damage** and **`25%` Ap of total abbility power**
+- Gives DeBuff on on-hit which slows target by **`25%` for `5` seconds**
