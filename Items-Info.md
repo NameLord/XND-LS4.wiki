@@ -24,6 +24,7 @@
 - On Activate gives **`500`+`35%` total Ap as Max Health** & Increase **`5`+`15%` of total Ap And `30%` of total Ad Ar & Mr for `8` Seconds** & increased movement speed by **`5%` for `2` Seconds** [doesn't work for allies].
 
 ## Ravenous Hydra
+- This item is Semi Buffed
 - Activate , damage applies Ad for **`80%` of total attack damage**
 - On-Hit , damage applies Ad for **`60%` of total attack damage** & **`25%` Ap of total abbility power**
 - Gives DeBuff on on-hit which slows target by **`25%` for `2` seconds**
