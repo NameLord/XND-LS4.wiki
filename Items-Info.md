@@ -3,7 +3,14 @@
 - The Duration is increased from **`15` to `30` Seconds**
 - The cost has been reduced from **`35` -> `15` Gold**
 
-# Rylai's Crystal Scepter
+## The Black Cleaver
+- Semi buffed
+- On-Hit grants debuff on enemy that decreases Ar for %Unknown Amount% for 3 Seconds
+- On-Hit Renews and grants another stack
+- Self-Buff gives 15% Movement Speed for 5 Seconds
+- Max Stacks 5
+
+## Rylai's Crystal Scepter
 - Semi buffed
 - On-Hit Slows the target by **`25%`** and decreases Ar and Mr by **`15` for `2` Seconds**
 
