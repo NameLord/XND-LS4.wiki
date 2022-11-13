@@ -1,10 +1,6 @@
 ## Vayne
 - Her W Doesn't do Damage based on Percent of max hp instead she does **`40` True Damage and increments `55` per abbility level**
 
-## Lulu
-- Her W won't Debuff enemies, But buffed her movement speed from **`30%+0.001%` Ap Ratio to `40%+0.005%` Ap Ratio**
-- Her W Duration increased from **`2.5 + 0.5` Per level -> `3.5 + 0.5` Per level**
-
 ## Katarina
 - Having Ult unlocked you can permanently increase your AP by 5 permanently on minion,jungle camp any monster killed
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
