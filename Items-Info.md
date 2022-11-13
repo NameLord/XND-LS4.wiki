@@ -9,3 +9,6 @@
 ## Locket of the Iron Solari
 - This item is semi-reworked
 - On Activate gives **`500` Health** And **`35` Ar & Mr for `5` Seconds**
+
+## Ravenous Hydra
+- Gives DeBuff on on-hit or active which slows target by **`10%` for `2` seconds**
