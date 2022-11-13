@@ -8,7 +8,7 @@
 
 ## Locket of the Iron Solari
 - This item is semi-reworked
-- On Activate gives **`500` Health** And **`35` Ar & Mr for `5` Seconds** doesn't work for allies
+- On Activate gives **`500` Max Health** And **`35` Ar & Mr for `5` Seconds** doesn't work for allies
 
 ## Ravenous Hydra
 - Activate , damage applies Ad for **`80%` of total attack damage**
