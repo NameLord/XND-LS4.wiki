@@ -3,13 +3,9 @@
 - The Duration is increased from **`15` to `30` Seconds**
 - The cost has been reduced from **`35` -> `15` Gold**
 
-## Banner of Command
-- This item is semi-reworked
-- On Self Activate grants **`2K` extra HP & `1.5%` Size** & Increase **`75` Ar & Mr for `20` seconds** [works for allies too].
-
 ## Locket of the Iron Solari
 - This item is semi-reworked
-- On Activate gives **`500`+`35%` total Ap as Max Health** & Increase **`15` Ar & Mr for `8` Seconds** & increased movement speed by **`5%` for `2` Seconds** [doesn't work for allies].
+- On Activate gives **`500`+`35%` total Ap as Max Health** & Increase **`5`+`15%` of total Ap And `30%` of total Ad` Ar & Mr for `8` Seconds** & increased movement speed by **`5%` for `2` Seconds** [doesn't work for allies].
 
 ## Ravenous Hydra
 - Activate , damage applies Ad for **`80%` of total attack damage**
