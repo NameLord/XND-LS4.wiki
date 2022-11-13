@@ -13,4 +13,4 @@
 ## Ravenous Hydra
 - Activate , damage applies Ad for **`80%` of total attack damage**
 - On-hit , damage applies Ad for **`60%` of total attack damage** and **`25%` Ap of total abbility power**
-- Gives DeBuff on on-hit which slows target by **`25%` for `5` seconds**
+- Gives DeBuff on on-hit which slows target by **`25%` for `2` seconds**
