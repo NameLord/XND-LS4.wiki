@@ -11,4 +11,5 @@
 - On Activate gives **`500` Health** And **`35` Ar & Mr for `5` Seconds**
 
 ## Ravenous Hydra
-- Gives DeBuff on on-hit or active which slows target by **`10%` for `2` seconds**
+- Gives DeBuff on on-hit or active which slows target by **`10%` for `5` seconds**
+- Stacks to max 10 times. but it won't renew the duration of the slow
