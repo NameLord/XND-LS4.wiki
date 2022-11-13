@@ -4,11 +4,11 @@
 
 ## Banner of Command
 - This item is semi-reworked
-- On Self Activate grants **`2K` extra HP & `1.5%` Size** But slows your movement speed by **`10%` for `20` seconds**
+- On Self Activate grants **`2K` extra HP & `1.5%` Size** But slows your movement speed by **`10%` for `20` seconds** works for allies too.
 
 ## Locket of the Iron Solari
 - This item is semi-reworked
-- On Activate gives **`500` Health** And **`35` Ar & Mr for `5` Seconds**
+- On Activate gives **`500` Health** And **`35` Ar & Mr for `5` Seconds** doesn't work for allies
 
 ## Ravenous Hydra
 - Gives DeBuff on on-hit which slows target by **`5%` for `5` seconds**
