@@ -10,7 +10,7 @@
 
 ## The Black Cleaver
 - Semi Buffed
-- On-Hit grants debuff on enemy that decreases **`5%` of Ar** for **`3` Seconds**
+- On-Hit grants debuff on enemy that decreases **`5` of Ar** for **`3` Seconds**
 - On-Hit Renews and grants another stack
 - Self-Buff gives **`15%` Movement Speed** for **`5` Seconds**
 - Max Stacks 5
