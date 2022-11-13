@@ -1,6 +1,7 @@
 ## Regeneration Potion
 - Now gives Mana regeneration too for the same amount of health regen
 - The Duration is increased from **`15` to `30` Seconds**
+- The cost has been reduced from **`35` -> `15` Gold**
 
 ## Banner of Command
 - This item is semi-reworked
