@@ -4,7 +4,7 @@
 
 ## Banner of Command
 - This item is semi-reworked
-- On Self Activate grants **`2K` extra HP & `1.5%` Size** But slows your movement speed by **`10%` for `20` seconds** works for allies too.
+- On Self Activate grants **`2K` extra HP & `1.5%` Size** And increase movement speed by **`10%` for `20` seconds** works for allies too.
 
 ## Locket of the Iron Solari
 - This item is semi-reworked
