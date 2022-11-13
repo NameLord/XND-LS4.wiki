@@ -1,5 +1,5 @@
 ## Sion Build
-- `Nashor Tooth's` Because he can deal on-hit ap
+- `Nashor Tooth's` Because it can deal on-hit ap DMG
 - `Locket of Iron Solari` For More Mr and Healing
 - `Frozen Mallet` This is reccomended for first item since it can slow for 40%
 - `Frozen Heart` For a lot of AR
@@ -15,3 +15,10 @@
 - `Lich Bane` for on-hit ap damage
 - `Liandry's Torment` for burn damage
 - `Ninja Tabi` for AR
+If you don't then go for this
+- `Hextech Gunblade`
+- `Lich Bane`
+- `Rabadon's Deathcap`
+- `Nashor's Tooth`
+- `Ravenous Hydra` for slow.
+- `Ninja Tabi` for AR and for Mr go for this `Mercury's Treads` but ofc if you want magic pen go for the other boots
