@@ -1,5 +1,6 @@
 - Ezreal -> **Q , W , E , R** - Not Reccomended
 - Taric -> **Q , W , R** - Not Reccomended
+- Teemo -> **Q , W , E , R** - Semi-Reccomended
 - Katarina -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
 - Akali -> **Q , E , R**  - Reccomended
