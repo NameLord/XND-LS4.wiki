@@ -4,7 +4,7 @@
 
 ## Sion Build
 - `Nashor Tooth's` Because it can deal on-hit ap DMG
-- `Locket of Iron Solari` For More Mr and Healing
+- `Locket of Iron Solari` For Tons Ar & Mr and Healing
 - `Frozen Mallet` This is reccomended for first item since it can slow for 40%
 - `Frozen Heart` For a lot of AR for MR go for `Spirit Visage`
 - `Banner of Command` Second item build since you can activate on yourself to gain powerful stats.
