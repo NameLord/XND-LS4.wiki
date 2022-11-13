@@ -5,6 +5,7 @@
 - `Frozen Heart` For a lot of AR
 - `Banner of Command` Second item build since you can activate on yourself to gain powerful stats.
 - `Mercury's Treads` for more MR or `Ninja Tabi` for AR
+- Or if you want to be chicky chack and want more slow go for `Ravenous Hydra` instead of the boots.
 
 ## Katarina Build
 - If you have a SION in enemy team build this
