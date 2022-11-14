@@ -1,0 +1,4 @@
+- Regeneration Potion
+- Frozen Mallet
+- Locket of the Iron Solari
+- Ravenous Hydra & Tiamat
