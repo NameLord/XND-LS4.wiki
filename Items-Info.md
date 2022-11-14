@@ -15,10 +15,6 @@
 - Self-Buff gives **`15%` Movement Speed** for **`5` Seconds**
 - Max Stacks 5
 
-## Rylai's Crystal Scepter
-- Semi Buffed
-- On-Hit Slows the target by **`25%`** and decreases Ar and Mr by **`15` for `2` Seconds**
-
 ## Locket of the Iron Solari
 - This item is semi-reworked
 - On Activate gives **`500`+`35%` total Ap as Max Health** & Increase **`5`+`15%` of total Ap And `30%` of total Ad Ar & Mr for `8` Seconds** & increased movement speed by **`5%` for `2` Seconds** [doesn't work for allies].
