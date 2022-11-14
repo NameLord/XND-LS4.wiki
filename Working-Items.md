@@ -3,3 +3,5 @@
 - Locket of the Iron Solari
 - Ravenous Hydra & Tiamat
 - The Black Cleaver
+- Zhonya Hourglass
+- Rylai's Crystal Scepter
