@@ -5,3 +5,5 @@
 - The Black Cleaver
 - Zhonya Hourglass
 - Rylai's Crystal Scepter
+- Nashor Tooth's
+- Liandry's Torment
