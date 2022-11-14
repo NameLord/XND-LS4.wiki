@@ -5,6 +5,11 @@
 - Having Ult unlocked you can permanently increase your AP by 5 permanently on minion,jungle camp any monster killed
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
 
+## Aatrox
+- All abbilities work but he has been reworked he no longer scale with AD and AP he can now scale with Armor and Magic Resistance
+so by building Armor and Magic resist items you will be dealing more damage.
+- After Unlocking his Ult you can stack Ar and Mr by 1 when minion killed or jungle camp
+
 ## Sion
 - Having Ult unlocked you can permanently increase ad by **`1`** everytime you kill minion , jungle camp
 - His W Passive now stacks **`4` Ap Permanently on minion , jungle camp kill** and **`25` Ap on champion kill**
