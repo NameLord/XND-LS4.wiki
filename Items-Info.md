@@ -10,10 +10,8 @@
 
 ## The Black Cleaver
 - Semi Buffed
-- On-Hit grants debuff on enemy that decreases **`10` of Ar** for **`3` Seconds**
-- On-Hit Renews and grants another stack
+- On-Hit grants debuff on enemy that decreases **`55` of Ar** for **`2` Seconds**
 - Self-Buff gives **`15%` Movement Speed** for **`5` Seconds**
-- Max Stacks 5
 
 ## Locket of the Iron Solari
 - This item is semi-reworked
