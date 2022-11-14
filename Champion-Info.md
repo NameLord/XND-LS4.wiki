@@ -8,7 +8,7 @@
 ## Aatrox
 - All abbilities work but he has been reworked he no longer scale with AD and AP he can now scale with Armor and Magic Resistance
 so by building Armor and Magic resist items you will be dealing more damage.
-- After Unlocking his Ult you can stack Ar and Mr by 1 when minion killed or jungle camp
+- After Unlocking his Ult you can stack Ar and Mr by **`1` when Minion killed or Jungle camp**
 
 ## Sion
 - Having Ult unlocked you can permanently increase ad by **`1`** everytime you kill minion , jungle camp
