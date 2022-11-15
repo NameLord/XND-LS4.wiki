@@ -7,8 +7,11 @@
 
 ## Aatrox
 - All abbilities work but he has been reworked he no longer scale with AD and AP he can now scale with Armor and Magic Resistance
-so by building Armor and Magic resist items you will be dealing more damage.
+so by building Armor and Magic resist items you will be dealing more damage, He still deal ad damage which is fine but mostly if you want to be tanky and deal damage on abbilities i suggest build items that grants armor and magic resistance.
 - After Unlocking his Ult you can stack Ar and Mr by **`1` when Minion killed or Jungle camp**
+- His Ultimate grants `235` Range instead of `170`
+- His Ultimate Gives Tentacity , MoveSpeed and Size **[`Tentacity -> 25% , MoveSpeed -> 100 Flat , Size -> 20%`]**
+- His Ultimate duration increased from **`12` to `24` Seconds** and when enemy champion killed renews the duration.
 
 ## Sion
 - Having Ult unlocked you can permanently increase ad by **`1`** everytime you kill minion , jungle camp
