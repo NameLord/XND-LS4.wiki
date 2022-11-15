@@ -12,18 +12,14 @@
 - `Mercury's Treads` for more MR or `Ninja Tabi` for AR
 - Or if you want to be chicky chack and want more slow go for `Ravenous Hydra` instead of the boots.
 
-## Katarina Vs Sion Build
-- If you have a SION in enemy team build this
-- `Hextech Gunblade` for Healing and dmg
-- `Rylai's Crystal Scepter` for slow.
-- `Rabadon's Deathcap` for a lot of AP
-- `Lich Bane` for on-hit ap damage
-- `Liandry's Torment` for burn damage
-- `Ninja Tabi` for AR
-## Katarina No Sion Build
-- `Hextech Gunblade`
-- `Lich Bane`
-- `Rabadon's Deathcap`
-- `Nashor's Tooth`
-- `Ravenous Hydra` for slow.
-- `Ninja Tabi` for AR and for Mr go for this `Mercury's Treads` but ofc if you want magic pen go for the other boots
+## Katarina
+- `Hextech Gunblade` - for Healing and dmg
+- `Rylai's Crystal Scepter` - for slow.
+- `Rabadon's Deathcap` - for a lot of AP
+- `Lich Bane` - for on-hit ap damage
+- `Liandry's Torment` - for burn damage
+- `Ninja Tabi` - for AR
+
+## Aatrox
+- `Ravenous Hydra` - for More healing and sustain on lane
+- 
