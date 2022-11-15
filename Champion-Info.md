@@ -12,6 +12,7 @@ so by building Armor and Magic resist items you will be dealing more damage, He 
 - His Ultimate grants `235` Range instead of `170`
 - His Ultimate Gives Tentacity , MoveSpeed and Size **[`Tentacity -> 25% , MoveSpeed -> 100 Flat , Size -> 20%`]**
 - His Ultimate duration increased from **`12` to `24` Seconds** and when enemy champion killed renews the duration.
+- On Third Time On-hit grants **`15%` Movement Speed** for **`3` Seconds** And **`50` Attack Damage** for the next On-Hit for **`8` Seconds**
 
 ## Sion
 - Having Ult unlocked you can permanently increase ad by **`1`** everytime you kill minion , jungle camp
