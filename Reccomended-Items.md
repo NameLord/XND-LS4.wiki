@@ -1,6 +1,5 @@
 ## Any Champ
 - The Slow Debuff don't stack On-Hit Slow or Spell Hit, so just buy one that fits the stats of your champion and go for it.
-- Anyone that wants to build FULL SLOW go for `Frozen Mallet` , `Ravenous Hydra` , `Rylai's Crystal Scepter` , `Iceborne Gauntlet`
 - For FULL Lifesteal go for `Blade of the Ruined King` , `The Bloodthirster` , `Hextech Gunblade` , `Ravenous Hydra` , `Essence Reaver` , `Zeke's Herald`
 
 ## Sion Build
