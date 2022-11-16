@@ -21,4 +21,5 @@
 - This item is Semi Buffed
 - Activate , damage applies Ad for **`80%` of total attack damage**
 - On-Hit , damage applies Ad for **`60%` of total attack damage** & **`25%` Ap of total abbility power**
+- It also Heals based on Lifesteal when On activate
 - Gives DeBuff on on-hit which slows target by **`25%` for `2` seconds**
