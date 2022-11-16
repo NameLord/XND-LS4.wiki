@@ -24,5 +24,5 @@
 - `The Black Cleaver` For reducing a lot of Ar to deal tons of damage on-hit.
 - `Frozen Heart` for Reducing AS
 - `Iceborn Gauntlet` for On-hit slow
-- `Thornmail` for dealing damage based on AR
+- `Thornmail` for dealing damage based on AR | or if you would like to see little ap go for `Iceborn Gauntlet` to deal ap on-hit based on your MR
 - `Ninja Tabi` for AR , `Mercury's Treads` for MR
