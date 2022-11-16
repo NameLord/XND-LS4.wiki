@@ -10,7 +10,7 @@
 
 ## The Black Cleaver
 - Semi Buffed
-- On-Hit grants debuff on enemy that decreases **`55` of Ar** for **`2` Seconds**
+- On-Hit grants debuff on enemy that decreases **`35%` of Ar** for **`2` Seconds**
 - Self-Buff gives **`15%` Movement Speed** for **`5` Seconds**
 
 ## Locket of the Iron Solari
