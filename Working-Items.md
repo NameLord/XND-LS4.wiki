@@ -7,3 +7,5 @@
 - Rylai's Crystal Scepter
 - Nashor Tooth's
 - Liandry's Torment
+- Frozen Heart
+- Thornmail
