@@ -7,7 +7,7 @@
 - `Locket of Iron Solari` For Tons Ar & Mr and Healing
 - `Frozen Mallet` This is reccomended for first item since it can slow for 40%
 - `Frozen Heart` For a lot of AR for MR go for `Spirit Visage`
-- `Iceborne Gauntlet` For more slow.
+- `Wit's End` For AS and MR
 - `Mercury's Treads` for more MR or `Ninja Tabi` for AR
 - Or if you want to be chicky chack and want more slow go for `Ravenous Hydra` instead of the boots.
 
