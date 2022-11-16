@@ -21,5 +21,9 @@
 - `Ninja Tabi` - for AR
 
 ## Aatrox
-- `Ravenous Hydra` - for More healing and sustain on lane
-- 
+- `Ravenous Hydra` - for dealing AOE damage
+- `The Black Cleaver` For reducing a lot of Ar to deal tons of damage on-hit.
+- `Frozen Heart` for Reducing AS
+- `Iceborn Gauntlet` for On-hit slow
+- `Thornmail` for dealing damage based on AR
+- `Ninja Tabi` for AR , `Mercury's Treads` for MR
