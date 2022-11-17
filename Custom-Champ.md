@@ -5,7 +5,6 @@
 - **`23` Armor**
 - **`17` Magic Resistance**
 - **`42` Attack Damage**
-- **`5` Abbility Power**
 - **`345` Movement Speed**
 - **`235` Range**
 
