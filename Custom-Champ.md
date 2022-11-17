@@ -15,4 +15,4 @@
 - **`R` = Consumes all the Phantom Liquid and converts into Ap [1 Phantom Liquid is equal to 3.5 Ap] + Grants Yuoani Pendant Buff for 2 seconds**
 - **`Vendinium` Grants 5 Armor & Magic Resist + 30 Ap & 15% Movement Speed**
 - **`Vanqeour` Decreases 5 Armor & Magic Resist And gives 70 Ap & 150 Health + Generates 5 Phantom Liquid/s**
-- **`Yuoani Pendant` Grants Immunity to all Damage**
+- **`Yuoani Pendant` Grants Immunity to all Incoming Damage**
