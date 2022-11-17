@@ -26,3 +26,10 @@
 - `Iceborn Gauntlet` for On-hit slow
 - `Thornmail` for dealing damage based on AR | or if you would like to see little ap go for `Iceborn Gauntlet` to deal ap on-hit based on your MR
 - `Ninja Tabi` for AR , `Mercury's Treads` for MR
+
+## Pei Ling
+- `Nashor Tooth's` Ap On-Hit
+- `Rylai's Crystal Scepter` for On-Hit Slow
+- `Will of the Ancients` & `Hextech Gunblade` for 40% Spell Vamp
+- `Rabadon's Deathcap` for tons of ap
+- `Ninja Tabi` for AR , `Mercury's Treads` for MR
