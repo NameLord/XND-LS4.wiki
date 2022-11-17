@@ -1,6 +1,7 @@
 ## Pei Ling
 - **Uses Fiora Model**
 - **`463` Health**
+- **`600` Phantom Liquid**
 - **`23` Armor**
 - **`17` Magic Resistance**
 - **`42` Attack Damage**
