@@ -16,4 +16,4 @@
 - **`Vendinium` Grants 5 Armor & Magic Resist + 30 Ap & 15% Movement Speed**
 - **`Vanqeour` Decreases 5 Armor & Magic Resist And gives 70 Ap & 150 Health + Generates 20 Phantom Liquid/s**
 - **`Yuoani Pendant` Grants Immunity to all Incoming Damage**
-- **`Full Darkness` On-Hit deals 25+10% Ap True Damage**
+- **`Full Darkness` Grants 70% Attack Speed & On-Hit deals 25+10% Ap True Damage**
