@@ -13,4 +13,4 @@
 - **`W` = When activated first gives `Vendinium` , activated second time gives `Vanqeour` After that resets the counter , both Buffs duration are 3 Seconds**
 - **`R` = **
 - **`Vendinium` Grants 5 Armor & Magic Resist + 30 Ap & 15% Movement Speed**
-- **`Vanqeour` Decreases 5 Armor & Magic Resist And gives 70 Ap & 150 Health**
+- **`Vanqeour` Decreases 5 Armor & Magic Resist And gives 70 Ap & 150 Health + Generates 5 Phantom Liquid/s**
