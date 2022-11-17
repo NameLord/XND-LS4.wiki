@@ -2,6 +2,7 @@
 - Taric -> **Q , W , R** - Not Reccomended
 - Aatrox -> **Q , W , E , R** - Very Reccomended
 - Darius -> **Q** - Reccomended
+- Pei Ling -> **Q , W , E , R** - Very Reccomended
 - Teemo -> **Q , W , E , R** - Not Reccomended
 - Katarina -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
