@@ -12,9 +12,15 @@
 - Semi Buffed
 - On-Hit Grants 1 Max Health Permanently
 
+## Elixir of Wrath
+- Semi Buffed
+- Grants **`50` Ad & `12%` Lifesteal & BloodGold**
+- On Minion, Jungle camp killed grants **`25` Extra Gold**
+- On Champion Grants **`125` Extra Gold**
+
 ## Elixir of Iron
 - Semi Buffed
-- Grants 2K Hp & 10% Movement Speed & 15 Ar and Mr & 15% Tentacity & 1% Size
+- Grants **`2K` Hp** & **`10%` Movement Speed** & **`15` Ar and Mr** & **`15%` Tentacity** & **`1%` Size**
 
 ## The Black Cleaver
 - Semi Buffed
