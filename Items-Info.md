@@ -8,6 +8,10 @@
 - On-Hit grants 2 gold
 - On Self and Ally Active grants **`150` Health** & **`15%` Ar & Mr** & **`20%` Movement Speed** for **`3` Seconds**
 
+## Warmog's Armor
+- Semi Buffed
+- On-Hit Grants 1 Max Health Permanently
+
 ## Elixir of Iron
 - Semi Buffed
 - Grants 2K Hp & 10% Movement Speed & 15 Ar and Mr & 15% Tentacity & 1% Size
