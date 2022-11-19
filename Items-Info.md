@@ -14,9 +14,9 @@
 
 ## Elixir of Wrath
 - Semi Buffed
-- Grants **`50` Ad & `12%` Lifesteal & BloodGold**
-- On Minion, Jungle camp killed grants **`25` Extra Gold**
-- On Champion Grants **`125` Extra Gold**
+- Grants **`50` Ad & `12%` Lifesteal** & **`35%` Attack Speed** & Blood Gold
+- [ Blood Gold ] On Minion, Jungle camp killed grants **`25` Extra Gold**
+- [ Blood Gold ] On Champion Grants **`125` Extra Gold**
 
 ## Elixir of Iron
 - Semi Buffed
