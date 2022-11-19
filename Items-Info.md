@@ -8,6 +8,10 @@
 - On-Hit grants 2 gold
 - On Self and Ally Active grants **`150` Health** & **`15%` Ar & Mr** & **`20%` Movement Speed** for **`3` Seconds**
 
+## Elixir of Iron
+- Semi Buffed
+- Grants 2K Hp & 10% Movement Speed & 15 Ar and Mr & 15% Tentacity & 1% Size
+
 ## The Black Cleaver
 - Semi Buffed
 - On-Hit grants debuff on enemy that decreases **`35%` of Ar** for **`2` Seconds**
