@@ -7,9 +7,10 @@
 - `Locket of Iron Solari` For Tons Ar & Mr and Healing
 - `Frozen Mallet` This is reccomended for first item since it can slow for 40%
 - `Frozen Heart` For a lot of AR for MR go for `Spirit Visage`
-- `Wit's End` For AS and MR
+- `Warmog's Armor` For a lot more Scaling Hp
 - `Mercury's Treads` for more MR or `Ninja Tabi` for AR
-- Or if you want to be chicky chack and want more slow go for `Ravenous Hydra` instead of the boots.
+- Or if you want to be chicky chack go for `Ravenous Hydra` instead of the boots.
+- As Elixirs go for `Elixir of Iron`
 
 ## Katarina
 - `Hextech Gunblade` - for Healing and dmg
