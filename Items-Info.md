@@ -11,7 +11,6 @@
 ## Warmog's Armor
 - Semi Buffed
 - On-Hit Grants **`1` Max Health Permanently**
-- On-Kill Champ Grants **`10` Max Health Permanently**
 
 ## Elixir of Wrath
 - Semi Buffed
