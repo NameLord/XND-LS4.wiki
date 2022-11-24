@@ -4,7 +4,7 @@
 
 ## Sion Build
 - `Nashor Tooth's` Because it can deal on-hit ap DMG
-- `Locket of Iron Solari` For Tons Ar & Mr and Healing
+- `Locket of Iron Solari` For Tons Ar & Mr based on ap & Healing
 - `Frozen Mallet` This is reccomended for first item since it can slow for 40%
 - `Frozen Heart` For a lot of AR for MR go for `Spirit Visage`
 - `Warmog's Armor` For a lot more Scaling Hp
@@ -26,11 +26,4 @@
 - `Frozen Heart` for Reducing AS
 - `Iceborn Gauntlet` for On-hit slow
 - `Thornmail` for dealing damage based on AR | or if you would like to see little ap go for `Iceborn Gauntlet` to deal ap on-hit based on your MR
-- `Ninja Tabi` for AR , `Mercury's Treads` for MR
-
-## Pei Ling
-- `Nashor Tooth's` Ap On-Hit
-- `Rylai's Crystal Scepter` for On-Hit Slow
-- `Will of the Ancients` & `Hextech Gunblade` for 40% Spell Vamp
-- `Rabadon's Deathcap` for tons of ap
 - `Ninja Tabi` for AR , `Mercury's Treads` for MR
