@@ -22,6 +22,11 @@
 - Semi Buffed
 - Grants **`2K` Hp** & **`10%` Movement Speed** & **`15` Ar and Mr** & **`15%` Tentacity** & **`1%` Size**
 
+## Rod of Ages
+- Fully Reworked
+- Grants Varum Tantrum
+- [ Varum Tantrum ] Converts Ad into Ap -> for each 1 Ad gives 3 Ap
+
 ## The Black Cleaver
 - Semi Buffed
 - On-Hit grants debuff on enemy that decreases **`35%` of Ar** for **`2` Seconds**
