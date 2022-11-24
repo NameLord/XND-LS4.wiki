@@ -6,7 +6,7 @@
 ## Mikael Crucible
 - Semi Buffed
 - On-Hit grants 2 gold
-- On Self and Ally Active grants **`150` Health** & **`15%` Ar & Mr** & **`20%` Movement Speed** for **`3` Seconds**
+- On Self and Ally Active grants **`150` Health** & **`20%` Movement Speed** for **`3` Seconds**
 
 ## Warmog's Armor
 - Semi Buffed
