@@ -12,18 +12,20 @@
 - Or if you want to be chicky chack go for `Ravenous Hydra` instead of the boots.
 - As Elixirs go for `Elixir of Iron`
 
-## Katarina
-- `Hextech Gunblade` - for Healing and dmg
-- `Rylai's Crystal Scepter` - for slow.
-- `Rabadon's Deathcap` - for a lot of AP
-- `Lich Bane` - for on-hit ap damage
-- `Liandry's Torment` - for burn damage
-- `Ninja Tabi` - for AR
+## Darius Build
+- `The Black Cleaver` for reducing Ar
+- `Warmog's Armor` For Scaling HP
+- `Frozen Mallet` For Slowing about 40%
+- `Maw of Malmortius` For Dealing AOE Burn
+- `Last Whisper` - For More AD
+- `Ninja Tabi` for AR , `Mercury's Treads` for MR
+- As Elixirs go for `Elixir of Wrath`
 
-## Aatrox
+## Aatrox Build
 - `Ravenous Hydra` - for dealing AOE damage
 - `The Black Cleaver` For reducing a lot of Ar to deal tons of damage on-hit.
 - `Frozen Heart` for Reducing AS
 - `Iceborn Gauntlet` for On-hit slow
 - `Thornmail` for dealing damage based on AR | or if you would like to see little ap go for `Iceborn Gauntlet` to deal ap on-hit based on your MR
 - `Ninja Tabi` for AR , `Mercury's Treads` for MR
+- As Elixirs go for `Elixir of Iron`
