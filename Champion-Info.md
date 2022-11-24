@@ -14,6 +14,10 @@ so by building Armor and Magic resist items you will be dealing more damage, He 
 - His Ultimate duration increased from **`12` to `24` Seconds** and when enemy champion killed renews the duration.
 - On Third Time On-hit grants **`15%` Movement Speed** for **`3` Seconds** And **`50` Attack Damage** for **`3` Seconds**
 
+## Renekton
+- His Ultimate on Activate Gain 40% Lifesteal & 2000 Health & 100 Ad But Reduces his Ar and Mr by 35%
+- His Q Passive On-Hit reduces the cooldown by 1 Second
+
 ## Sion
 - Having Ult unlocked you can permanently increase ad by **`1`** everytime you kill minion , jungle camp
 - His W Passive now stacks **`4` Ap and `0.005%` Attack speed Permanently on minion , jungle camp kill** and **`25` Ap on champion kill**
