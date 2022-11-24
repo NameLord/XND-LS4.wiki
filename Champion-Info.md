@@ -15,8 +15,8 @@ so by building Armor and Magic resist items you will be dealing more damage, He 
 - On Third Time On-hit grants **`15%` Movement Speed** for **`3` Seconds** And **`50` Attack Damage** for **`3` Seconds**
 
 ## Renekton
-- His Ultimate on Activate Gain 40% Lifesteal & 2000 Health & 100 Ad But Reduces his Ar and Mr by 35%
-- His Q Passive On-Hit reduces the cooldown by 1 Second
+- His Ultimate on Activate Gain **`40% Lifesteal & `2000` Health & `100` Ad But Reduces his Ar and Mr by `35%`**
+- His Q Passive On-Hit reduces the cooldown by **`1` Second**
 
 ## Sion
 - Having Ult unlocked you can permanently increase ad by **`1`** everytime you kill minion , jungle camp
