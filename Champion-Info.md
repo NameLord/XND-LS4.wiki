@@ -1,9 +1,8 @@
-## Vayne
-- Her W Doesn't do Damage based on Percent of max hp instead she does **`40` True Damage and increments `55` per abbility level**
-
 ## Katarina
-- Having Ult unlocked you can permanently increase your AP by 5 permanently on minion,jungle camp any monster killed
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
+
+## Renekton
+- His Ultimate on Activate Gain **`40%` Lifesteal & `2000` Health & `100` Ad But Reduces his Ar and Mr by `70%`**
 
 ## Aatrox
 - All abbilities work but he has been reworked he no longer scale with AD and AP he can now scale with Armor and Magic Resistance
@@ -13,10 +12,6 @@ so by building Armor and Magic resist items you will be dealing more damage, He 
 - His Ultimate Gives Tentacity , MoveSpeed and Size **[`Tentacity -> 25% , MoveSpeed -> 100 Flat , Size -> 20%`]**
 - His Ultimate duration increased from **`12` to `24` Seconds** and when enemy champion killed renews the duration.
 - On Third Time On-hit grants **`15%` Movement Speed** for **`3` Seconds** And **`50` Attack Damage** for **`3` Seconds**
-
-## Renekton
-- His Ultimate on Activate Gain **`40%` Lifesteal & `2000` Health & `100` Ad But Reduces his Ar and Mr by `70%`**
-- His Q Passive On-Hit reduces the cooldown by **`1` Second**
 
 ## Sion
 - Having Ult unlocked you can permanently increase ad by **`1`** everytime you kill minion , jungle camp
