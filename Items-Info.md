@@ -3,11 +3,6 @@
 - The Duration is increased from **`15` to `30` Seconds**
 - The cost has been reduced from **`35` -> `15` Gold**
 
-## Mikael Crucible
-- Semi Buffed
-- On-Hit grants 2 gold
-- On Self and Ally Active grants **`150` Health** & **`20%` Movement Speed** for **`3` Seconds**
-
 ## Warmog's Armor
 - Semi Buffed
 - On-Hit Grants **`1` Max Health Permanently**
@@ -21,11 +16,6 @@
 ## Elixir of Iron
 - Semi Buffed
 - Grants **`2K` Hp** & **`10%` Movement Speed** & **`15` Ar and Mr** & **`15%` Tentacity** & **`1%` Size**
-
-## Rod of Ages
-- Fully Reworked
-- Grants Varum Tantrum
-- [ Varum Tantrum ] Converts Ad into Ap -> for each 1 Ad gives 3 Ap
 
 ## The Black Cleaver
 - Semi Buffed
