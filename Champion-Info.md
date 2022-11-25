@@ -4,6 +4,11 @@
 ## Renekton
 - His Ultimate on Activate Gain **`40%` Lifesteal & `2000` Health & `100` Ad But Reduces his Ar and Mr by `70%`**
 
+## Darius
+- Having Ult unlocked you can permanently stack **`3%` Lifesteal** per champion kill
+- Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
+- Q Active Grants **`35%` Movement Speed** for **`3` Seconds**
+
 ## Aatrox
 - All abbilities work but he has been reworked he no longer scale with AD and AP he can now scale with Armor and Magic Resistance
 so by building Armor and Magic resist items you will be dealing more damage, He still deal ad damage which is fine but mostly if you want to be tanky and deal damage on abbilities i suggest build items that grants armor and magic resistance.
