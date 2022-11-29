@@ -14,9 +14,10 @@
 so by building Armor and Magic resist items you will be dealing more damage, He still deal ad damage which is fine but mostly if you want to be tanky and deal damage on abbilities i suggest build items that grants armor and magic resistance.
 - After Unlocking his Ult you can stack Ar and Mr by **`1` when Minion killed or Jungle camp**
 - His Ultimate grants `235` Range instead of `170`
-- His Ultimate Gives Tentacity , MoveSpeed and Size **[`Tentacity -> 25% , MoveSpeed -> 100 Flat , Size -> 20%`]**
+- His Ultimate Gives Tentacity , MoveSpeed , Size and Lifesteal **[`Tentacity -> 25% , MoveSpeed -> 100 Flat , Size -> 20% , Lifesteal -> 24%`]**
 - His Ultimate duration increased from **`12` to `24` Seconds** and when enemy champion killed renews the duration.
-- On Third Time On-hit grants **`15%` Movement Speed** for **`3` Seconds** And **`50` Attack Damage** for **`3` Seconds**
+- His W On Third Time On-hit grants **`15%` Movement Speed** for **`3` Seconds** And **`50` Attack Damage** for **`3` Seconds**
+- If Ult is Activated His W On Third Time On-Hit Grants **`35%` Movement Speed** for **`2` Seconds** And **`80` Attack Damage & `15` Ar and Mr** for **`4` Seconds**
 
 ## Sion
 - Having Ult unlocked you can permanently increase ad by **`1`** everytime you kill minion , jungle camp
