@@ -9,7 +9,7 @@
 - E Active on Enemy Removed
 - W Active Self or Ally Duration from **`2.5` , `.5` Per Abbility Level >> `4` , `.5` Per Abbility Level**
 - W Active Self or Ally Movement Speed from **`30%` & `0.001` Ap Ratio >> `55%`**
-- W Active Self or Ally Grants 35% Attack Speed
+- W Active Self or Ally Grants **`35%` Attack Speed**
 - E Active Self or Ally Grants **`25%` Ar and Mr & `300` + `0.45%` Ap Ratio Health for `4` Seconds**
 - R Active Self or Ally Duration from **`7` Seconds >> `16` Seconds**
 
