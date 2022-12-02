@@ -4,9 +4,19 @@
 ## Renekton
 - His Ultimate on Activate Gain **`40%` Lifesteal & `2000` Health & `100` Ad But Reduces his Ar and Mr by `70%`**
 
+## Lulu
+- W Active on Enemy Removed
+- E Active on Enemy Removed
+- W Active Self or Ally Duration from **`2.5` , `.5` Per Abbility Level >> `4` , `.5` Per Abbility Level**
+- W Active Self or Ally Movement Speed from **`30%` & `0.001` Ap Ratio >> `55%`**
+- W Active Self or Ally Grants 35% Attack Speed
+- E Active Self or Ally Grants **`25%` Ar and Mr & `300` + `0.45%` Ap Ratio Health for `4` Seconds**
+- R Active Self or Ally Duration from **`7` Seconds >> `16` Seconds**
+
 ## Darius
 - Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
 - Q Active Grants **`35%` Movement Speed** for **`3` Seconds**
+- Q Active on Entity Hit Grants **`15` + `35%` Ad Ratio Health**
 
 ## Aatrox
 - All abbilities work but he has been reworked he no longer scale with AD and AP he can now scale with Armor and Magic Resistance
