@@ -5,7 +5,6 @@
 - His Ultimate on Activate Gain **`40%` Lifesteal & `2000` Health & `100` Ad But Reduces his Ar and Mr by `70%`**
 
 ## Darius
-- Q Passive When Champion killed grants **`3%` Lifesteal Permanently**
 - Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
 - Q Active Grants **`35%` Movement Speed** for **`3` Seconds**
 
