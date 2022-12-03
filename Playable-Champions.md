@@ -4,7 +4,5 @@
 - Caitlyn -> **Q , E** - Reccomended
 - Mordekaiser -> **Q , W , E , R** - Reccomended
 - MasterYi -> **Q , W , E , R** - Very Reccomended
-- Teemo -> **Q , W , R** - Not Reccomended
 - Katarina -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
-- Akali -> **Q , E , R**  - Reccomended
