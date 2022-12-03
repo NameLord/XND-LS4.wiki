@@ -1,6 +1,7 @@
 - Ezreal -> **Q , W , E , R** - Not Reccomended
 - Aatrox -> **Q , W , E , R** - Very Reccomended
 - Darius -> **Q , W , E** - Reccomended
+- Caitlyn -> **Q , E , R** - Reccomended
 - MasterYi -> **Q , W , E , R** - Very Reccomended
 - Teemo -> **Q , W , R** - Not Reccomended
 - Katarina -> **Q , W , E , R** - Reccomended
