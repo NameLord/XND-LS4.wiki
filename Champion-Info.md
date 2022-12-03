@@ -4,6 +4,10 @@
 ## Renekton
 - His Ultimate on Activate Gain **`40%` Lifesteal & `2000` Health & `100` Ad But Reduces his Ar and Mr by `70%`**
 
+## Taric
+- Q Active Self or Ally Grants also **`15` Ar & Mr for `3` Seconds**
+- W Active Shreds Enemy **`10%` of Ar and Mr for `4` Seconds**
+
 ## Lulu
 - W Active on Enemy Removed
 - E Active on Enemy Removed
