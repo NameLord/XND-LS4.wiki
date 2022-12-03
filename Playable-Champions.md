@@ -1,6 +1,6 @@
 - Ezreal -> **Q , W , E , R** - Not Reccomended
 - Aatrox -> **Q , W , E , R** - Very Reccomended
-- Darius -> **Q** - Reccomended
+- Darius -> **Q , W , E** - Reccomended
 - Teemo -> **Q , W , R** - Not Reccomended
 - Katarina -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
