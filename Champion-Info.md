@@ -4,6 +4,11 @@
 ## Renekton
 - His Ultimate on Activate Gain **`40%` Lifesteal & `2000` Health & `100` Ad But Reduces his Ar and Mr by `70%`**
 
+## MasterYi
+- Q Active Each Entity Hit Grants you **`85` Health**
+- E Active Each On-Hit on Entity grants burn debuff to the enemy
+- R Active Grants **`24%` Lifesteal**
+
 ## Taric
 - Q Active Self or Ally Grants also **`15` Ar & Mr for `3` Seconds**
 - W Active Shreds Enemy **`10%` of Ar and Mr for `4` Seconds**
