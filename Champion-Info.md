@@ -8,7 +8,7 @@
 - Passive When Double Strike the last hit deals Increased damage instead of Reduced from **`0.5` to `1.5` Total Ad Ratio**
 - Q Active Each Entity Hit Grants you **`85` Health**
 - E Active Each On-Hit on Entity grants burn debuff to the enemy
-- R Active Grants **`24%` Lifesteal**
+- R Active Grants **`24%` Spell Vamp**
 
 ## Taric
 - Q Active Self or Ally Grants also **`15` Ar & Mr for `3` Seconds**
