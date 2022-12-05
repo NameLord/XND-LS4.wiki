@@ -5,6 +5,7 @@
 - His Ultimate on Activate Gain **`40%` Lifesteal & `2000` Health & `100` Ad But Reduces his Ar and Mr by `70%`**
 
 ## MasterYi
+- Passive When Double Strike the last hit deals Increased damage instead of Reduced from **`0.5` to `1.5` Total Ad Ratio**
 - Q Active Each Entity Hit Grants you **`85` Health**
 - E Active Each On-Hit on Entity grants burn debuff to the enemy
 - R Active Grants **`24%` Lifesteal**
