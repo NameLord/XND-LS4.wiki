@@ -25,7 +25,6 @@
 ## Darius
 - Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
 - Q Active Grants **`35%` Movement Speed** for **`3` Seconds**
-- Q Active on Entity Hit Grants **`15` + `35%` Ad Ratio Health**
 
 ## Aatrox
 - All abbilities work but he has been reworked he no longer scale with AD and AP he can now scale with Armor and Magic Resistance
