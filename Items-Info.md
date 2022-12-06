@@ -7,9 +7,20 @@
 - The Duration is increased from **`15` to `30` Seconds**
 - The cost has been reduced from **`35` -> `15` Gold**
 
+## Guardian Angel
+- Reworked
+- Removed GA Passive Effect
+- New On Unit Kill grants **`0.5` Health Regeneration**
+
+## Sunfire Cape
+- Reworked
+- Removed If Near an Unit it burns them
+- New On-Hit Grants burns the unit for **`2+0.03%` Health for 1 Second**
+
 ## Warmog's Armor
-- Semi Buffed
-- On-Hit Grants **`1` Max Health Permanently**
+- Reworked
+- Removed Passive Regeneration if more than 3K Health
+- New On-Hit Grants **`1` Max Health Permanently**
 
 ## Elixir of Wrath
 - Semi Buffed
