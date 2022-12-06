@@ -1,9 +1,10 @@
 ## Tips
 - **`[Reccomended For Tanks]`** -> **Use Sunfire Cape for dealing On-Hit burn damage**
 - **`[Reccomended For Tanks]`** -> **Use Elixir of Ruin for stacking Armor and Magic Resist by 1 on unit kill**
+- **`[Reccomended For Everything]`** -> **Use Guardian Angel For Stacking Health Regeneration by 0.5**
 
 ## For Tanks that uses Armor for dealing Damage
-- **`[Items]`** -> **Frozen Heart + Thornmail + Warmog's Armor + Spirit Visage + OhmWrecker**
+- **`[Items]`** -> **Frozen Heart + Thornmail + Randuin's Omen + Spirit Visage + OhmWrecker**
 - **`[Boots]`** -> **Ninja Tabi or Mercury's Treads**
 - **`[Elixirs]`** -> **Elixir of Iron**
 
