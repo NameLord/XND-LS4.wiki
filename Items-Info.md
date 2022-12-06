@@ -1,3 +1,7 @@
+## Global Elixirs
+- Duration has been changed from Default Time to Infinite.
+- Elixirs can be stacked, ex you can buy Wrath and Iron
+
 ## Regeneration Potion
 - Now gives Mana regeneration too for the same amount of health regen
 - The Duration is increased from **`15` to `30` Seconds**
