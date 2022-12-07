@@ -37,10 +37,19 @@ so by building Armor and Magic resist items you will be dealing more damage, He 
 - If Ult is Activated His W ON Third Time On-Hit No longer heals
 
 ## Sion
+- New Rework
+- His W Cooldown has been Decreased from **`20` Seconds to `15` Seconds to all Levels**
+- His W Passive Stacks on Unit Kill **`10` Max Health instead of `2`**
+- His W Active Grants instead of Shield -> **`75+0.08` Max Health as Health**
+
+- Down Below Everything has been Removed
+```
 - Having Ult unlocked you can permanently increase ad by **`1`** everytime you kill minion , jungle camp
+- His W Cooldown has been Increased from Default Cooldown to all levels 20 Seconds
 - His W Passive now stacks **`4` Ap and `0.00005%` Attack speed Permanently on minion , jungle camp kill** and **`25` Ap on champion kill**
 - His W Passive when minion is killed by him instead granting him **`2` Max Health** on any level gives **`10` Max Health** , and on champion kill gives instead of **`10` Max Health** -> **`30` Max Health**
 - His W Passive On-Hit Burns enemies for **`3+5%` Ap as True Damage for `3` Seconds**
 - His W Active deals **`10+10%` Ap Damage** AOE [Buff Duration 4 Seconds]
 - His W Active Gives instead of shield -> **`50+0.05% Max Health` Movement Speed** for **`3` Seconds** And Gives **`25+20% Ad Ratio & 65% Ap Ratio` Health** But after the buff ends will give a debuff
 - [REMOVED] -> ```His W Debuff Slows him for **`150` And Decreases **AR and MR for `25`** for `5` Seconds**```
+```
