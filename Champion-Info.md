@@ -42,7 +42,7 @@ so by building Armor and Magic resist items you will be dealing more damage, He 
 - New Rework
 - His W Cooldown has been Decreased from **`20` Seconds to `15` Seconds to all Levels**
 - His W Passive Stacks on Unit Kill **`10` Max Health instead of `2`**
-- His W Active Grants instead of Shield -> **`75+0.08` Max Health as Health**
+- His W Active Grants instead of Shield -> **`135+0.12` Max Health as Health**
 
 - Down Below Everything has been Removed
 ```
