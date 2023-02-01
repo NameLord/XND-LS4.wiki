@@ -1,4 +1,3 @@
-- Ezreal -> **Q , W , E , R** - Not Reccomended
 - Darius -> **Q , W , E** - Reccomended
 - Mordekaiser -> **Q , W , E , R** - Reccomended
 - MasterYi -> **Q , W , E , R** - Not Reccomended [Has some issues with AA + Making all abillities non-usable]
