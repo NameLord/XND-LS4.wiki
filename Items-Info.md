@@ -17,6 +17,9 @@
 - Removed Passive Regeneration if more than **`3K` Health**
 - New On-Hit Grants **`1` Max Health Permanently**
 
+## Thornmail
+- Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
+
 ## Elixir of Wrath
 - Semi Buffed
 - Grants **`50` Ad & `12%` Lifesteal** & **`35%` Attack Speed** & Blood Gold
