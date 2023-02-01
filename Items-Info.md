@@ -20,22 +20,6 @@
 ## Thornmail
 - Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
 
-## Elixir of Wrath
-- Semi Buffed
-- Grants **`50` Ad & `12%` Lifesteal** & **`35%` Attack Speed** & Blood Gold
-- [ Blood Gold ] On Minion, Jungle camp killed grants **`45` Extra Gold**
-- [ Blood Gold ] On Champion Grants **`155` Extra Gold**
-
-## Elixir of Iron
-- Semi Buffed
-- Grants **`2K` Hp** & **`10%` Movement Speed** & **`15` Ar and Mr** & **`15%` Tentacity** & **`1%` Size**
-
-## Elixir of Ruin
-- Reworked
-- Removed things that didn't matter.
-- New Grants **`300` Health & `150` Mana**
-- New On Unit Hit Grants **`0.2` Ar & Mr**
-
 ## The Black Cleaver
 - Semi Buffed
 - On-Hit grants debuff on enemy that decreases **`35%` of Ar** for **`2` Seconds**
