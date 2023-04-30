@@ -2,6 +2,7 @@
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
 
 ## MasterYi
+- **Not Really Stable to Play, His Abilities has a chance to make him unplayable.**
 - Passive When Double Strike the last hit deals Increased damage instead of Reduced from **`0.5` to Total Ad + 150**
 - Q Active Each Entity Hit Grants you **`50` Health**
 - Q Active Each Entity Hit Grants Enemy **`25%` Slow for `2` Seconds**
