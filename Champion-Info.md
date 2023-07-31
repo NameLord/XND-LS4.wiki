@@ -1,16 +1,14 @@
 ## Katarina
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
 
-## MasterYi
-- **Not Really Stable to Play, His Abilities has a chance to make him unplayable.**
-- Passive When Double Strike the last hit deals Increased damage instead of Reduced from **`0.5` to Total Ad + 150**
-- Q Active Each Entity Hit Grants you **`50` Health**
-- Q Active Each Entity Hit Grants Enemy **`25%` Slow for `2` Seconds**
-- R Active Grants **`24%` Lifesteal**
-
 ## Taric
 - Q Active Self or Ally Grants also **`15` Ar & Mr for `3` Seconds**
 - W Active Shreds Enemy **`10%` of Ar and Mr for `4` Seconds**
+
+## Darius
+- Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
+- Q Active Grants **`35%` Movement Speed** for **`3` Seconds**
+- W Active On-Hit Grants on Enemy Stun for **`1` Second**
 
 ## Soraka
 - She cannot AA Entities so Building Supp items or AP is good for her.
@@ -19,11 +17,6 @@
 - W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health + `75%` Ap Ratio & Deals in a 350 units range `25` + `30%` Ap Ratio AOE Damage**
 - W Active Grants Also on Self **`150` Health + `95%` Ap Ratio**
 - W Active does not consume self health.
-
-## Darius
-- Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
-- Q Active Grants **`35%` Movement Speed** for **`3` Seconds**
-- W Active On-Hit Grants on Enemy Stun for **`1` Second**
 
 ## Aatrox
 - All abbilities work but he has been reworked he no longer scale with AD and AP he can now scale with Armor and Magic Resistance
