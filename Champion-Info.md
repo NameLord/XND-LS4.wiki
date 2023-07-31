@@ -14,6 +14,7 @@
 - Each time you cast W on Ally increases your AP by 1 Flat Bonus **This cannot be increased if you have Grevious Wounds Effect**
 - W Mana Consume Increased Dramatically per Level.
 - W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health + `75%` Ap Ratio & Deals in a 350 units range `25` + `30%` Ap Ratio AOE Damage**
+- W At Max Level AOE Damage is Empowered **[New ->  `40` + `45%` Ap Ratio AOE Damage & Slows for `1` Second ]**
 - W Active Grants Also on Self **`150` Health + `95%` Ap Ratio**
 - W Active does not consume self health.
 
@@ -21,4 +22,4 @@
 - W Cooldown has been Decreased from **`20` Seconds to `15` Seconds to all Levels**
 - W Passive Stacks on Unit Kill **`10` Max Health instead of `2`**
 - W Active Grants instead of Shield -> **`135 + 0.12%` Max Health as Health**
-- W Active Grants **`65%` Attack Speed for 6 Seconds**
+- W Active Grants **`65%` Attack Speed for `6` Seconds & **
