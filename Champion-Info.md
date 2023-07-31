@@ -14,8 +14,8 @@
 
 ## Soraka
 - She cannot AA Entities so Building Supp items or AP is good for her.
-- W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health `65%` Ap Ratio**
-- W Active Grants Also on Self **`150` Health `65%` Ap Ratio**
+- W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health `75%` Ap Ratio**
+- W Active Grants Also on Self **`150` Health `95%` Ap Ratio**
 - W Active does not consume self health.
 
 ## Darius
