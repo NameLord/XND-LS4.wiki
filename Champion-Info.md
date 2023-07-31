@@ -16,7 +16,7 @@
 - She cannot AA Entities so Building Supp items or AP is good for her.
 - Each time you cast W on Ally increases your AP by 1 Flat Bonus **This cannot be increased if you have Grevious Wounds Effect**
 - W Mana Consume Increased Dramatically per Level.
-- W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health `75%` Ap Ratio**
+- W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health `75%` Ap Ratio & Deals in a 350 units range `25` AOE Damage**
 - W Active Grants Also on Self **`150` Health `95%` Ap Ratio**
 - W Active does not consume self health.
 
