@@ -14,6 +14,7 @@
 
 ## Soraka
 - W Active on Self or Ally Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health `65%` Ap Ratio**
+- W Active does not consume self health.
 
 ## Darius
 - Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
