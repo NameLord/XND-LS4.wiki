@@ -1,6 +1,7 @@
 - Darius -> **Q , W , E** - Reccomended
 - Mordekaiser -> **Q , W , E , R** - Reccomended
-- MasterYi -> **Q , W , E , R** - Not Reccomended [Has some issues with AA + Making all abillities non-usable]
+- Renekton -> **Q , W , E , R** - Reccomended
 - Katarina -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
 - Soraka -> **W** - Optional , Good for Support.
+- Taric -> **Q , W , E , R** , Better is Soraka than Taric.
