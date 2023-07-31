@@ -13,7 +13,8 @@
 - W Active Shreds Enemy **`10%` of Ar and Mr for `4` Seconds**
 
 ## Soraka
-- W Active on Self or Ally Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health `65%` Ap Ratio**
+- W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health `65%` Ap Ratio**
+- W Active Grants to Both Self and Ally the Bonus Effect.
 - W Active does not consume self health.
 
 ## Darius
