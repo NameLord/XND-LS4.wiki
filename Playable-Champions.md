@@ -3,3 +3,4 @@
 - MasterYi -> **Q , W , E , R** - Not Reccomended [Has some issues with AA + Making all abillities non-usable]
 - Katarina -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
+- Soraka -> **W** - Optional , Good for Support.
