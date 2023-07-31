@@ -13,8 +13,7 @@
 - W Active Shreds Enemy **`10%` of Ar and Mr for `4` Seconds**
 
 ## Soraka
-- W Active on Self or Ally Grants **`5%` Movement Speed & 135%1 Attack Speed for `2` Seconds & `150` Health `65%` Ap Ratio**
-- R Active on Self or Ally Grants **Invurnerability for `3` Seconds**
+- W Active on Self or Ally Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health `65%` Ap Ratio**
 
 ## Darius
 - Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
@@ -24,7 +23,6 @@
 ## Aatrox
 - All abbilities work but he has been reworked he no longer scale with AD and AP he can now scale with Armor and Magic Resistance
 so by building Armor and Magic resist items you will be dealing more damage, He still deal ad damage which is fine but mostly if you want to be tanky and deal damage on abbilities i suggest build items that grants armor and magic resistance.
-- After Unlocking his Ult you can stack Ar and Mr by **`1` when Minion killed or Jungle camp**
 - His Ultimate grants `235` More Range instead of `170`
 - His Ultimate Gives Tentacity , MoveSpeed , Size and Lifesteal **[`Tentacity -> 25% , MoveSpeed -> 100 Flat , Size -> 20% , Lifesteal -> 24%`]**
 - His Ultimate duration increased from **`12` to `24` Seconds** and when enemy champion killed renews the duration.
