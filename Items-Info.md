@@ -13,6 +13,16 @@
 - Removed Passive Regeneration if more than **`3K` Health**
 - New On-Hit Grants **`1` Max Health Permanently**
 
+## Ardent Censer [Only works on Soraka]
+- New On-Hit Grants **`5` Gold**
+- New On-Hit Grants **`15` Mana**
+
+## Infinity Edge
+- Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
+
+## Morellonomicon
+- Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
+
 ## Thornmail
 - Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
 
