@@ -14,7 +14,7 @@
 
 ## Soraka
 - W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health `65%` Ap Ratio**
-- W Active Grants to Both Self and Ally the Bonus Effect.
+- W Active Grants Also on Self **`150` Health `65%` Ap Ratio**
 - W Active does not consume self health.
 
 ## Darius
