@@ -1,9 +1,12 @@
+### Remember these short words
+- **TRUE-RESIST** = Armor and Magic Resist
+
 ## Katarina
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
 
 ## Taric
-- Q Active Self or Ally Grants also **`15` Ar & Mr for `3` Seconds**
-- W Active Shreds Enemy **`10%` of Ar and Mr for `4` Seconds**
+- Q Active Self or Ally Grants also **`15` TRUE-RESIST for `3` Seconds**
+- W Active Shreds Enemy **`10%` of TRUE-RESIST for `4` Seconds**
 
 ## Darius
 - Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
@@ -13,9 +16,9 @@
 - She cannot AA Entities so Building Supp items or AP is good for her.
 - Each time you cast W on Ally increases your AP by 1 Flat Bonus **This cannot be increased if you have Grevious Wounds Effect**
 - W Mana Consume Increased Dramatically per Level.
-- W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` AR and MR for `2` Seconds & `150` Health + `75%` Ap Ratio & Deals in a 350 units range `25` + `30%` Ap Ratio AOE Damage**
-- W At Max Level AOE Damage is Empowered **[New ->  `40` + `45%` Ap Ratio AOE Damage & Slows for `1` Second ]**
-- W Active Grants Also on Self **`150` Health + `95%` Ap Ratio**
+- W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` TRUE-RESIST for `2` Seconds & `150` Health + `75%` Ap Ratio & Deals in a 350 units range `25` + `30%` Ap Ratio AOE Damage**
+- W At Max Level AOE Damage is Empowered **[New ->  `40` + `45%` Ap Ratio AOE Damage]**
+- W Active Grants Also on Self **`150` Health + `95%` Ap Ratio & At Max Level she no longer heals herself but grants Increased AP Per W from `1` Ap per W ->> `10` Ap per W**
 - W Active does not consume self health.
 
 ## Sion
