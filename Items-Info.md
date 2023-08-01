@@ -11,7 +11,7 @@
 ## Warmog's Armor
 - Reworked
 - Removed Passive Regeneration if more than **`3K` Health**
-- New On-Hit Grants **`2` Max Health Permanently only if you have above `4000` Max Hp**
+- New On-Hit Grants **`5` Max Health Permanently only if you have above `4000` Max Hp**
 
 ## Ardent Censer [Only works on Soraka]
 - New On-Hit Grants **`5` Gold**
