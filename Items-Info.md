@@ -20,7 +20,7 @@
 - New On-Hit Grants **`15` Mana**
 
 ## Will of the Ancients
-- New If Champion is Ranged Grants 400 Max Health else 200 Max Health
+- New If Champion is Ranged Grants 450 Max Health & 350 Max Mana else 200 Max Health
 - New Grants **`20%` Cooldown Reduction from `10%`**
 - New Grants **`8% Movement Speed`**
 
