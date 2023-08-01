@@ -14,7 +14,6 @@
 - Removed Passive Regeneration if more than **`3K` Health**
 - Only works if the Champion is Melee
 - New On-Hit Grants **`10` Max Health Permanently only if you have above `4000` Max Hp**
-- Grow **`4%` Bigger**
 
 ## Ardent Censer
 - All of your Ad is converted into Ap Calculated [Total AD + 85%]
