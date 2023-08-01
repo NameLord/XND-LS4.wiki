@@ -4,16 +4,14 @@
 - The cost has been reduced from **`35` -> `15` Gold**
 
 ## Sunfire Cape
-- Reworked
-- Removed If Near an Unit it burns them
 - Only works if the Champion is Melee
 - New On-Hit Grants burns to the unit that deals **`2+0.03%` Health as Damage for 1 Second**
 
 ## Warmog's Armor
-- Reworked
-- Removed Passive Regeneration if more than **`3K` Health**
 - Only works if the Champion is Melee
 - New On-Hit Grants **`10` Max Health Permanently only if you have above `4000` Max Hp**
+
+## Twin Shadow
 
 ## Ardent Censer
 - All of your Ad is converted into Ap Calculated [Total AD + 85%]
