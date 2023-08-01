@@ -16,11 +16,12 @@
 - New On-Hit Grants **`5` Max Health Permanently only if you have above `4000` Max Hp**
 
 ## Ardent Censer
+- All of your Ad is converted into Ap
 - New On-Hit Grants **`5` Gold**
 - New On-Hit Grants **`15` Mana**
 
 ## Will of the Ancients
-- New If Champion is Ranged Grants 450 Max Health & 350 Max Mana else 200 Max Health
+- New If Champion is Ranged Grants 450 Max Health & 350 Max Mana & Extra 45 Ap else 200 Max Health
 - New Grants **`20%` Cooldown Reduction from `10%`**
 - New Grants **`8% Movement Speed`**
 
