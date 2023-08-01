@@ -6,28 +6,37 @@
 ## Sunfire Cape
 - Reworked
 - Removed If Near an Unit it burns them
+- Only works if the Champion is Melee
 - New On-Hit Grants burns to the unit that deals **`2+0.03%` Health as Damage for 1 Second**
 
 ## Warmog's Armor
 - Reworked
 - Removed Passive Regeneration if more than **`3K` Health**
+- Only works if the Champion is Melee
 - New On-Hit Grants **`5` Max Health Permanently only if you have above `4000` Max Hp**
 
 ## Ardent Censer [Only works on Soraka]
 - New On-Hit Grants **`5` Gold**
 - New On-Hit Grants **`15` Mana**
 
+## Will of the Ancients
+- New If Champion is Ranged Grants 400 Max Health else 200 Max Health
+- New Grants **`20%` Cooldown Reduction from `10%`**
+- New Grants **`8% Movement Speed`**
+
 ## Infinity Edge
 - Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
 
 ## Morellonomicon
+- Only works if the Champion is Ranged
 - Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
 
 ## Thornmail
+- Only works if the Champion is Melee
 - Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
 
 ## The Black Cleaver
-- Semi Buffed
+- Semi Buffed & Only works if the Champion is Melee
 - On-Hit grants debuff on enemy that decreases **`35%` of Ar** for **`2` Seconds**
 - Self-Buff gives **`15%` Movement Speed** for **`5` Seconds**
 
@@ -36,7 +45,7 @@
 - On Activate gives **`500`+`35%` total Ap as Max Health** & Increase **`5`+`15%` of total Ap And `30%` of total Ad Ar & Mr for `8` Seconds** & increased movement speed by **`5%` for `2` Seconds** [doesn't work for allies].
 
 ## Ravenous Hydra
-- This item is Semi Buffed
+- This item is Semi Buffed & Only works if the Champion is Melee
 - Activate , damage applies Ad for **`80%` of total attack damage**
 - On-Hit , damage applies Ad for **`60%` of total attack damage** & **`25%` Ap of total abbility power**
 - It also Heals based on Lifesteal when On activate
