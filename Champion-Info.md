@@ -25,4 +25,4 @@
 - W Cooldown has been Decreased from **`20` Seconds to `15` Seconds to all Levels**
 - W Passive Stacks on Unit Kill **`10` Max Health instead of `2`**
 - W Active Grants instead of Shield -> **`135 + 0.12%` Max Health as Health**
-- W Active Grants **`65%` Attack Speed for `6` Seconds & **
+- W Active Grants **`65%` Attack Speed for `6` Seconds & `15%` Movement Speed for 2 Seconds**
