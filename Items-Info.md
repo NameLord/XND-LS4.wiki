@@ -16,7 +16,7 @@
 - New On-Hit Grants **`5` Max Health Permanently only if you have above `4000` Max Hp**
 
 ## Ardent Censer
-- All of your Ad is converted into Ap
+- All of your Ad is converted into Ap Calculated [Total AD + 55%]
 - New On-Hit Grants **`5` Gold**
 - New On-Hit Grants **`15` Mana**
 
