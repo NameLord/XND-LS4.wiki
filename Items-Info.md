@@ -21,9 +21,9 @@
 - New On-Hit Grants **`15` Mana**
 
 ## Will of the Ancients
-- New If Champion is Ranged Grants 450 Max Health & 350 Max Mana & Extra 45 Ap else 200 Max Health
+- New If Champion is Ranged Grants **`450` Max Health & `350` Max Mana & Extra `45` Ap else `200` Max Health**
 - New Grants **`20%` Cooldown Reduction from `10%`**
-- New Grants **`8% Movement Speed`**
+- New Grants **`8%` Movement Speed**
 
 ## Infinity Edge
 - Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
