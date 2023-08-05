@@ -46,7 +46,7 @@
 
 ## Locket of the Iron Solari
 - This item is semi-reworked
-- On Activate Grants **`500` `35%` Ap Max Health & `25`+ TRUE RESIST & `2%` Size for `5` Seconds ** [doesn't work for allies].
+- On Activate Grants **`500` `35%` Ap Max Health & `25`+ TRUE RESIST & `2%` Size for `5` Seconds** [doesn't work for allies].
 
 ## Ravenous Hydra
 - This item is Semi Buffed & Only works if the Champion is Melee
