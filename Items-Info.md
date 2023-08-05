@@ -13,9 +13,13 @@
 
 ## Twin Shadow
 
+## Mikael's Crucible
+- Used in Self or Ally Grants **Dendro Phorbius** Effect
+- [Dendro Phorbius] = **20% Movement Speed for `3` Seconds & 350 Health**
+
 ## Ardent Censer
 - Only works for Soraka
-- All of your Ad is converted into Ap Calculated [Total AD + 85%]
+- All of your Ad is converted into Ap Calculated **[Total AD + `85%`]**
 - New On-Hit Grants **`5` Gold**
 - New On-Hit Grants **`15` Mana**
 
@@ -25,15 +29,15 @@
 - New Grants **`8%` Movement Speed**
 
 ## Infinity Edge
-- Now Applies On-Hit **Grevious** Wounds for **`6` Seconds**
+- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
 
 ## Morellonomicon
 - Only works if the Champion is Ranged
-- Now Applies On-Hit **Grevious** Wounds for **`6` Seconds**
+- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
 
 ## Thornmail
 - Only works if the Champion is Melee
-- Now Applies On-Hit **Grevious** Wounds for **`6` Seconds**
+- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
 
 ## The Black Cleaver
 - Semi Buffed & Only works if the Champion is Melee
@@ -42,7 +46,7 @@
 
 ## Locket of the Iron Solari
 - This item is semi-reworked
-- On Activate gives **`500`+`35%` total Ap as Max Health** & Increase **`5`+`15%` of total Ap And `30%` of total Ad Ar & Mr for `8` Seconds** & increased movement speed by **`5%` for `2` Seconds** [doesn't work for allies].
+- On Activate Grants **`500` `35%` Ap Max Health & `25`+ TRUE RESIST & 2% Size for 5 Seconds ** [doesn't work for allies].
 
 ## Ravenous Hydra
 - This item is Semi Buffed & Only works if the Champion is Melee
