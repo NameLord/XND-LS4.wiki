@@ -27,6 +27,7 @@
 - Cooldown Reduction from **`10%` -> `20%`**
 - Magic Resist from **`40` -> `65`**
 - Mana Regeneration from **`100%` -> `150%`**
+- New **`10%` Movement Speed**
 
 ## Ravenous Hydra
 - This item is Semi Buffed & Only works if the Champion is Melee
