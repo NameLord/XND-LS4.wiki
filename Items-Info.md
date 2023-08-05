@@ -11,12 +11,6 @@
 - Only works if the Champion is Melee
 - New On-Hit Grants **`10` Max Health Permanently only if you have above `4000` Max Hp**
 
-## Twin Shadow
-
-## Mikael's Crucible
-- Used in Self or Ally Grants **Dendro Phorbius** Effect
-- [**Dendro Phorbius**] = **20% Movement Speed for `3` Seconds & 350 Health**
-
 ## Ardent Censer
 - Only works for Soraka
 - All of your Ad is converted into Ap Calculated **[Total AD + `85%`]**
