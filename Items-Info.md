@@ -22,16 +22,17 @@
 - New Grants **`20%` Cooldown Reduction from `10%`**
 - New Grants **`8%` Movement Speed**
 
-## Infinity Edge
-- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
+## Mikael's Crucible
+- Since it will be Non-Working Item, i mean activable the stats will be Buffed a little bit.
+- Cooldown Reduction from **`10%` -> `20%`**
+- Magic Resist from **`40` -> `65`**
+- Mana Regeneration from **`100%` -> `150%`**
 
-## Morellonomicon
-- Only works if the Champion is Ranged
-- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
-
-## Thornmail
-- Only works if the Champion is Melee
-- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
+## Ravenous Hydra
+- This item is Semi Buffed & Only works if the Champion is Melee
+- Activate , damage applies Ad for **`80%` of total attack damage**
+- On-Hit , damage applies Ad for **`60%` of total attack damage** & **`25%` Ap of total abbility power**
+- It also Heals based on Lifesteal when On activate
 
 ## The Black Cleaver
 - Semi Buffed & Only works if the Champion is Melee
@@ -42,8 +43,13 @@
 - This item is semi-reworked
 - On Activate Grants **`500` `35%` Ap Max Health & `25`+ TRUE RESIST & `2%` Size for `5` Seconds** [doesn't work for allies].
 
-## Ravenous Hydra
-- This item is Semi Buffed & Only works if the Champion is Melee
-- Activate , damage applies Ad for **`80%` of total attack damage**
-- On-Hit , damage applies Ad for **`60%` of total attack damage** & **`25%` Ap of total abbility power**
-- It also Heals based on Lifesteal when On activate
+## Infinity Edge
+- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
+
+## Morellonomicon
+- Only works if the Champion is Ranged
+- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
+
+## Thornmail
+- Only works if the Champion is Melee
+- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
