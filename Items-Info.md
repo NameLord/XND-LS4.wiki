@@ -14,6 +14,7 @@
 ## Twin Shadow
 
 ## Ardent Censer
+- Only works for Soraka
 - All of your Ad is converted into Ap Calculated [Total AD + 85%]
 - New On-Hit Grants **`5` Gold**
 - New On-Hit Grants **`15` Mana**
