@@ -25,15 +25,15 @@
 - New Grants **`8%` Movement Speed**
 
 ## Infinity Edge
-- Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
+- Now Applies On-Hit **Grevious** Wounds for **`6` Seconds**
 
 ## Morellonomicon
 - Only works if the Champion is Ranged
-- Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
+- Now Applies On-Hit **Grevious** Wounds for **`6` Seconds**
 
 ## Thornmail
 - Only works if the Champion is Melee
-- Now Applies On-Hit **Grevious** Wounds for **`3` Seconds**
+- Now Applies On-Hit **Grevious** Wounds for **`6` Seconds**
 
 ## The Black Cleaver
 - Semi Buffed & Only works if the Champion is Melee
