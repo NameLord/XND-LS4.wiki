@@ -15,7 +15,7 @@
 
 ## Mikael's Crucible
 - Used in Self or Ally Grants **Dendro Phorbius** Effect
-- [Dendro Phorbius] = **20% Movement Speed for `3` Seconds & 350 Health**
+- [**Dendro Phorbius**] = **20% Movement Speed for `3` Seconds & 350 Health**
 
 ## Ardent Censer
 - Only works for Soraka
