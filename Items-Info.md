@@ -42,7 +42,7 @@
 
 ## Locket of the Iron Solari
 - This item is semi-reworked
-- On Activate Grants **`500` `35%` Ap Max Health & `25`+ TRUE RESIST & `2%` Size for `5` Seconds** [doesn't work for allies].
+- On Activate Grants **`500` `35%` Ap Max Health & `25`+ TRUE RESIST & `10%` Size for `5` Seconds** [doesn't work for allies].
 
 ## Infinity Edge
 - Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
