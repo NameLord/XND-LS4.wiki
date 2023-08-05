@@ -1,6 +1,7 @@
 - Darius -> **Q , W , E** - Reccomended
 - Mordekaiser -> **Q , W , E , R** - Reccomended
 - Renekton -> **Q , W , E , R** - Reccomended
+- MasterYI -> **W , E , R** - ??? IDK
 - Katarina -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
 - Soraka -> **W** - Optional , Good for Support.
