@@ -9,7 +9,7 @@
 
 ## Warmog's Armor
 - Only works if the Champion is Melee
-- New On-Hit Grants **`10` Max Health Permanently only if you have above `4000` Max Hp**
+- New On-Hit Grants **`10` Max Health Permanently & 10 Current Mana only if you have above `4000` Max Hp**
 
 ## Ardent Censer
 - Only works for Soraka
