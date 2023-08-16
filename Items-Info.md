@@ -29,12 +29,6 @@
 - Mana Regeneration from **`100%` -> `150%`**
 - New Grants **`10%` Movement Speed**
 
-## Ravenous Hydra
-- This item is Semi Buffed & Only works if the Champion is Melee
-- Activate , damage applies Ad for **`80%` of total attack damage**
-- On-Hit , damage applies Ad for **`60%` of total attack damage** & **`25%` Ap of total abbility power**
-- It also Heals based on Lifesteal when On activate
-
 ## The Black Cleaver
 - Semi Buffed & Only works if the Champion is Melee
 - On-Hit grants debuff on enemy that decreases **`35%` of Ar** for **`2` Seconds**
