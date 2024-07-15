@@ -13,6 +13,7 @@
 - Q Active Grants **`35%` Movement Speed** for **`3` Seconds**
 
 ## Soraka
+- **At the moment her W doesn't work. Need to fix it.**
 - Each time you cast W on Ally increases your AP by 1 Flat Bonus **This cannot be increased if you have Grevious Wounds Effect**
 - W Mana Consume Increased Dramatically per Level.
 - W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` TRUE-RESIST for `2` Seconds & `150` Health + `75%` Ap Ratio & Deals in a 350 units range `25` + `30%` Ap Ratio AOE Magical Damage**
