@@ -1,7 +1,6 @@
 ## Regeneration Potion
 - Now gives Mana regeneration too for the same amount of health regen
 - The Duration is increased from **`15` to `30` Seconds**
-- The cost has been reduced from **`35` -> `15` Gold**
 
 ## Sunfire Cape
 - Only works if the Champion is Melee
@@ -39,6 +38,7 @@
 - On Activate Grants **`500` `35%` Ap Max Health & `25`+ TRUE RESIST & `10%` Size for `5` Seconds** [doesn't work for allies].
 
 ## Infinity Edge
+- Only works if the Champion is Melee
 - Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
 
 ## Morellonomicon
