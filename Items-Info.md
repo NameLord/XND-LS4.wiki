@@ -69,4 +69,4 @@
 ### Targon's Brace
 - On-Hit Grants **`7` Gold & `2%` Health back**.
 ### Face of the Mountain
-- On-Hit Grants **`12` Gold & `1%` Health & 3% Mana back**.
+- On-Hit Grants **`12` Gold & `1%` Health & `3%` Mana back**.
