@@ -63,6 +63,7 @@
 - On-Hit Grants **`8` Gold & `2%` Mana back**.
 ### Talisman of Ascension
 - On-Hit Grants **`15` Gold & `5%` Mana back**.
+- On-Hit Grants **`200` AP for `2` Seconds**
 - ---
 ### Relic Shield
 - On-Hit Grants **`3` Gold & `1%` Health back**.
@@ -70,3 +71,4 @@
 - On-Hit Grants **`7` Gold & `2%` Health back**.
 ### Face of the Mountain
 - On-Hit Grants **`12` Gold & `1%` Health & `3%` Mana back**.
+- On-Hit Grants **`100` AD for `2` Seconds**
