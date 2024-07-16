@@ -21,7 +21,8 @@
 - W Casted does not consume self health.
 
 ## Sion
-- W Cooldown has been Decreased from **`20` Seconds to `15` Seconds to all Levels**
+- W Cooldown has been Increased from **`20` Seconds to `30` Seconds to all Levels**
+- Basic Attacks Reduces W Cooldown by **`1` Second**.
 - W Passive Stacks on Unit/Champion Kill **`10` Max Health instead of `2` Max Health**
 - W Casted Grants instead of Shield -> **`135 + 0.12%` Max Health as Health**
 - W Casted Grants **`65%` Attack Speed for `6` Seconds**
