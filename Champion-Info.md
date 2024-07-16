@@ -18,10 +18,11 @@
 - W Casted Grants **`1` AP** Permanently. ( Works only if you don't have **`Grevious Wounds`** )
 - W Casted Grants **`5%` Movement Speed & `35%` Attack Speed & `65` TRUE-RESIST for `2` Seconds & `150` Health + `75%` Ap & Deals in a 350 units range `25` + `30%` Ap AOE Magic Damage**
 - W Casted Grants Also on Self **`150` Health + `95%` Ap**
-- W Active does not consume self health.
+- W Casted does not consume self health.
 
 ## Sion
 - W Cooldown has been Decreased from **`20` Seconds to `15` Seconds to all Levels**
 - W Passive Stacks on Unit/Champion Kill **`10` Max Health instead of `2` Max Health**
-- W Active Grants instead of Shield -> **`135 + 0.12%` Max Health as Health**
+- W Casted Grants instead of Shield -> **`135 + 0.12%` Max Health as Health**
+- W Casted Grants **`65%` Attack Speed for `6` Seconds**
 - R When Unlocked Grant **`1` AP** per Unit/Champion Killed
