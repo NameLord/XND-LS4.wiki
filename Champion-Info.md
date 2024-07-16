@@ -10,6 +10,10 @@
 
 ## Soraka
 - **At the moment her W doesn't work. Need to fix it.**
+- Her Mana at level 1 Changed from **`350.8` > `500.8`** to compensate from Her W Mana consumption drastically.
+- Mana Per level changed from **`60` > `95`**
+- Mana Regen Per level changed from **`0.08` > `0.14`**
+- Her Movement Speed Increased from **`325` > `350`**
 - W Mana Consume Increased Dramatically per Level.
 - W Casted Grants **`1` AP** Permanently. ( Works only if you don't have **`Grevious Wounds`** )
 - W Casted Grants **`5%` Movement Speed & `35%` Attack Speed & `65` TRUE-RESIST for `2` Seconds & `150` Health + `75%` Ap & Deals in a 350 units range `25` + `30%` Ap AOE Magic Damage**
