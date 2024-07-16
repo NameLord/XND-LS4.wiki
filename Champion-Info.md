@@ -10,11 +10,10 @@
 
 ## Soraka
 - **At the moment her W doesn't work. Need to fix it.**
-- Each time you cast W on Ally increases your AP by 1 Flat Bonus **This cannot be increased if you have Grevious Wounds Effect**
 - W Mana Consume Increased Dramatically per Level.
-- W Active Grants **`5%` Movement Speed & `35%` Attack Speed & `65` TRUE-RESIST for `2` Seconds & `150` Health + `75%` Ap Ratio & Deals in a 350 units range `25` + `30%` Ap Ratio AOE Magical Damage**
-- W At Max Level AOE Damage is Empowered **[New ->  `40` + `45%` Ap Ratio AOE True Damage]**
-- W Active Grants Also on Self **`150` Health + `95%` Ap Ratio & At Max Level she no longer heals herself but grants Increased AP Per W from `1` Ap per W ->> `10` Ap per W**
+- W Casted Grants **`1` AP** Permanently. ( Works only if you don't have **`Grevious Wounds`** )
+- W Casted Grants **`5%` Movement Speed & `35%` Attack Speed & `65` TRUE-RESIST for `2` Seconds & `150` Health + `75%` Ap & Deals in a 350 units range `25` + `30%` Ap AOE Magical Damage**
+- W Casted Grants Also on Self **`150` Health + `95%` Ap
 - W Active does not consume self health.
 
 ## Sion
