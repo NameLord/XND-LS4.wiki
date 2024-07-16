@@ -54,3 +54,19 @@
 ## Thornmail
 - Only works if the Champion is Melee
 - Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
+
+## Support Items ( **These items works only on Support Champions** )
+
+### Ancient Coin
+- On-Hit Grants **`5` Gold & `1%` Mana back**.
+### Nomad's Medallion
+- On-Hit Grants **`8` Gold & `2%` Mana back**.
+### Talisman of Ascension
+- On-Hit Grants **`15` Gold & `5%` Mana back**.
+- ---
+### Relic Shield
+- On-Hit Grants **`3` Gold & `1%` Health back**.
+### Targon's Brace
+- On-Hit Grants **`7` Gold & `2%` Health back**.
+### Face of the Mountain
+- On-Hit Grants **`12` Gold & `1%` Health & 3% Mana back**.
