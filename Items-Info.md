@@ -4,11 +4,11 @@
 
 ## Sunfire Cape
 - Only works if the Champion is Melee
-- New On-Hit burn Unit/Champion that deals **`2+0.03%` Health as Damage for 1 Second**
+- New On-Hit burn Unit/Champion that deals **`2` + `0.03%` Health as Damage** for **`1` Second**
 
 ## Liandry's Torment
 - Only works if the Champion is Ranged
-- On-Hit burn Unit/Champion for **`12 + 35% AP as Damage`** for 5 Seconds
+- On-Hit burn Unit/Champion for **`12` + `35%` AP as Damage** for **`5` Seconds**
 
 ## Warmog's Armor
 - Only works if the Champion is Melee
