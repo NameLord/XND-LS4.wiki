@@ -21,3 +21,4 @@
 - W Cooldown has been Decreased from **`20` Seconds to `15` Seconds to all Levels**
 - W Passive Stacks on Unit Kill **`10` Max Health instead of `2`**
 - W Active Grants instead of Shield -> **`135 + 0.12%` Max Health as Health**
+- R When Unlocked Grant 1 AP per Unit/Champion Killed
