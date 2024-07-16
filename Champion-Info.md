@@ -4,10 +4,6 @@
 ## Katarina
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
 
-## Taric
-- Q Active Self or Ally Grants also **`15` TRUE-RESIST for `3` Seconds**
-- W Active Shreds Enemy **`10%` of TRUE-RESIST for `4` Seconds**
-
 ## Darius
 - Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
 - Q Active Grants **`35%` Movement Speed** for **`3` Seconds**
