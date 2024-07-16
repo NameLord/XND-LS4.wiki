@@ -1,3 +1,6 @@
+# Known Issues
+- Sion Basic Attacks Reduces W Cooldown by 1 Seconds BUT if you have More than 1% Cooldown Reduction the Basic Attack no longer reduces it but increases the Cooldown by Flat/Percent Amount, Based on Cooldown Reduction.
+
 ### Remember these short words
 - **TRUE-RESIST** = Armor and Magic Resist
 
