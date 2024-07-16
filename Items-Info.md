@@ -4,17 +4,15 @@
 
 ## Sunfire Cape
 - Only works if the Champion is Melee
-- New On-Hit Grants burns to the unit that deals **`2+0.03%` Health as Damage for 1 Second**
+- New On-Hit burn Unit/Champion that deals **`2+0.03%` Health as Damage for 1 Second**
+
+## Liandry's Torment
+- Only works if the Champion is Ranged
+- On-Hit burn Unit/Champion for **`12 + 35% AP as Damage`** for 5 Seconds
 
 ## Warmog's Armor
 - Only works if the Champion is Melee
 - New On-Hit Grants **`10` Max Health Permanently & 10 Current Mana only if you have above `4000` Max Hp**
-
-## Ardent Censer
-- Only works for Soraka
-- All of your Ad is converted into Ap Calculated **[Total AD + `85%`]**
-- New On-Hit Grants **`5` Gold**
-- New On-Hit Grants **`15` Mana**
 
 ## Will of the Ancients
 - New If Champion is Ranged Grants **`450` Max Health & `350` Max Mana & Extra `45` Ap else `200` Max Health**
