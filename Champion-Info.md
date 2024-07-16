@@ -12,8 +12,8 @@
 - **At the moment her W doesn't work. Need to fix it.**
 - W Mana Consume Increased Dramatically per Level.
 - W Casted Grants **`1` AP** Permanently. ( Works only if you don't have **`Grevious Wounds`** )
-- W Casted Grants **`5%` Movement Speed & `35%` Attack Speed & `65` TRUE-RESIST for `2` Seconds & `150` Health + `75%` Ap & Deals in a 350 units range `25` + `30%` Ap AOE Magical Damage**
-- W Casted Grants Also on Self **`150` Health + `95%` Ap
+- W Casted Grants **`5%` Movement Speed & `35%` Attack Speed & `65` TRUE-RESIST for `2` Seconds & `150` Health + `75%` Ap & Deals in a 350 units range `25` + `30%` Ap AOE Magic Damage**
+- W Casted Grants Also on Self **`150` Health + `95%` Ap**
 - W Active does not consume self health.
 
 ## Sion
