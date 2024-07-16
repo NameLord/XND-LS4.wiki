@@ -28,6 +28,10 @@
 - Mana Regeneration from **`100%` -> `150%`**
 - New Grants **`10%` Movement Speed**
 
+## Rilay's Crystal Scepter
+- Only works if the Champion is Ranged
+- On-Hit Slows Unit/Champion by **`25%` for `4` Seconds**
+
 ## The Black Cleaver
 - Semi Buffed & Only works if the Champion is Melee
 - On-Hit grants debuff on enemy that decreases **`35%` of Ar** for **`2` Seconds**
@@ -36,6 +40,10 @@
 ## Locket of the Iron Solari
 - This item is semi-reworked
 - On Activate Grants **`500` `35%` Ap Max Health & `25`+ TRUE RESIST & `10%` Size for `5` Seconds** [doesn't work for allies].
+
+## Frozen Mallet
+- Only works if the Champion is Melee
+- On-Hit Slows Unit/Champion by **`40%` for `1.5` Seconds**
 
 ## Infinity Edge
 - Only works if the Champion is Melee
