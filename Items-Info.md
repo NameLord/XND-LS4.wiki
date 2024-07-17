@@ -32,10 +32,10 @@
 
 ## Athene's Unholy Grail
 - On-Hit Unit/Champion restores **Flat amount per Level Mana** back, Check below.
-- Level 8 = 15 Mana
-- Level 12 = 25 Mana
-- Level 15 = 30 Mana
-- Level 18 = 50 Mana & 8% Movement Speed for 2 Seconds
+- Level **`8`** = **`15` Mana**
+- Level **`12`** = **`25` Mana**
+- Level **`15`** = **`30` Mana**
+- Level **`18`** = **`50` Mana & `8%` Movement Speed for `2` Seconds**.
 
 ## The Black Cleaver
 - Semi Buffed & Only works if the Champion is Melee
