@@ -3,7 +3,7 @@
 - No Boots because he needs the sixth item.
 ***
 - Recommended Items
-1. `Banner of Command`, While there are Units/Champions near you grants you 100 Armor & Magic Resist.
+1. `Banner of Command`, A lot of Armor & Magic Resistance
 2. `Frozen Mallet`, For Slowing Enemies that runs faster than Sion.
 3. `Warmog's Armor`, More Health Stacking beyiond its limits.. ( **BUY THIS FIRST** )
 4. `Thornmail`, Grevious wounds for Anti-Heal.
