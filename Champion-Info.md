@@ -13,8 +13,9 @@
 
 ## Sion
 - Armor & Magic Resist Starts from 0.
+- Armor & Magic Resist Per Level won't increase.
 - W Cooldown has been Increased from **`20` Seconds to `30` Seconds to all Levels**
-- Basic Attacks Reduces W Cooldown by **`1` Second**.
+- Basic Attacks Reduces W Cooldown by **`1.5` Second**.
 - W Passive Stacks on Unit/Champion Kill **`10` Max Health instead of `2` Max Health**
 - W Casted Grants instead of Shield -> **`135 + 0.12%` Max Health as Health**
 - W Casted Grants **`65%` Attack Speed for `6` Seconds**
