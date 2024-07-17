@@ -39,8 +39,10 @@
 
 ## The Black Cleaver
 - Semi Buffed & Only works if the Champion is Melee
-- On-Hit grants debuff on enemy that decreases **`35%` of Ar** for **`2` Seconds**
-- Self-Buff gives **`15%` Movement Speed** for **`5` Seconds**
+- On-Hit grants debuff on enemy that decreases **`35%`  AR** for **`2` Seconds** & Gives self **`15%` Movement Speed** for **`5` Seconds**
+
+## Last Whisper
+- On-Hit grants debuff on enemy that decreases **`75%` AR** for **`1` Second** & Gives self **10% Reduced Movement Speed** for **`1` Second**
 
 ## Locket of the Iron Solari
 - This item is semi-reworked
