@@ -42,7 +42,7 @@
 - On-Hit grants debuff on enemy that decreases **`35%`  AR** for **`2` Seconds** & Gives self **`15%` Movement Speed** for **`5` Seconds**
 
 ## Last Whisper
-- On-Hit grants debuff on enemy that decreases **`75%` AR** for **`1` Second** & Gives self **10% Reduced Movement Speed** for **`1` Second**
+- On-Hit grants debuff on enemy that decreases **`75%` AR** for **`1` Second** & Gives self **`10%` Reduced Movement Speed** for **`1` Second**
 
 ## Locket of the Iron Solari
 - This item is semi-reworked
