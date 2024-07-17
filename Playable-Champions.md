@@ -4,4 +4,4 @@
 - Katarina -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
 - Talon -> **Q , W , E** - Reccomended
-- Soraka -> **W** - Optional , Good for Support.
+- Lulu -> **W , E , R** - Optional , Good for Support.
