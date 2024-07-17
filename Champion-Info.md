@@ -14,7 +14,7 @@
 ## Sion
 - Armor & Magic Resist Starts from **`0`**.
 - Armor & Magic Resist Per Level won't increase.
-- Per Level Up you gain **`3%` Crit Chance.**
+- Per Level Up you gain **`3%` Crit Chance, A total of `54%` Crit Chance at Max Level**
 - W Cooldown has been Increased from **`20` Seconds to `30` Seconds to all Levels**
 - Basic Attacks Reduces W Cooldown by **`1.5` Second**.
 - W Passive Stacks on Unit/Champion Kill **`10` Max Health instead of `2` Max Health**
