@@ -18,7 +18,7 @@
 - Per Level Up you gain **`3%` Crit Chance, A total of `54%` Crit Chance at Max Level**.
 - W Cooldown has been Increased from **`20` Seconds to `30` Seconds to all Levels**
 - W Mana cost increased Dramatically ( **`65`, `95`, `130`, `180`, `250`** )
-- Basic Attacks Reduces W Cooldown by **`1.5` Second**.
+- Basic Attacks Reduces W Cooldown by **`2` Second**.
 - W Passive Stacks on Unit/Champion Kill **`10` Max Health instead of `2` Max Health**
 - W Casted Grants instead of Shield -> **`135 + 0.12%` Max Health as Health**
 - W Casted Grants **`65%` Attack Speed for `6` Seconds**
