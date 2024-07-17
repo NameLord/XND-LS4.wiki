@@ -44,7 +44,7 @@
 
 ## Locket of the Iron Solari
 - This item is semi-reworked
-- On Activate Grants **`500` `35%` Ap Max Health & `25`+ TRUE RESIST & `10%` Size for `5` Seconds** [doesn't work for allies].
+- On Activate Grants **`500` + `35%` Ap as Max Health & `45` TRUE RESIST & `10%` Size for `5` Seconds** [doesn't work for allies].
 
 ## Frozen Mallet
 - Only works if the Champion is Melee
