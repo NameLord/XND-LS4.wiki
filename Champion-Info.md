@@ -21,5 +21,5 @@
 - W Passive Stacks on Unit/Champion Kill **`10` Max Health instead of `2` Max Health**
 - W Casted Grants instead of Shield -> **`135 + 0.12%` Max Health as Health**
 - W Casted Grants **`65%` Attack Speed for `6` Seconds**
-- W After it has been casted about **`2` Seconds** delay it will shockwave for **`25` + `5%` Max Health as Damage**
+- W Casted Shockwaves for **`25` + `5%` Max Health as Damage**
 - R When Unlocked Grant **`1` AP** per Unit/Champion Killed
