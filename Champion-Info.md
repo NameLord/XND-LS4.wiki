@@ -19,7 +19,7 @@
 - W Mana cost increased Dramatically ( **`65`, `95`, `130`, `180`, `250`** )
 - Basic Attacks Reduces W Cooldown by **`2` Second**.
 - W Passive Stacks on Unit/Champion Kill **`10` Max Health instead of `2` Max Health**
-- W Casted Grants instead of Shield -> **`135 + 0.12%` Max Health as Health**
+- W Casted Grants instead of Shield -> **`135 + 0.12%` Max Health + `15` Per Level as Health**
 - W Casted Grants **`65%` Attack Speed for `6` Seconds**
 - W Casted Shockwaves for **`25` + `5%` Max Health as Damage**
 - R When Unlocked Grant **`1` AP** per Unit/Champion Killed
