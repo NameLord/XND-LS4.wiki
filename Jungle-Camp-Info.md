@@ -5,4 +5,5 @@ Per Level ( **`410`, `450`, `520`, `590`, `635`, `700`, `750`, `835`, `900`, `94
 ### Jungle System has been improved.
 
 - All Monsters gold drop on death are doubled.
+- All Monsters Health increased per champion level, changed them so its harder to kill.
 - Crabs spawn twice
