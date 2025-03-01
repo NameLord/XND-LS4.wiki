@@ -3,7 +3,7 @@
 - The Duration is increased from **`15` to `30` Seconds**
 
 ## Boots of Adaptivity aKa -> Boots of Swiftness
-- For Melee: Gain 95 Movement Speed
+- For Melee: Gain 95 Movement Speed & 15 Armor/Magic Resist
 - For Ranged: Gain 45% Attack Speed & 60 Movement Speed
 
 ## Sunfire Cape
