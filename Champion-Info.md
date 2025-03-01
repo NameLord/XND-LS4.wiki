@@ -8,6 +8,7 @@
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
 
 ## Darius
+- Passive Hemorrhage: Bleed Damage over-time is doubled
 - Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
 - Q Active Grants **`35%` Movement Speed** for **`3` Seconds**
 
