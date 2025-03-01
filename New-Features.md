@@ -6,6 +6,3 @@
 
 # Red & Blue Buff
 - Works on the New Summoner Rift Map.
-
-# Turrets can now stack Max Health
-- On Any Entity hit they gain 10 Max Health.
