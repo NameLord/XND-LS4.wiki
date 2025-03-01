@@ -4,7 +4,7 @@
 
 ## Boots of Adaptivity aKa -> Boots of Swiftness
 - For Melee: Gain 95 Movement Speed
-- For Ranged: Gain 45% Attack Speed
+- For Ranged: Gain 45% Attack Speed & 60 Movement Speed
 
 ## Sunfire Cape
 - Only works if the Champion is Melee
