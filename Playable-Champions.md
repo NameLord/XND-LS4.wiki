@@ -1,7 +1,3 @@
 - Darius -> **Q , W , E** - Reccomended
-- Mordekaiser -> **Q , W , E , R** - Reccomended
-- Renekton -> **Q , W , E , R** - Reccomended
 - Katarina -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
-- Talon -> **Q , W , E** - Reccomended
-- Lulu -> **W , E , R** - Optional , Good for Support.
