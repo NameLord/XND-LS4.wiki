@@ -14,6 +14,10 @@
 - Only works if the Champion is Ranged
 - On-Hit burn Unit/Champion for **`12` + `35%` AP as Damage** for **`5` Seconds**
 
+## Phantom Dancer
+- This item works only for Ranged Champions
+- For every 0.5 Range gives extra 1% Attack Speed
+
 ## Warmog's Armor
 - Only works if the Champion is Melee
 - New On-Hit Grants **`10` Max Health Permanently & 10 Current Mana only if you have above `4000` Max Hp**
