@@ -6,7 +6,7 @@
 - For Melee: Gain 95 Movement Speed & 15 Armor/Magic Resist
 - For Ranged: Gain 50% Attack Speed & 65 Movement Speed
 - ---
-- Equiped on Sion: +5% Size | +10% Max Health / Must be equipped as the last item build, or when you feel like it.
+- [SPECIAL] Equiped on Sion: +5% Size | +10% Max Health / Must be equipped as the last item build, or when you feel like it.
 
 ## Sunfire Cape
 - Only works if the Champion is Melee
