@@ -2,6 +2,10 @@
 - Now gives Mana regeneration too for the same amount of health regen
 - The Duration is increased from **`15` to `30` Seconds**
 
+## Boots of Adaptivity aKa -> Boots of Swiftness
+- For Melee: Gain 95 Movement Speed
+- For Ranged: Gain 45% Attack Speed
+
 ## Sunfire Cape
 - Only works if the Champion is Melee
 - New On-Hit burn Unit/Champion that deals **`2` + `0.03%` Health as Damage** for **`1` Second**
