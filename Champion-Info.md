@@ -5,7 +5,7 @@
 - **TRUE-RESIST** = Armor and Magic Resist
 
 ## Caitlyn
-- She starts with 801 Attack Range but with even lower Health & Health per level.
+- She starts with 749 Attack Range but with even lower Health & Health per level.
 - Her Q does **`[ 20 | 80 | 180 | 300 | 600 ]`** Per Level Damage + **`130%`** of Total AD.
 - Her Q also Slows Enemies by **`25%`** for **`1`** Second.
 - Her E Reduce Armor by **`10%`** for **`3`** Seconds.
