@@ -6,7 +6,9 @@
 
 ## Caitlyn
 - Her Q does **`[ 20 | 80 | 180 | 300 | 600 ]`** Per Level Damage + **`130%`** of Total AD.
-- Her Q also Slows Enemies by **25%** for **1** Second.
+- Her Q also Slows Enemies by **`25%`** for **`1`** Second.
+- Her E Reduce Armor by **`10%`** for **`3`** Seconds.
+- Her Ultimate is the real Deal when maxed, she does max of **`6969`** Physical Damage with no scaling & Applies Slow by **`99%`** for **`2`** seconds
 
 ## Katarina
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
