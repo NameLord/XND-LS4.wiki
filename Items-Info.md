@@ -22,7 +22,7 @@
 - Unit/Champion Killed Grants 1 Permanent Armor
 
 ## Phantom Dancer
-- [Melee] [On-Hit] Gain 0.01% Attack Speed
+- [Melee] [On-Hit] Gain 0.003% Attack Speed
 - [Ranged]For every **`15`** Range gives extra **`0.5%`** Crit Chance
 
 ## Warmog's Armor
