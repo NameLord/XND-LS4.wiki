@@ -8,7 +8,7 @@
 
 ## Sunfire Cape
 - Only works if the Champion is Melee
-- [On-Hit] burn Unit/Champion that deals **`2` + `0.03%` Health as Damage** for **`1` Second**
+- When near an Unit/Champion burn it for **`2` + `0.03%` Health as Damage**
 
 ## Liandry's Torment
 - Only works if the Champion is Ranged
