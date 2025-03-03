@@ -23,9 +23,8 @@
 - New On-Hit Grants **`10` Max Health Permanently & 10 Current Mana only if you have above `4000` Max Hp**
 
 ## Will of the Ancients
-- New If Champion is Ranged Grants **`450` Max Health & `350` Max Mana & Extra `45` Ap else `200` Max Health**
-- New Grants **`20%` Cooldown Reduction from `10%`**
-- New Grants **`8%` Movement Speed**
+- New Grants **`25%` Cooldown Reduction from `10%`**
+- New Grants **`10%` Movement Speed**
 
 ## Mikael's Crucible
 - Since it will be Non-Working Item, i mean activable the stats will be Buffed a little bit.
