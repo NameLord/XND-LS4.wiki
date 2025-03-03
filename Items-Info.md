@@ -18,6 +18,9 @@
 - For Melee: Grants **`20%`** Life-steal / **`10%`** Omni-Vamp / [On-Hit] Bleed them for **`7`** + **`12%`** AD Physical Damage over **`3`** Seconds, While at Above **`95%`** Health, Apply **Grevious Wounds** for **`9.5`** Seconds
 - For Ranged: Doesn't Grant anything But [On-Hit] Bleed them for **`12`** + **`185%`** Crit Chance Physical Damage over **`5.5`** Seconds.
 
+## Frozen Heart
+- Unit/Champion Killed Grants 1 Permanent Armor
+
 ## Phantom Dancer
 - This item works only for Ranged Champions
 - For every **`15`** Range gives extra **`0.5%`** Crit Chance
