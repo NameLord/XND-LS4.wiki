@@ -16,7 +16,7 @@
 
 ## Phantom Dancer
 - This item works only for Ranged Champions
-- For every 5 Range gives extra 1% Attack Speed
+- For every **`5`** Range gives extra **`1%`** Attack Speed
 
 ## Warmog's Armor
 - Only works if the Champion is Melee
@@ -57,8 +57,8 @@
 - [On-Hit] Slows Unit/Champion by **`40%`** for **`1.5`** Seconds
 
 ## Infinity Edge
-- No longer grants 25% Crit Chance on having the Item.
-- [On-Hit] Grants 100% Crit Chance for 1.5 Seconds
+- No longer grants **`25%`** Crit Chance on having the Item.
+- [On-Hit] Grants **`100%`** Crit Chance for **`1.5`** Seconds
 - [On-Hit] **Grevious Wounds** for **`9.5`** Seconds
 
 ## Morellonomicon
