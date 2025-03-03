@@ -8,19 +8,19 @@
 
 ## Sunfire Cape
 - Only works if the Champion is Melee
-- New On-Hit burn Unit/Champion that deals **`2` + `0.03%` Health as Damage** for **`1` Second**
+- [On-Hit] burn Unit/Champion that deals **`2` + `0.03%` Health as Damage** for **`1` Second**
 
 ## Liandry's Torment
 - Only works if the Champion is Ranged
-- On-Hit burn Unit/Champion for **`12` + `85%` AP as Damage** for **`5` Seconds**
+- [On-Hit] burn Unit/Champion for **`12` + `85%` AP as Damage** for **`5` Seconds**
 
 ## Phantom Dancer
 - This item works only for Ranged Champions
-- For every 0.5 Range gives extra 1% Attack Speed
+- For every 5 Range gives extra 1% Attack Speed
 
 ## Warmog's Armor
 - Only works if the Champion is Melee
-- New On-Hit Grants **`10` Max Health Permanently & 10 Current Mana only if you have above `4000` Max Hp**
+- [On-Hit] Grants **`10` Max Health Permanently & 10 Current Mana only if you have above `4000` Max Hp**
 
 ## Will of the Ancients
 - New Grants **`25%` Cooldown Reduction from `10%`**
@@ -35,10 +35,10 @@
 
 ## Rilay's Crystal Scepter
 - Only works if the Champion is Ranged
-- On-Hit Slows Unit/Champion by **`25%` for `4` Seconds**
+- [On-Hit] Slows Unit/Champion by **`25%` for `4` Seconds**
 
 ## Athene's Unholy Grail
-- On-Hit Unit/Champion restores **Flat amount per Level Mana** back, Check below.
+- [On-Hit] Unit/Champion restores **Flat amount per Level Mana** back, Check below.
 - Level **`8`** = **`15` Mana**
 - Level **`12`** = **`25` Mana**
 - Level **`15`** = **`30` Mana**
@@ -46,7 +46,7 @@
 
 ## The Black Cleaver
 - Semi Buffed & Only works if the Champion is Melee
-- On-Hit grants debuff on enemy that decreases **`35%`  AR** for **`2` Seconds** & Gives self **`15%` Movement Speed** for **`5` Seconds**
+- [On-Hit] grants debuff on enemy that decreases **`35%`  AR** for **`2` Seconds** & Gives self **`15%` Movement Speed** for **`5` Seconds**
 
 ## Locket of the Iron Solari
 - This item is semi-reworked
@@ -54,16 +54,17 @@
 
 ## Frozen Mallet
 - Only works if the Champion is Melee
-- On-Hit Slows Unit/Champion by **`40%` for `1.5` Seconds**
+- [On-Hit] Slows Unit/Champion by **`40%`** for **`1.5`** Seconds
 
 ## Infinity Edge
 - Only works if the Champion is Melee
-- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
+- [On-Hit] Grants **`2%`** Crit, Stacks Infinitely. Crit beyond the **`100%`** Grants permanent **`0.1`** AD
+- Now Applies [On-Hit] **Grevious Wounds** for **`6`** Seconds
 
 ## Morellonomicon
 - Only works if the Champion is Ranged
-- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
+- Now Applies [On-Hit] **Grevious Wounds** for **`6`** Seconds
 
 ## Thornmail
 - Only works if the Champion is Melee
-- Now Applies On-Hit **Grevious Wounds** for **`6` Seconds**
+- Now Applies [On-Hit] **Grevious Wounds** for **`6`** Seconds
