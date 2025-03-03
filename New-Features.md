@@ -4,5 +4,8 @@
 - His Q if has Grevious Wounds Heals for **`5` Flat + `15%` AD**
 - Else if he has not instead heals for **`25` + `40%` AD**
 
+# Increased All Melee Champions Range
+- From their normal range its increased to 250
+
 # Red & Blue Buff
 - Works on the New Summoner Rift Map.
