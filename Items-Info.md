@@ -22,8 +22,8 @@
 - Unit/Champion Killed Grants 1 Permanent Armor
 
 ## Phantom Dancer
-- This item works only for Ranged Champions
-- For every **`15`** Range gives extra **`0.5%`** Crit Chance
+- [Melee] [On-Hit] Gain 0.01% Attack Speed
+- [Ranged]For every **`15`** Range gives extra **`0.5%`** Crit Chance
 
 ## Warmog's Armor
 - Only works if the Champion is Melee
