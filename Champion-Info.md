@@ -4,11 +4,15 @@
 ### Remember these short words
 - **TRUE-RESIST** = Armor and Magic Resist
 
+## Caitlyn
+- Her Q does **`[ 20 | 80 | 180 | 300 | 600 ]`** Per Level Damage + **`130%`** of Total AD.
+- Her Q also Slows Enemies by **25%** for **1** Second.
+
 ## Katarina
 - Her W Movement Speed Duration increased from **`1` Second to `2.5` Seconds**
 
 ## Darius
-- Passive Hemorrhage: Bleed Damage over-time is doubled
+- Passive Hemorrhage: Bleed Damage over-time is doubled.
 - Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
 - Q Active Grants **`35%` Movement Speed** for **`3` Seconds**
 
