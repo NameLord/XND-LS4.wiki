@@ -5,7 +5,7 @@
 ## Boots of Adaptivity aKa -> Boots of Swiftness
 - For Melee: Gain **`95`** Movement Speed & **`15`** Armor/Magic Resist
 - For Ranged: Gain **`50%`** Attack Speed & **`65`** Movement Speed
-- [Special]: if equipped on Caitlyn she gets extra 200 Attack Range but no bonusses.
+- [Special]: If equipped on Caitlyn she gets extra **`200`** Attack Range but no Bonusses.
 
 ## Sunfire Cape
 - Only works if the Champion is Melee
