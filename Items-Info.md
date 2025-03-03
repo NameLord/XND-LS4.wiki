@@ -57,14 +57,14 @@
 - [On-Hit] Slows Unit/Champion by **`40%`** for **`1.5`** Seconds
 
 ## Infinity Edge
-- Only works if the Champion is Melee
-- [On-Hit] Grants **`2%`** Crit, Stacks Infinitely. Crit beyond the **`100%`** Grants permanent **`0.1`** AD
-- Now Applies [On-Hit] **Grevious Wounds** for **`6`** Seconds
+- No longer grants 25% Crit Chance on having the Item.
+- [On-Hit] Grants 100% Crit Chance for 1.5 Seconds
+- Now Applies [On-Hit] **Grevious Wounds** for **`9.5`** Seconds
 
 ## Morellonomicon
 - Only works if the Champion is Ranged
-- Now Applies [On-Hit] **Grevious Wounds** for **`6`** Seconds
+- Now Applies [On-Hit] **Grevious Wounds** for **`9.5`** Seconds
 
 ## Thornmail
 - Only works if the Champion is Melee
-- Now Applies [On-Hit] **Grevious Wounds** for **`6`** Seconds
+- Now Applies [On-Hit] **Grevious Wounds** for **`9.5`** Seconds
