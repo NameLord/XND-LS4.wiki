@@ -14,8 +14,7 @@
 
 ## Darius
 - Passive Hemorrhage: Bleed Damage over-time is doubled.
-- Q Passive On-Hit Grants **`15%` Movement Speed** for **`3` Seconds**
-- Q Active Grants **`35%` Movement Speed** for **`3` Seconds**
+- Q Active Grants **`45%` Movement Speed** for **`2` Seconds**
 
 ## Sion
 - Your Health & Mana Don't Regenerate.
