@@ -6,6 +6,7 @@
 - For Melee: Gain **`95`** Movement Speed & **`15`** Armor/Magic Resist
 - For Ranged: Gain **`50%`** Attack Speed & **`65`** Movement Speed
 - [Special]: If equipped on Caitlyn she gets extra **`200`** Attack Range but no Bonusses.
+- [Special]: If equipped on Sion he gets extra **`35`** Armor/Magic Resist.
 
 ## Sunfire Cape
 - Only works if the Champion is Melee
