@@ -16,7 +16,7 @@
 
 ## Phantom Dancer
 - This item works only for Ranged Champions
-- For every **`5`** Range gives extra **`1%`** Attack Speed
+- For every **`5`** Range gives extra **`1%`** Attack Speed & **`0.5%`** Crit Chance
 
 ## Warmog's Armor
 - Only works if the Champion is Melee
