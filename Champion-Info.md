@@ -7,7 +7,7 @@
 ## Caitlyn
 - She starts with 800 Attack Range but with even lower Health & Health per level.
 - Her Q does **`[ 20 | 120 | 235 | 450 | 850 ]`** Per Level Damage + **`130%`** of Total AD.
-- Her Q if you have exactly 150% or Above Crit Chance the damage doubles dramatically.
+- Her Q if you have exactly **`150%`** or Above Crit Chance the damage doubles dramatically.
 - Her W Stuns for **`4`** Seconds
 
 ## Katarina
