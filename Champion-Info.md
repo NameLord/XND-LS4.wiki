@@ -15,6 +15,7 @@
 ## Darius
 - Passive Hemorrhage: Bleed Damage over-time is doubled.
 - Q Active Grants **`45%` Movement Speed** for **`2` Seconds**
+- W Stun: Instead of 1 Second Stun Grants 5 Seconds Stun. But his Ability won't damage anymore.
 
 ## Sion
 - Your Health & Mana Don't Regenerate.
