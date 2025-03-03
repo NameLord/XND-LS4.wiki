@@ -49,9 +49,6 @@
 - Semi Buffed & Only works if the Champion is Melee
 - On-Hit grants debuff on enemy that decreases **`35%`  AR** for **`2` Seconds** & Gives self **`15%` Movement Speed** for **`5` Seconds**
 
-## Last Whisper
-- On-Hit grants debuff on enemy that decreases **`75%` AR** for **`1` Second** & Gives self **`10%` Reduced Movement Speed** for **`1` Second**
-
 ## Locket of the Iron Solari
 - This item is semi-reworked
 - On Activate Grants **`500` + `35%` Ap as Max Health & `45` TRUE RESIST & `10%` Size for `5` Seconds** [doesn't work for allies].
