@@ -13,6 +13,9 @@
 ## Katarina
 - Her W Movement Speed Duration increased from **`1`** Second to **`2.5`** Seconds
 
+## Tryndamere
+- His Ultimate also Grants **`100%`** Movement Speed for the duration of the ability
+
 ## Darius
 - Passive Hemorrhage: Bleed Damage over-time is doubled.
 - Q Active Grants **`45%`** Movement Speed for **`2`** Seconds
