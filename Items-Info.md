@@ -8,15 +8,15 @@
 
 ## Sunfire Cape
 - Only works if the Champion is Melee
-- When near an Unit/Champion burn it for **`20` + `0.03%` Health as Magic Damage**
+- When near an Unit/Champion burn it for **`20`** + **`0.03%`** Health as Magic Damage
 
 ## Liandry's Torment
 - Only works if the Champion is Ranged
-- [On-Hit] burn Unit/Champion for **`12` + `85%` AP as Damage** for **`5` Seconds**
+- [On-Hit] burn Unit/Champion for **`12`** + **`85%`** AP as Damage for **`5`** Seconds
 
 ## The BloodThirster [Adapting to your Needs]
-- For Melee: Grants 20% Life-steal / 10% Omni-Vamp / [On-Hit] Bleed them for 7 + 12% AD Physical Damage over 3 Seconds.
-- For Ranged: Doesn't Grant anything But [On-Hit] Bleed them for 12 + 185% Crit Chance Physical Damage over 5.5 Seconds.
+- For Melee: Grants **`20%`** Life-steal / **`10%`** Omni-Vamp / [On-Hit] Bleed them for **`7`** + **`12%`** AD Physical Damage over **`3`** Seconds.
+- For Ranged: Doesn't Grant anything But [On-Hit] Bleed them for **`12`** + **`185%`** Crit Chance Physical Damage over **`5.5`** Seconds.
 
 ## Phantom Dancer
 - This item works only for Ranged Champions
