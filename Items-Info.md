@@ -70,8 +70,7 @@
 
 ## Infinity Edge
 - No longer grants **`25%`** Crit Chance on having the Item.
-- [On-Hit] Grants **`100%`** Crit Chance for **`1.5`** Seconds
-- [On-Hit] **Grevious Wounds** for **`9.5`** Seconds
+- [On-Hit] Grants **`100%`** Crit Chance for **`1.5`** Seconds & Apply **Grevious Wounds** to the Enemy for **`9.5`** Seconds
 
 ## Morellonomicon
 - Only works if the Champion is Ranged
@@ -79,4 +78,4 @@
 
 ## Thornmail
 - Only works if the Champion is Melee
-- [On-Being-Hit] Apply to the Attacker **Grevious Wounds** for **`9.5`** Seconds & Deal 50% Armor Magic Damage
+- [On-Being-Hit] Apply to the Enemy **Grevious Wounds** for **`9.5`** Seconds & Deal 50% Armor Magic Damage
