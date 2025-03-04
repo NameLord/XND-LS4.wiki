@@ -8,7 +8,7 @@
 - She starts with 800 Attack Range but with even lower Health & Health per level.
 - Her Q does **`[ 20 | 120 | 235 | 450 | 850 ]`** Per Level Damage + **`130%`** of Total AD.
 - Her W Stuns for **`4`** Seconds
-- Her W Also Bleed for **`25`** + **`65%`** Crit Chance Magical Damage
+- Her W Also Bleed for **`25`** + **`65%`** Crit Chance Magical Damage for the Duration of the Stun.
 - If you have exactly **`250%`** Crit Chance, your Q does **`6969`** True Damage.
 
 ## Katarina
