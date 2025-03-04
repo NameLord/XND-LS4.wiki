@@ -20,19 +20,19 @@
 - For Ranged: Doesn't Grant anything But [On-Hit] Bleed them for **`65`** + **`185%`** Crit Chance Physical Damage over **`5.5`** Seconds.
 
 ## Frozen Heart
-- Unit/Champion Killed Grants 1 Permanent Armor
+- Needs Feedback, Doesn't have any effects but i don't have any ideas for custom efffect.
 
 ## Phantom Dancer
-- [Melee] [On-Hit] Gain 0.003% Attack Speed
+- [Melee] [On-Hit] Gain **`0.003%`** Attack Speed
 - [Ranged]For every **`15`** Range gives extra **`0.5%`** Crit Chance
 
 ## Warmog's Armor
 - Only works if the Champion is Melee
-- [On-Hit] Grants **`10` Max Health Permanently & 10 Current Mana only if you have above `4000` Max Hp**
+- [On-Hit] Grants **`10`** Max Health Permanently & **`10`** Current Mana only if you have above **`4000`** Max Hp
 
 ## Will of the Ancients
-- New Grants **`25%` Cooldown Reduction from `10%`**
-- New Grants **`10%` Movement Speed**
+- New Grants **`25%`** Cooldown Reduction from **`10%`**
+- New Grants **`10%`** Movement Speed
 
 ## Mikael's Crucible
 - Since it will be Non-Working Item, i mean activable the stats will be Buffed a little bit.
