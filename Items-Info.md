@@ -74,4 +74,4 @@
 
 ## Thornmail
 - Only works if the Champion is Melee
-- [On-Hit] **Grevious Wounds** for **`9.5`** Seconds
+- [On-Being-Hit] Apply to the Attacker **Grevious Wounds** for **`9.5`** Seconds & Deal 50% Armor Magic Damage
