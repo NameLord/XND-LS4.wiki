@@ -15,6 +15,7 @@
 - [On-Hit] burn Unit/Champion for **`12`** + **`85%`** AP as Damage for **`5`** Seconds
 
 ## The BloodThirster [Adapting to your Needs]
+- Bleed Rate: for Melee its twice as fast and for Ranged is twice as slow.
 - For Melee: Grants **`20%`** Life-steal / **`10%`** Omni-Vamp / [On-Hit] Bleed them for **`45`** + **`39%`** AD Physical Damage over **`3`** Seconds, While at Above **`95%`** Health, Apply **Grevious Wounds** for **`9.5`** Seconds
 - For Ranged: Doesn't Grant anything But [On-Hit] Bleed them for **`65`** + **`185%`** Crit Chance Physical Damage over **`5.5`** Seconds.
 
