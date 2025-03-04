@@ -2,4 +2,4 @@
 - Katarina -> **Q , W , E , R** - Reccomended
 - Sion -> **W** - Optional , Strong
 - Caitlyn -> **Q , W , E** - Reccomended
-- Yasuo -> **Q , W , E** - Reccomended
+- Tryndamere -> **Q , E , R** - Reccomended
