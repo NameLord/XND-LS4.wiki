@@ -33,6 +33,10 @@
 - Only works if the Champion is Melee
 - [On-Hit] Grants **`10`** Max Health Permanently & **`10`** Current Mana only if you have above **`4000`** Max Hp
 
+## Lich Bane
+- [Melee] [On-Hit] Deal 65 + 90% AD Magic Damage Damage
+- [Ranged] [On-Hit] Deal 80 + 75% AP Magic Damage Damage
+
 ## Will of the Ancients
 - New Grants **`25%`** Cooldown Reduction from **`10%`**
 - New Grants **`10%`** Movement Speed
