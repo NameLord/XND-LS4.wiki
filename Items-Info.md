@@ -37,8 +37,7 @@
 - New Grants **`25%`** Cooldown Reduction from **`10%`**
 - New Grants **`10%`** Movement Speed
 
-## Mikael's Crucible
-- Since it will be Non-Working Item, i mean activable the stats will be Buffed a little bit.
+## Mikael's Crucible [Non-Activable]
 - Cooldown Reduction from **`10%` -> `20%`**
 - Magic Resist from **`40` -> `65`**
 - Mana Regeneration from **`100%` -> `150%`**
@@ -46,7 +45,7 @@
 
 ## Rilay's Crystal Scepter
 - Only works if the Champion is Ranged
-- [On-Hit] Slows Unit/Champion by **`25%`** for **`4`** Seconds
+- [On-Hit] Slows Enemy by **`25%`** for **`4`** Seconds
 
 ## Athene's Unholy Grail
 - [On-Hit] Unit/Champion restores **Flat amount per Level Mana** back, Check below.
@@ -60,7 +59,7 @@
 
 ## The Black Cleaver
 - Semi Buffed & Only works if the Champion is Melee
-- [On-Hit] grants debuff on enemy that decreases **`35%`  AR** for **`2` Seconds** & Gives self **`15%` Movement Speed** for **`5` Seconds**
+- [On-Hit] grants debuff on enemy that decreases **`35%`  AR** for **`2` Seconds** & Give Attacker **`15%` Movement Speed** for **`5` Seconds**
 
 ## Locket of the Iron Solari [doesn't work for allies]
 - This item is semi-reworked.
@@ -68,7 +67,7 @@
 
 ## Frozen Mallet
 - Only works if the Champion is Melee
-- [On-Hit] Slows Unit/Champion by **`40%`** for **`1.5`** Seconds
+- [On-Hit] Slows Enemy by **`40%`** for **`1.5`** Seconds
 
 ## Infinity Edge
 - No longer grants **`25%`** Crit Chance on having the Item.
