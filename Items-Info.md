@@ -62,10 +62,9 @@
 - Semi Buffed & Only works if the Champion is Melee
 - [On-Hit] grants debuff on enemy that decreases **`35%`  AR** for **`2` Seconds** & Gives self **`15%` Movement Speed** for **`5` Seconds**
 
-## Locket of the Iron Solari
-- This item is semi-reworked
-- On Activate Grants Invincibility for **`2`** Seconds.
-- On Activate Grants **`750`** + **`35%`** Ap as Max Health & **`45`** TRUE RESIST & **`10%`** Size for **`5`** Seconds [doesn't work for allies]. <- Removed, might add it later back.
+## Locket of the Iron Solari [doesn't work for allies]
+- This item is semi-reworked.
+- On Activate Grants **`750`** + **`35%`** Ap as Max Health & **`45`** TRUE RESIST & **`10%`** Size for **`5`** Seconds 
 
 ## Frozen Mallet
 - Only works if the Champion is Melee
