@@ -19,6 +19,9 @@
 - For Melee: Grants **`20%`** Life-steal / **`10%`** Omni-Vamp / [On-Hit] Bleed them for **`45`** + **`39%`** AD Physical Damage over **`3`** Seconds
 - For Ranged: Doesn't Grant anything But [On-Hit] Bleed them for **`65`** + **`185%`** Crit Chance Physical Damage over **`5.5`** Seconds.
 
+## Mercurial Scimitar
+- When Activated Cleanse all Debuffs & Give Debuff Immune for **`3.5`** Seconds, Also Grants **`50%`** Movement Speed for **`1.5`** Seconds
+
 ## Berserker's Greaves
 - For Ranged: Gives **`35%`** Crit Chance
 
