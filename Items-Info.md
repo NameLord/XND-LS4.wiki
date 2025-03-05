@@ -12,7 +12,7 @@
 
 ## Liandry's Torment
 - Only works if the Champion is Ranged
-- [On-Hit] burn Unit/Champion for **`12`** + **`85%`** AP as Damage for **`5`** Seconds
+- [On-Hit] Burn Enemy for **`2%`** of Enemy HP for **`5`** Seconds If Enemy is Below **`50%`** Current Health instead it Crits for **`8%`** of Enemy HP
 
 ## The BloodThirster [Adapting to your Needs]
 - Bleed Rate: for Melee its twice as fast and for Ranged is twice as slow.
