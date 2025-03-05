@@ -14,6 +14,9 @@
 - Only works if the Champion is Ranged
 - [On-Hit] Burn Enemy for **`2%`** of Enemy HP for **`5`** Seconds If Enemy is Below **`50%`** Current Health instead it Crits for **`8%`** of Enemy Max Health
 
+## Rod of Ages
+- [Melee] Replaces your Ultimate with Mordekaiser Ult.
+
 ## The BloodThirster [Adapting to your Needs]
 - Bleed Rate: for Melee its twice as fast and for Ranged is twice as slow.
 - For Melee: Grants **`20%`** Life-steal / **`10%`** Omni-Vamp / [On-Hit] Bleed them for **`45`** + **`39%`** AD Physical Damage over **`3`** Seconds
