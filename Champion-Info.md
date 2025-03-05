@@ -14,6 +14,9 @@
 ## Katarina
 - Her W Movement Speed Duration increased from **`1`** Second to **`2.5`** Seconds
 
+## Ryze
+- His W Stuns for Longer than **`1`** Second Expected **`2.5`** Seconds
+
 ## Tryndamere
 - His Ultimate also Grants **`100%`** Movement Speed for the duration of the ability
 
