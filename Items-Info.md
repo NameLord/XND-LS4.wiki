@@ -35,7 +35,7 @@
 
 ## Lich Bane
 - [Melee] [On-Hit] Deal Total AD + **`90%`** AD Magic Damage Damage
-- [Ranged] [On-Hit] Deal Total AP + **`120%`** AP Magic Damage Damage + Heal for the Damage Dealt.
+- [Ranged] [On-Hit] Deal Total AP + **`120%`** AP Magic Damage Damage + Heal for **`65%`** of the Damage Dealt.
 - Tip to combat this Item(Healing) Get Grevious Wounds Item(s)
 
 ## Will of the Ancients
