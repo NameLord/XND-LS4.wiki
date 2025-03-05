@@ -20,7 +20,7 @@
 - For Ranged: Doesn't Grant anything But [On-Hit] Bleed them for **`65`** + **`185%`** Crit Chance Physical Damage over **`5.5`** Seconds.
 
 ## Berserker's Greaves
-- For Ranged: Gives 25% Crit Chance
+- For Ranged: Gives **`25%`** Crit Chance
 
 ## Frozen Heart
 - Needs Feedback, Doesn't have any effects but i don't have any ideas for custom efffect.
