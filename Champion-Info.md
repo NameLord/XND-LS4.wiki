@@ -27,11 +27,12 @@
 
 ## Sion
 - Your Health & Mana Don't Regenerate.
-- W Cooldown has been Increased from **`20`** Seconds to **`30`** Seconds to all Levels
-- W Mana cost increased Dramatically ( **`65`, `95`, `130`, `180`, `250`** )
-- Basic Attacks Reduces W Cooldown by **`2` Second**.
-- W Passive Stacks on Unit/Champion Kill **`10`** Max Health instead of **`2`** Max Health
-- W Casted Grants instead of Shield -> **`135`** + **`0.12%`** Max Health + **`45`** Per Level as Health
-- W Casted Grants **`65%`** Attack Speed for **`6`** Seconds
-- W Casted Shockwaves for **`25` + **`5%`** Max Health as Damage
-- R When Unlocked Grant **`1` AP** per Unit/Champion Killed
+- Having Above 25K Max Health, Unlocks the [Omega Tyrant Power] State
+- W Cooldown is **`30`** Seconds
+- W Mana cost increased Dramatically **`65`, `95`, `130`, `180`, `250`**
+- Basic Attacks Reduces W Cooldown by **`3.5` Second**.
+- W Passive Stacks on Unit Kill **`[5 | 8 | 10 | 15 | 20]`** Max Health per Ability Level
+- W Casted Grants instead of Shield -> **`65%`** Max Health as Health Reduced to **`10%`** if Grevious Wound
+- R When Unlocked Grant **`[4 | 5 | 8 ]`** per Unit Killed
+- [Omega Tyrant Power] Grants **`150`** + **`1% Max Health`** **TRUE-RESIST**
+- [Omega Tyrant Power] Every Few Seconds Shockwave ground for **`250`** True Damage
