@@ -10,6 +10,9 @@
 - Only works if the Champion is Melee
 - When near an Unit/Champion burn it for **`20`** + **`3%`** Max Health Magic Damage
 
+## Trinity Force [Hybrid Item]
+- For Melee: [On-Hit] Grants **`40 Movement Speed for **`1`** Second ||| [On-Ability Use & On-Hit] Deal **`65%`** of Total AD
+
 ## Liandry's Torment
 - Only works if the Champion is Ranged
 - [On-Hit] Burn Enemy for **`2%`** of Enemy HP for **`5`** Seconds If Enemy is Below **`50%`** Current Health instead it Crits for **`8%`** of Enemy Max Health
@@ -42,7 +45,6 @@
 ## Lich Bane
 - [Melee] [On-Hit] Deal Total AD + **`90%`** AD Magic Damage Damage
 - [Ranged] [On-Hit] Deal Total AP + **`120%`** AP Magic Damage Damage + Heal for **`65%`** of the Damage Dealt.
-- Tip to combat this Item(Healing) Get Grevious Wounds Item(s)
 
 ## Will of the Ancients
 - New Grants **`25%`** Cooldown Reduction from **`10%`**
