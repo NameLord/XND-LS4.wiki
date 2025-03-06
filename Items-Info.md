@@ -11,7 +11,10 @@
 - When near an Unit/Champion burn it for **`20`** + **`3%`** Max Health Magic Damage
 
 ## Trinity Force [Hybrid Item]
-- For Melee: [On-Hit] Grants **`40 Movement Speed for **`1`** Second ||| [On-Ability Use & On-Hit] Deal **`65%`** of Total AD
+- For Melee: [On-Hit] Grants **`40`** Movement Speed for **`1`** Second
+- [On-Ability Use & On-Hit] Deal **`65%`** of Total AD & Heal for **`15%`** of the Damage dealt.
+- ---
+- For Ranged: [On-Ability Use & On-Hit] Deal **`35%`** of Total AD & **`80%`** of Total AP
 
 ## Liandry's Torment
 - Only works if the Champion is Ranged
