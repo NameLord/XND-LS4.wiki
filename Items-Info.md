@@ -46,8 +46,8 @@
 - [On-Hit] Grants **`10`** Max Health Permanently & **`10`** Current Mana only if you have above **`4000`** Max Hp
 
 ## Lich Bane
-- [Melee] [On-Hit] Deal Total AD + **`90%`** AD Magic Damage Damage
-- [Ranged] [On-Hit] Deal Total AP + **`120%`** AP Magic Damage Damage + Heal for **`65%`** of the Damage Dealt.
+- [Melee] [On-Ability Use & On-Hit] Deal Total AD + **`90%`** AD Magic Damage Damage
+- [Ranged] [On-Ability Use & On-Hit] Deal Total AP + **`120%`** AP Magic Damage Damage + Heal for **`85%`** of the Damage Dealt.
 
 ## Will of the Ancients
 - New Grants **`25%`** Cooldown Reduction from **`10%`**
