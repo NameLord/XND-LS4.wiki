@@ -8,7 +8,7 @@
 
 ## Sunfire Cape
 - Only works if the Champion is Melee
-- When near an Unit/Champion burn it for **`20`** + **`3%`** Max Health Magic Damage
+- When near an Unit/Champion burn it for **`3%`** of Enemy Max Health Magic Damage
 
 ## Trinity Force [Hybrid Item]
 - For Melee: [On-Hit] Grants **`40`** Movement Speed for **`1`** Second
