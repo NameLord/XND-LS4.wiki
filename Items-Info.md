@@ -39,12 +39,12 @@
 - Needs Feedback, Doesn't have any effects but i don't have any ideas for custom efffect.
 
 ## Rabadon's Deathcap
-- on Enemy Killed grants at level
-- Level **`11`** [+**`2`** AP Permanently]
-- Level **`14`** [+**`3`** AP Permanently]
-- Level **`16`** [+**`4`** AP Permanently]
-- Level **`18`** [+**`8`** AP Permanently]
-- You stop gaining AP when Above **`2250`** AP
+- [On-Ability Use & On-Hit] Grants the following AP per Champion Level
+- Level **`11`** [+**`4`** AP Permanently]
+- Level **`14`** [+**`6`** AP Permanently]
+- Level **`16`** [+**`8`** AP Permanently]
+- Level **`18`** [+**`12`** AP Permanently]
+- You stop gaining AP when Above **`2500`** AP
 
 ## Phantom Dancer
 - [Melee] [On-Hit] Gain **`0.003%`** Attack Speed
