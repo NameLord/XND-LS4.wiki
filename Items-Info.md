@@ -40,10 +40,10 @@
 
 ## Rabadon's Deathcap
 - on Enemy Killed grants at level
-- Level 11 [+2 AP Permanently]
-- Level 14 [+3 AP Permanently]
-- Level 16 [+4 AP Permanently]
-- Level 18 [+8 AP Permanently]
+- Level **`11`** [+**`2`** AP Permanently]
+- Level **`14`** [+**`3`** AP Permanently]
+- Level **`16`** [+**`4`** AP Permanently]
+- Level **`18`** [+**`8`** AP Permanently]
 
 ## Phantom Dancer
 - [Melee] [On-Hit] Gain **`0.003%`** Attack Speed
