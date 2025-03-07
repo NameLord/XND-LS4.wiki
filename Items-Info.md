@@ -14,7 +14,7 @@
 - For Melee: [On-Hit] Grants **`40`** Movement Speed for **`1`** Second
 - [On-Ability Use & On-Hit] Deal **`65%`** of Total AD & Heal for **`15%`** of the Damage dealt.
 - ---
-- For Ranged: [On-Ability Use & On-Hit] Deal **`35%`** of Total AD & **`80%`** of Total AP
+- For Ranged: [On-Ability Use & On-Hit] Deal **`35%`** of Total AD & **`55%`** of Total AP
 
 ## Liandry's Torment
 - Only works if the Champion is Ranged
