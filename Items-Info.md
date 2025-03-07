@@ -18,7 +18,8 @@
 
 ## Liandry's Torment
 - Only works if the Champion is Ranged
-- [On-Hit] Burn Enemy for **`2%`** of Enemy HP for **`5`** Seconds If Enemy is Below **`50%`** Current Health instead it Crits for **`8%`** of Enemy Max Health
+- [On-Hit] Burn Enemy for **`2%`** of Enemy Max HP for **`5`** Seconds 
+- [On-Ability Use & On-Hit] Burn Crit Enemy for **`5.2%`** of Enemy Max HP for **`3.5`** Seconds
 
 ## Rod of Ages
 - For Melee: Replaces your Ultimate with Mordekaiser Ult.
