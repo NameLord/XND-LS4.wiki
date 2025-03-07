@@ -38,6 +38,13 @@
 ## Frozen Heart
 - Needs Feedback, Doesn't have any effects but i don't have any ideas for custom efffect.
 
+## Rabadon's Deathcap
+- on Enemy Killed grants at level
+- Level 11 [+2 AP Permanently]
+- Level 14 [+3 AP Permanently]
+- Level 16 [+4 AP Permanently]
+- Level 18 [+8 AP Permanently]
+
 ## Phantom Dancer
 - [Melee] [On-Hit] Gain **`0.003%`** Attack Speed
 - [Ranged] For every **`15`** Range gives extra **`0.5%`** Crit Chance
