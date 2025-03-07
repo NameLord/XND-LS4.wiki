@@ -44,7 +44,7 @@
 - Level **`14`** [+**`3`** AP Permanently]
 - Level **`16`** [+**`4`** AP Permanently]
 - Level **`18`** [+**`8`** AP Permanently]
-- You stop gaining AP when Above **`1250`** AP
+- You stop gaining AP when Above **`2250`** AP
 
 ## Phantom Dancer
 - [Melee] [On-Hit] Gain **`0.003%`** Attack Speed
