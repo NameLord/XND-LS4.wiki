@@ -18,8 +18,8 @@
 
 ## Liandry's Torment
 - Only works if the Champion is Ranged
-- [On-Hit] Burn Enemy for **`2%`** of Enemy Max HP for **`5`** Seconds 
-- [On-Ability Use & On-Hit] Burn Crit Enemy for **`5.2%`** of Enemy Max HP for **`3.5`** Seconds [This works only if you have Above or Equal a Total of 950 AP] - This might change but needs testing.
+- [On-Hit] Burn Enemy for **`2%`** of Enemy Max HP Magic Damage for **`5`** Seconds 
+- [On-Ability Use & On-Hit] Burn Crit Enemy for **`5.2%`** of Enemy Max HP Magic Damage for **`3.5`** Seconds [This works only if you have Above or Equal a Total of 950 AP] - This might change but needs testing.
 
 ## Rod of Ages
 - For Melee: Replaces your Ultimate with Mordekaiser Ult.
@@ -40,7 +40,7 @@
 
 ## Phantom Dancer
 - [Melee] [On-Hit] Gain **`0.003%`** Attack Speed
-- [Ranged]For every **`15`** Range gives extra **`0.5%`** Crit Chance
+- [Ranged] For every **`15`** Range gives extra **`0.5%`** Crit Chance
 
 ## Warmog's Armor
 - Only works if the Champion is Melee
