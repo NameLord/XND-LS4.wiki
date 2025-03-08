@@ -48,7 +48,7 @@
 
 ## Phantom Dancer
 - [Melee] [On-Hit] Gain **`0.003%`** Attack Speed
-- [Ranged] For every **`15`** Range gives extra **`0.5%`** Crit Chance
+- [Ranged] For every **`15`** Range gives extra **`0.5%`** Crit Chance [Not Always gives the exact amount of Crit Chance.]
 
 ## Warmog's Armor
 - Only works if the Champion is Melee
