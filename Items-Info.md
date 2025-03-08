@@ -56,8 +56,8 @@
 - Having Above **`15000`** Max Health Deal [On-Hit] **`1%`** of Current Hp Physical Damage
 
 ## Lich Bane
-- [Melee] [On-Ability Use & On-Hit] Deal Total AD + **`90%`** AD Magic Damage Damage
-- [Ranged] [On-Ability Use & On-Hit] Deal Total AP + **`155%`** AP Magic Damage Damage + Heal for **`85%`** of the Damage Dealt.
+- [Melee] [On-Ability Use & On-Hit] Deal Total AD + **`90%`** Magic Damage Damage
+- [Ranged] [On-Ability Use & On-Hit] Deal Total AP + **`155%`** Magic Damage Damage + Heal for **`85%`** of the Damage Dealt.
 
 ## Will of the Ancients
 - New Grants **`25%`** Cooldown Reduction from **`10%`**
