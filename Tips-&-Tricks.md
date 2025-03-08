@@ -6,3 +6,9 @@
 
 ## Combating Caitlyn
 - Umm... Sion with a lot of armor ? Stack as much health as you can so your Sunfire Cape can deal tons of DMG.
+
+## Combating Burn Items
+- Get a lot of Magic Resistance, if any Burn Item or Ability does True Damage and if it burns based on max hp then don't stack it.
+
+## I am getting One-Shoot what should i do ?
+- If they have either Lash Whisper or Black Cleaver then the only way is you do the same, build a lot of dmg.
