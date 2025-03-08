@@ -40,7 +40,7 @@
 
 ## Rabadon's Deathcap
 - [Removed] No longer grants AP on bought
-- This item Stacks only if you are below **`3000`** Max HP
+- This item Stacks only if you are below **`3000`** Max HP if you have above that decrease it by **`100`**
 - [On-Ability Use & On-Hit] Grants the following AP per Champion Level
 - Level **`11`** [+**`4`** AP Permanently]
 - Level **`14`** [+**`6`** AP Permanently]
