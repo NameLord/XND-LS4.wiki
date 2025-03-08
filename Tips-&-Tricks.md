@@ -13,3 +13,6 @@
 ## I am getting One-Shoot what should i do ?
 - If they have either Lash Whisper or Black Cleaver then the only way is you do the same, build a lot of dmg.
 - If they don't have those then build a lot of Armor or And Magic Resist.
+
+## I am getting a lot of stuns how can i combat this ?
+- Mercurial Scimitar... Self-explanatory.
