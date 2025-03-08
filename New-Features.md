@@ -10,5 +10,5 @@
 # Red & Blue Buff
 - Works on the New Summoner Rift Map.
 
-# Mega Swarm on a Single Inhibitor Destroied
+# Mega Swarm on a Single Inhibitor Destroyed
 - Spawns about [ x4 Super Minions | x8 Cannons | x4 Melee Minions | x6 Casters ]
