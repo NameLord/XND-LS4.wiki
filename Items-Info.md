@@ -39,6 +39,7 @@
 - Needs Feedback, Doesn't have any effects but i don't have any ideas for custom efffect.
 
 ## Rabadon's Deathcap
+- [Removed] No longer grants AP on bought
 - [On-Ability Use & On-Hit] Grants the following AP per Champion Level
 - Level **`11`** [+**`4`** AP Permanently]
 - Level **`14`** [+**`6`** AP Permanently]
