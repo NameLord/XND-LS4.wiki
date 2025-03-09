@@ -11,6 +11,9 @@
 ## Katarina
 - Her W Movement Speed Duration increased from **`1`** Second to **`2.5`** Seconds
 
+## Nasus
+- His Q now Stacks 8 instead of 3
+
 ## Ryze
 - His W Stuns for Longer than **`1`** Second Expected **`2.5`** Seconds
 
