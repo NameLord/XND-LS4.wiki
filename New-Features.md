@@ -12,3 +12,6 @@
 
 # Mega Swarm on a Single Inhibitor Destroyed
 - Spawns about [ x4 Super Minions | x8 Cannons | x4 Melee Minions | x6 Casters ]
+
+# One Lane Minion Spawn
+- Minions can only spawn on Mid.
