@@ -73,7 +73,7 @@
 
 ## Rilay's Crystal Scepter
 - Only works if the Champion is Ranged
-- [On-Hit] Slows Enemy by **`25%`** for **`4`** Seconds
+- [On-Ability Use & On-Hit] Slows Enemy by **`25%`** for **`4`** Seconds
 
 ## Athene's Unholy Grail
 - [On-Hit] Unit/Champion restores **Flat amount per Level Mana** back, Check below.
@@ -83,7 +83,7 @@
 - Level **`18`** = **`50`** Mana & **`8%`** Movement Speed for **`2`** Seconds.
 
 ## Last Whisper
-- [On-Hit] Shred Armor by **`75%`** for **`1`** Second & Give the Attacker Slow by **`25%`** for **`2`** Seconds
+- [On-Hit] Shred Armor by **`75%`** for **`1`** Second & Give the Attacker Slow by **`35%`** for **`2`** Seconds
 
 ## The Black Cleaver
 - Semi Buffed & Only works if the Champion is Melee
@@ -91,7 +91,7 @@
 
 ## Locket of the Iron Solari [doesn't work for allies]
 - This item is semi-reworked.
-- On Activate Grants **`750`** + **`35%`** Ap as Max Health & **`45`** TRUE RESIST & **`10%`** Size for **`5`** Seconds 
+- On Activate Grants **`750`** + **`70%`** Ap as Max Health & **`45`** + **`1%`** AP TRUE RESIST & **`15%`** Size for **`5`** Seconds 
 
 ## Frozen Mallet
 - Only works if the Champion is Melee
