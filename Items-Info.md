@@ -100,7 +100,7 @@
 ## Infinity Edge
 - No longer grants **`25%`** Crit Chance on having the Item.
 - [On-Hit] Grants **`100%`** Crit Chance for **`1.5`** Seconds & Apply **Grevious Wounds** to the Enemy for **`9.5`** Seconds & Apply a Curse on yourself.
-- [Curse] Decrease Armor by **`50%`** & Movement Speed by **`35%`** for 3 Seconds
+- [Curse] Decrease Armor by **`50%`** & Movement Speed by **`35%`** for **`3`** Seconds
 
 ## Morellonomicon
 - Only works if the Champion is Ranged
