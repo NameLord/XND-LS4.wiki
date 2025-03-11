@@ -62,7 +62,6 @@
 - [Ranged] [On-Ability Use & On-Hit] Deal Total AP + **`155%`** Magic Damage Damage + Heal for **`85%`** of the Damage Dealt. [ This effect stops working if you have above **`1000`** AP.]
 
 ## Will of the Ancients
-- New Grants **`25%`** Cooldown Reduction from **`10%`**
 - New Grants **`10%`** Movement Speed
 
 ## Mikael's Crucible [Non-Activable]
@@ -91,7 +90,7 @@
 
 ## Locket of the Iron Solari [doesn't work for allies]
 - This item is semi-reworked.
-- On Activate Grants **`750`** + **`70%`** Ap as Max Health & **`45`** + **`1%`** AP TRUE RESIST & **`15%`** Size for **`5`** Seconds 
+- On Activate Grants **`750`** + **`70%`** Ap as Max Health & **`45`** + **`1%`** AP TRUE RESIST & **`15%`** Size for **`12`** Seconds 
 
 ## Frozen Mallet
 - Only works if the Champion is Melee
