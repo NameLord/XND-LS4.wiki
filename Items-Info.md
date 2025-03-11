@@ -22,7 +22,7 @@
 - [On-Ability Use & On-Hit] Burn Crit Enemy for **`5.2%`** of Enemy Max HP Magic Damage for **`3.5`** Seconds [This works only if you have Above or Equal a Total of **`950`** AP] - This might change but needs testing.
 
 ## Rod of Ages [W.I.P ITEM]
-- [DEBUG] Grants 400% Attack Speed until this item is developed.
+- [DEBUG] Grants **`400%`** Attack Speed until this item is developed.
 - Grants **`60%`** Attack Speed
 - [On-Hit] Grant **`2`** Stacks to the Targeted Enemy | Having **`295`** AD or **`600`** AP Instead it grants **`5`** Stacks [ the Stacks on Enemy stays permanently. ]
 - [On-Ability Use & On-Hit] Trigger All the Stacks based on how many stacks gives better reward.
