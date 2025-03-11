@@ -19,10 +19,17 @@
 ## Liandry's Torment
 - Only works if the Champion is Ranged
 - [On-Hit] Burn Enemy for **`2%`** of Enemy Max HP Magic Damage for **`5`** Seconds 
-- [On-Ability Use & On-Hit] Burn Crit Enemy for **`5.2%`** of Enemy Max HP Magic Damage for **`3.5`** Seconds [This works only if you have Above or Equal a Total of 950 AP] - This might change but needs testing.
+- [On-Ability Use & On-Hit] Burn Crit Enemy for **`5.2%`** of Enemy Max HP Magic Damage for **`3.5`** Seconds [This works only if you have Above or Equal a Total of **`950`** AP] - This might change but needs testing.
 
-## Rod of Ages
-- For Melee: Replaces your Ultimate with Mordekaiser Ult.
+## Rod of Ages [W.I.P ITEM]
+- [On-Hit] Grant **`2`** Stacks to the Targeted Enemy | Having **`400`** AD or **`950`** AP Instead it grants **`5`** Stacks
+- [On-Ability Use & On-Hit] Trigger All the Stacks based on how many stacks gives better reward.
+- **`10`** Stacks -> Deal **`2.5%`** Enemy Max HP Magic Damage
+- **`25`** Stacks -> Deal **`12.5%`** Enemy Max HP Magic Damage
+- **`35`** Stacks -> Deal **`100%`** Enemy Total AD + AP True Damage
+- **`50`** Stacks -> Deal **`250%`** Enemy Total AD + AP True Damage
+- **`75`** Stacks -> Steal **`1%`** of Enemy All Stats
+- **`100`** Stacks -> Deal **`100%`** of Enemy Max HP as True Damage
 
 ## The BloodThirster [Adapting to your Needs]
 - Bleed Rate: for Melee its twice as fast and for Ranged is twice as slow.
