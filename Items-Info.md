@@ -55,7 +55,6 @@
 ## Warmog's Armor
 - Only works if the Champion is Melee
 - [On-Hit] Grants **`10`** Max Health Permanently & **`10`** Current Mana only if you have above **`4000`** Max Hp
-- Having Above **`15000`** Max Health Deal [On-Hit] **`1%`** of Current Hp Physical Damage
 
 ## Lich Bane
 - [Melee] [On-Ability Use & On-Hit] Deal Total AD + **`90%`** Magic Damage Damage
