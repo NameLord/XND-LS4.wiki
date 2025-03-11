@@ -57,6 +57,7 @@
 - [On-Hit] Grants **`10`** Max Health Permanently & **`10`** Current Mana only if you have above **`4000`** Max Hp
 
 ## Lich Bane
+- Increases your Cooldown Reduction By **`50%`**
 - [Melee] [On-Ability Use & On-Hit] Deal Total AD + **`90%`** Magic Damage Damage
 - [Ranged] [On-Ability Use & On-Hit] Deal Total AP + **`155%`** Magic Damage Damage + Heal for **`85%`** of the Damage Dealt. [ This effect stops working if you have above **`1000`** AP.]
 
