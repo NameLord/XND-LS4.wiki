@@ -59,7 +59,7 @@
 
 ## Lich Bane
 - [Melee] [On-Ability Use & On-Hit] Deal Total AD + **`90%`** Magic Damage Damage
-- [Ranged] [On-Ability Use & On-Hit] Deal Total AP + **`155%`** Magic Damage Damage + Heal for **`85%`** of the Damage Dealt.
+- [Ranged] [On-Ability Use & On-Hit] Deal Total AP + **`155%`** Magic Damage Damage + Heal for **`85%`** of the Damage Dealt. [ This effect stops working if you have above **`1000`** AP.]
 
 ## Will of the Ancients
 - New Grants **`25%`** Cooldown Reduction from **`10%`**
