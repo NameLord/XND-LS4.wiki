@@ -24,14 +24,15 @@
 ## Rod of Ages [W.I.P ITEM]
 - [DEBUG] Grants **`400%`** Attack Speed until this item is developed.
 - Grants **`60%`** Attack Speed
-- [On-Hit] Grant **`2`** Stacks to the Targeted Enemy | Having **`295`** AD or **`600`** AP Instead it grants **`5`** Stacks [ the Stacks on Enemy stays permanently. ]
+- [On-Hit] Grants **`2`** Stacks | Having **`295`** AD or **`600`** AP Instead it grants **`5`** Stacks
 - [On-Ability Use & On-Hit] Trigger All the Stacks based on how many stacks gives better reward.
-- **`10`** Stacks -> Deal **`2.5%`** Enemy Max HP Magic Damage
-- **`25`** Stacks -> Deal **`12.5%`** Enemy Max HP Magic Damage
-- **`35`** Stacks -> Deal **`100%`** Enemy Total AD + AP True Damage
-- **`50`** Stacks -> Deal **`250%`** Enemy Total AD + AP True Damage
-- **`75`** Stacks -> Steal **`1%`** of Enemy All Stats
-- **`100`** Stacks -> Deal **`100%`** of Enemy Max HP as True Damage
+- The Stacks remain Permanently on you.
+- **`15`** Stacks -> Deal **`2.5%`** Enemy Max HP Magic Damage
+- **`45`** Stacks -> Deal **`12.5%`** Enemy Max HP Magic Damage
+- **`75`** Stacks -> Deal **`100%`** Enemy Total AD + AP True Damage
+- **`125`** Stacks -> Deal **`250%`** Enemy Total AD + AP True Damage
+- **`250`** Stacks -> Deal **`100%`** of Enemy Max HP as True Damage
+- **`350`** Stacks -> Steal **`1%`** of Enemy All Stats
 
 ## The BloodThirster [Adapting to your Needs]
 - Bleed Rate: for Melee its twice as fast and for Ranged is twice as slow.
