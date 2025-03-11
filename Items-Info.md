@@ -27,11 +27,11 @@
 - [On-Hit] Grants **`2`** Stacks | Having **`295`** AD or **`600`** AP Instead it grants **`5`** Stacks
 - [On-Ability Use & On-Hit] Trigger All the Stacks based on how many stacks gives better reward.
 - The Stacks remain Permanently on you.
-- **`15`** Stacks -> Deal **`2.5%`** Enemy Max HP Magic Damage
-- **`45`** Stacks -> Deal **`12.5%`** Enemy Max HP Magic Damage
+- **`15`** Stacks -> Deal **`2.5%`** Enemy Max HP True Damage
+- **`45`** Stacks -> Deal **`12.5%`** Enemy Max HP True Damage
 - **`75`** Stacks -> Deal **`100%`** Enemy Total AD + AP True Damage
 - **`125`** Stacks -> Deal **`250%`** Enemy Total AD + AP True Damage
-- **`250`** Stacks -> Deal **`100%`** of Enemy Max HP as True Damage
+- **`250`** Stacks -> Deal **`100%`** of Enemy Max HP True Damage
 - **`350`** Stacks -> Steal **`1%`** of Enemy All Stats
 
 ## The BloodThirster [Adapting to your Needs]
