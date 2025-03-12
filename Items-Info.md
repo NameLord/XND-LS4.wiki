@@ -30,8 +30,8 @@
 - **`15`** Stacks -> Deal **`2.5%`** Enemy Max HP True Damage.
 - **`45`** Stacks -> Deal **`12.5%`** Enemy Max HP True Damage.
 - **`75`** Stacks -> Deal **`50%`** Enemy Max HP True Damage.
-- **`125`** Stacks -> Apply **Lyandris Burn** & **Grevious Wounds** Debuff for **`4`** seconds.
-- **`250`** Stacks -> Apply all the Debuffs for **`8`** seconds.
+- **`125`** Stacks -> Apply **Lyandris Burn** & **Grevious Wounds** Debuff on the Enemy for **`4`** seconds.
+- **`250`** Stacks -> Apply all the Debuffs on the Enemy for **`8`** seconds.
 - **`350`** Stacks -> Deal **`100%`** of Enemy Max HP True Damage.
 
 ## The BloodThirster [Adapting to your Needs]
