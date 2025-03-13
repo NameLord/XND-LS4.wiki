@@ -1,6 +1,0 @@
-- Darius -> **Q , W , E** - Reccomended
-- Katarina -> **Q , W , E , R** - Reccomended
-- Sion -> **W** - Optional , Strong
-- Caitlyn -> **Q , W , E** - Reccomended
-- Tryndamere -> **Q , E , R** - Reccomended
-- Brand -> *Q , W , E , R* - Reccomended
