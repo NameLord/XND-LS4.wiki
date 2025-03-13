@@ -6,11 +6,10 @@
 - For Melee: Gain **`95`** Movement Speed & **`15`** Armor/Magic Resist
 - For Ranged: Gain **`50%`** Attack Speed & **`65`** Movement Speed
 
-## Sunfire Cape
-- Only works if the Champion is Melee
+## Sunfire Cape - Melee Only
 - When near an Unit/Champion burn it for **`3%`** Max Health Magic Damage
 
-## Trinity Force [Hybrid Item]
+## Trinity Force - Hybrid
 - For Melee: [On-Hit] Grants **`40`** Movement Speed for **`1`** Second
 - [On-Ability Use & On-Hit] Deal **`65%`** of Total AD & Heal for **`15%`** of the Damage dealt.
 - ---
@@ -39,7 +38,7 @@
 - For Ranged: Doesn't Grant anything But [On-Hit] Bleed them for **`65`** + **`185%`** Crit Chance Physical Damage over **`5.5`** Seconds.
 
 ## Mercurial Scimitar
-- When Activated Cleanse all Debuffs & Give Debuff Immune for **`3.5`** Seconds, Also Grants **`50%`** Movement Speed for **`1.5`** Seconds
+- When Activated Cleanse all Debuffs & Give Debuff Immunity for **`3.5`** Seconds, Also Grants **`50%`** Movement Speed for **`1.5`** Seconds
 
 ## Berserker's Greaves
 - For Ranged: Gives **`35%`** Crit Chance
@@ -57,15 +56,19 @@
 - Level **`18`** [+**`12`** AP Permanently]
 - You stop gaining AP when Above **`2500`** AP
 
-## Phantom Dancer
+## Spirit Visage [ W.I.P ] - Melee Only
+- [On-Ability Use & On-Hit] Grants a stack of Evolution stacks expire after 4 seconds of renewing it.
+- At 10 Stacks Pause yourself in a moment of time charging the energy within it and at the end of the timer, Become [ Exalted ]
+- [Exalted] -> | **`1000`** + **`5%`** of All Stats Max HP | Grants **`200`** **TRUE-RESIST** | Become **`35%`** Slower | Gain **`30%`** Size
+
+## Phantom Dancer - Hybrid
 - [Melee] [On-Hit] Gain **`0.003%`** Attack Speed
 - [Ranged] For every **`15`** Range gives extra **`0.5%`** Crit Chance [Not Always gives the exact amount of Crit Chance.]
 
-## Warmog's Armor
-- Only works if the Champion is Melee
+## Warmog's Armor - Melee Only
 - [On-Hit] Grants **`10`** Max Health Permanently & **`10`** Current Mana only if you have above **`4000`** Max Hp
 
-## Lich Bane
+## Lich Bane - Hybrid
 - Increases your Cooldown Reduction By **`50%`**
 - [Melee] [On-Ability Use & On-Hit] Deal Total AD + **`90%`** Magic Damage Damage
 - [Ranged] [On-Ability Use & On-Hit] Deal Total AP + **`155%`** Magic Damage Damage + Heal for **`85%`** of the Damage Dealt. [ This effect stops working if you have above **`1000`** AP.]
@@ -79,8 +82,7 @@
 - Mana Regeneration from **`100%` -> `150%`**
 - New Grants **`10%` Movement Speed**
 
-## Rilay's Crystal Scepter
-- Only works if the Champion is Ranged
+## Rilay's Crystal Scepter - Ranged Only
 - [On-Ability Use & On-Hit] Slows Enemy by **`25%`** for **`4`** Seconds
 
 ## Athene's Unholy Grail
@@ -93,7 +95,7 @@
 ## Last Whisper
 - [On-Hit] Shred Armor by **`75%`** for **`1`** Second & Give the Attacker Slow by **`35%`** for **`2`** Seconds
 
-## The Black Cleaver
+## The Black Cleaver - Melee Only
 - Semi Buffed & Only works if the Champion is Melee
 - [On-Hit] grants debuff on enemy that decreases **`35%`  AR** for **`2` Seconds** & Give Attacker **`15%` Movement Speed** for **`5` Seconds**
 
