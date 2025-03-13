@@ -58,7 +58,7 @@
 
 ## Spirit Visage [ W.I.P ] - Melee Only
 - [On-Ability Use & On-Hit] Grants a stack of Evolution stacks expire after 4 seconds of renewing it.
-- At 10 Stacks Pause yourself in a moment of time charging the energy within it and at the end of the timer, Become [ Exalted ]
+- At 10 Stacks Pause yourself in a moment of time charging the energy within it and at the end of the timer, Become [ Exalted ] for 30 seconds, after that has a cooldown of 2 minutes.
 - [Exalted] -> | **`1000`** + **`5%`** of All Stats Max HP | Grants **`200`** **TRUE-RESIST** | Become **`35%`** Slower | Gain **`30%`** Size
 
 ## Phantom Dancer - Hybrid
