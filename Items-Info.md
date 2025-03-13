@@ -59,7 +59,7 @@
 - Level **`18`** [+**`12`** AP Permanently]
 - You stop gaining AP when Above **`2500`** AP
 
-## Spirit Visage [ W.I.P ] - Melee Only
+## Spirit Visage - Melee Only
 - [On-Ability Use & On-Hit] Grants a stack, expire after **`4`** seconds if not of renewed.
 - At **`10`** Stacks Become [ Exalted ] for **`30`** Seconds & Stun yourself for **`5`** Seconds, after the [Exalted] expires grants a cooldown of **`2`** Minutes before you use it again.
 - While [ Exalted ] -> Gain | **`1000`** + **`25%`** of All Stats Max HP | Grants **`200`** **TRUE-RESIST** | Gain **`40%`** Size]
