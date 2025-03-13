@@ -37,8 +37,8 @@
 - For Ranged: Doesn't Grant anything But [On-Hit] Bleed them for **`65`** + **`185%`** Crit Chance Physical Damage over **`5.5`** Seconds.
 
 ## Blade of the Ruined King - Hybrid
-- For Melee: [On-Hit] Deal 14.8% of their Current Health > Physical Damage
-- For Ranged: [On-Hit] Deal 6.3% of their Current Health > Magic Damage
+- For Melee: [On-Hit] Deal **`14.8%`** of their Current Health > Physical Damage
+- For Ranged: [On-Hit] Deal **`6.3%`** of their Current Health > Magic Damage
 
 ## Mercurial Scimitar
 - When Activated Cleanse all Debuffs & Give Debuff Immunity for **`3.5`** Seconds, Also Grants **`50%`** Movement Speed for **`1.5`** Seconds
@@ -61,7 +61,7 @@
 
 ## Spirit Visage [ W.I.P ] - Melee Only
 - [On-Ability Use & On-Hit] Grants a stack, expire after **`4`** seconds if not of renewed.
-- At 10 Stacks Become [ Exalted ] for **`30`** Seconds & Stun yourself for **`5`** Seconds, after the [Exalted] expires grants a cooldown of **`2`** Minutes before you use it again.
+- At **`10`** Stacks Become [ Exalted ] for **`30`** Seconds & Stun yourself for **`5`** Seconds, after the [Exalted] expires grants a cooldown of **`2`** Minutes before you use it again.
 - While [ Exalted ] -> Gain | **`1000`** + **`25%`** of All Stats Max HP | Grants **`200`** **TRUE-RESIST** | Gain **`40%`** Size]
 
 ## Phantom Dancer - Hybrid
