@@ -15,8 +15,7 @@
 - ---
 - For Ranged: [On-Ability Use & On-Hit] Deal **`35%`** of Total AD & **`55%`** of Total AP
 
-## Liandry's Torment
-- Only works if the Champion is Ranged
+## Liandry's Torment - Ranged Only
 - [On-Hit] Burn Enemy for **`2%`** of Enemy Max HP Magic Damage for **`5`** Seconds 
 - [On-Ability Use & On-Hit] Burn Crit Enemy for **`5.2%`** of Enemy Max HP Magic Damage for **`3.5`** Seconds [This works only if you have Above or Equal a Total of **`950`** AP] - This might change but needs testing.
 
@@ -36,6 +35,10 @@
 - Bleed Rate: for Melee its twice as fast and for Ranged is twice as slow.
 - For Melee: Grants **`20%`** Life-steal / **`10%`** Omni-Vamp / [On-Hit] Bleed them for **`45`** + **`39%`** AD Physical Damage over **`3`** Seconds
 - For Ranged: Doesn't Grant anything But [On-Hit] Bleed them for **`65`** + **`185%`** Crit Chance Physical Damage over **`5.5`** Seconds.
+
+## Blade of the Ruined King - Hybrid
+- For Melee: [On-Hit] Deal 14.8% of their Current Health > Physical Damage
+- For Ranged: [On-Hit] Deal 6.3% of their Current Health > Magic Damage
 
 ## Mercurial Scimitar
 - When Activated Cleanse all Debuffs & Give Debuff Immunity for **`3.5`** Seconds, Also Grants **`50%`** Movement Speed for **`1.5`** Seconds
