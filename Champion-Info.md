@@ -8,17 +8,8 @@
 - Her W Also Bleed for **`[ 95 | 245 | 650 | 900 | 999 ]`** Magical Damage for the Duration of the Stun.
 - If you have exactly **`250%`** Crit Chance, your Q does **`6969`** True Damage.
 
-## Katarina
-- Her W Movement Speed Duration increased from **`1`** Second to **`2.5`** Seconds
-
 ## Nasus
 - His Q now Stacks **`12`** instead of **`3`**
-
-## Ryze
-- His W Stuns for Longer than **`1`** Second Expected **`2.5`** Seconds
-
-## Tryndamere
-- His Ultimate also Grants **`100%`** Movement Speed for the duration of the ability
 
 ## Darius
 - Passive Hemorrhage: Bleed Damage over-time is doubled.
