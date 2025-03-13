@@ -32,6 +32,6 @@
 - W Mana cost increased Dramatically **`65`, `95`, `130`, `180`, `250`**
 - Basic Attacks Reduces W Cooldown by **`3.5` Second**.
 - W Passive Stacks on Unit Kill **`[5 | 8 | 10 | 15 | 20]`** Max Health per Ability Level
-- W Casted Grants instead of Shield -> **`65%`** Max Health as Health Reduced to **`10%`** if Grevious Wound
+- W Casted Grants instead of Shield -> **`35%`** Max Health as Health Reduced to **`10%`** if Grevious Wound
 - R When Unlocked Grant **`[4 | 5 | 8 ]`** per Unit Killed
 - [Omega Tyrant Power] Your On-Hits now deal **`1%`** Max Health Physical Damage
