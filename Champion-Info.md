@@ -11,6 +11,9 @@
 ## Nasus
 - His Q now Stacks **`12`** instead of **`3`**
 
+## Veigar
+- Stacking on Minions instead of Normal Stack, Give 10 AP | On Champions give 50 AP
+
 ## Pantheon
 - W Stun: Instead of **`1`** Second Stun, Give **`2.5`** Seconds.
 
