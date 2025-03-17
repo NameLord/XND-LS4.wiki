@@ -13,7 +13,7 @@
 
 ## Leona
 - Her Q Deals instead of **`30%`** of Total AP, does now **`75%`** and instead of Magic does now True Damage.
-- Her Q also stuns for **`2.5`** Seconds.
+- Her Q also stuns for **`2.5`** Seconds instead of **`1`** Second.
 
 ## Veigar
 - Stacking on Minions instead of Normal Stack, Give **`10`** AP | On Champions give **`50`** AP
