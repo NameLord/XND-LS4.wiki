@@ -15,7 +15,11 @@
 - Her E Detonates the [ **Dendro** ] Dealing **`100`** + **`65%`** of Total Dendro Stacks as True Damage to nearby Units.
 - Her Ult no longer gives More Health and Size.
 - Her Ult now Converts Lulu AP into AD or AP/Armor/MagicRes now depends on the Teammate that was applied on.
-- Conversion works like this -> [**If Melee & Less than **`4K`** Max Health & Has more than **`300`** AD, Give **`25%`** of Lulu total AP as AD.**] --- [**If Melee & Has more than **`4K`** Max Health & Has less than **`300`** AD, Give **`10%`** of Lulu total AP as Armor & Magic Resist.**] --- [**If Ranged & Has more than **`300`** AD but has less than **`4K`** Max HP, Give **`40%`** of Lulu total AP as AD.**] --- [**If Ranged & Has more than **`450`** AP but Has less than **`4K`** Max HP, Converts all Lulu AP**]
+- Conversion works like this -> 
+- **If Melee & Less than **`4K`** Max Health & Has more than **`300`** AD, Give **`25%`** of Lulu total AP as AD.**
+- **If Melee & Has more than **`4K`** Max Health & Has less than **`300`** AD, Give **`10%`** of Lulu total AP as Armor & Magic Resist.**
+- **If Ranged & Has more than **`300`** AD but has less than **`4K`** Max HP, Give **`40%`** of Lulu total AP as AD.**
+- **If Ranged & Has more than **`450`** AP but Has less than **`4K`** Max HP, Converts all Lulu AP**
 - [ **Dendro** ] Stacks Permanently on Ally Champion.
 
 ## Nasus
