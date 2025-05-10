@@ -1,5 +1,6 @@
 ### Remember these short words
 - **TRUE-RESIST** = Armor and Magic Resist
+- **ADAPTIVE-FORCE** = [AD] - Attack Damage | [AP] - Ability Power
 
 ## Caitlyn
 - She starts with 800 Attack Range But her Health Starts with **`300`** and cannot be increased per level
@@ -20,7 +21,7 @@
 - **If Melee & Less than **`4K`** Max Health & Has more than **`300`** AD, Give **`25%`** of Lulu total AP as AD.**
 - **If Melee & Has more than **`185`** **TRUE-RESIST**, Give **`15%`** of Lulu total AP as **TRUE-RESIST****
 - **If Melee & Has more than **`5.5K`** Max Health & Has less than **`350`** AD, Give **`200%`** of Lulu total AP Max Health**
-- **If Melee & Has more than **`4K`** Max Health & Has less than **`300`** AD, Give **`10%`** of Lulu total AP as Armor & Magic Resist.**
+- **If Melee & Has more than **`4K`** Max Health & Has less than **`300`** AD, Give **`10%`** of Lulu total AP as **TRUE-RESIST****
 - **If Ranged & Has more than **`300`** AD but has less than **`4K`** Max HP, Give **`40%`** of Lulu total AP as AD.**
 - **If Ranged & Has more than **`450`** AP but Has less than **`3K`** Max HP, Converts all Lulu AP**
 - [ **Dendro** ] Stacks Permanently on Ally Champion.
