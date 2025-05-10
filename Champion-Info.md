@@ -19,7 +19,7 @@
 - Conversion works like this -> 
 - **If Melee & Less than **`4K`** Max Health & Has more than **`300`** AD, Give **`25%`** of Lulu total AP as AD.**
 - **If Melee & Has more than **`185`** **TRUE-RESIST**, Give **`15%`** of Lulu total AP as **TRUE-RESIST****
-- **If Melee & Has more than **`4K`** Max Health & Has less than **`350`** AD, Give **`35%`** of Lulu total AP as **`500%`** Max Health**
+- **If Melee & Has more than **`5.5K`** Max Health & Has less than **`350`** AD, Give **`35%`** of Lulu total AP as **`500%`** Max Health**
 - **If Melee & Has more than **`4K`** Max Health & Has less than **`300`** AD, Give **`10%`** of Lulu total AP as Armor & Magic Resist.**
 - **If Ranged & Has more than **`300`** AD but has less than **`4K`** Max HP, Give **`40%`** of Lulu total AP as AD.**
 - **If Ranged & Has more than **`450`** AP but Has less than **`3K`** Max HP, Converts all Lulu AP**
