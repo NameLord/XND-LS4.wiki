@@ -15,6 +15,7 @@
 - Her E Detonates the [ **Dendro** ] Dealing **`100`** + **`65%`** of Total Dendro Stacks as True Damage to nearby Units.
 - Her Ult no longer gives More Health and Size.
 - Her Ult now Converts Lulu AP into AD or AP/Armor/MagicRes now depends on the Teammate that was applied on.
+- She no longer can ult herself.. 😃 
 - Conversion works like this -> 
 - **If Melee & Less than **`4K`** Max Health & Has more than **`300`** AD, Give **`25%`** of Lulu total AP as AD.**
 - **If Melee & Has more than **`4K`** Max Health & Has less than **`350`** AD, Give **`35%`** of Lulu total AP as **`500%`** Max Health**
