@@ -11,9 +11,9 @@
 
 ## Cho'Gath
 - His Stun stays the same
-- His Q now Deals **`80`** Per Level + **`75%`** Max Health as Magic Damage
-- His W now Deals **`75`** + **`50`** Per Level + **`65%`** Max Health as Magic Damage
-- His R now Deals **`300`** + **`175`** Per Level + **`25%`** Max Health as Magic Damage
+- His Q now Deals **`80`** Per Level + **`15%`** Max Health as Magic Damage
+- His W now Deals **`75`** + **`50`** Per Level + **`5%`** Max Health as Magic Damage
+- His R now Deals **`300`** + **`175`** Per Level + **`40%`** Max Health as Magic Damage
 - Feast Now stacks **`90`** + **`1.5%`** Max Health as Max Health
 
 ## Lulu
