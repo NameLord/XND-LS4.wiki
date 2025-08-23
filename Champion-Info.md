@@ -7,7 +7,14 @@
 - Her Q does **`[ 20 | 120 | 235 | 450 | 850 ]`** + **`130%`** Total AD Physical Damage
 - Her W Stuns for **`4`** Seconds
 - Her W Also Bleed for **`[ 95 | 245 | 650 | 900 | 999 ]`** Magical Damage for the Duration of the Stun.
-- If you have exactly **`250%`** Crit Chance, your Q does **`6969`** True Damage.
+- If you have exactly or more **`250%`** Crit Chance, your Q does **`6969`** True Damage.
+
+## Cho'Gath
+- His Stun stays the same
+- His Q now Deals **`80`** Per Level + **`75%`** Max Health as Magic Damage
+- His W now Deals **`75`** + **`50`** Per Level + **`65%`** Max Health as Magic Damage
+- His R now Deals **`300`** + **`175`** Per Level + **`25%`** Max Health as Magic Damage
+- Feast Now stacks **`90`** + **`1.5%`** Max Health as Max Health
 
 ## Lulu
 - Her W now also gives **`40%`** Attack Speed
