@@ -11,13 +11,15 @@
 
 ## Gragas
 - His Passive now Heals with Every Ability use **`10%`** AP + **`1.5%`** of Max Health Health & Increase Max Health by **`0.5%`** of Max Health
+- His E now Deals **`85`** + **`75`** Per Level + **`100%`** AP as Magic Damage And Stuns for **`2.5`** Seconds
+- His W now Deals 100 + 
 
 ## Cho'Gath
 - Your Q no longer Stuns
 - His Q now Deals **`80`** Per Level + **`25%`** Max Health as Magic Damage
 - His W now Deals **`75`** + **`50`** Per Level + **`10%`** Max Health as Magic Damage
 - His R now Deals **`300`** + **`175`** Per Level + **`40%`** Max Health as Magic Damage
-- Feast Now stacks **`90`** + **`1.5%`** Max Health as Max Health
+- Feast now stacks **`90`** + **`1.5%`** Max Health as Max Health
 
 ## Lulu
 - Her W now also gives **`40%`** Attack Speed
