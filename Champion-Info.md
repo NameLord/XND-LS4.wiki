@@ -9,6 +9,9 @@
 - Her W Also Bleed for **`[ 95 | 245 | 650 | 900 | 999 ]`** Magical Damage for the Duration of the Stun.
 - If you have exactly or more **`250%`** Crit Chance, your Q does **`6969`** True Damage.
 
+## Gragas
+- His Passive now Heals with Every Ability use **`10%`** AP + **`1.5%`** of Max Health Health & Increase Max Health by **`0.5%`** of Max Health
+
 ## Cho'Gath
 - Your Q no longer Stuns
 - His Q now Deals **`80`** Per Level + **`25%`** Max Health as Magic Damage
