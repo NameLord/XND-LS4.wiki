@@ -16,11 +16,8 @@
 - For Ranged: [On-Ability Use & On-Hit] Deal **`35%`** of Total AD & **`55%`** of Total AP
 
 ## Liandry's Torment - Hybrid
-- Melee - [On-Hit] Burn Enemy for **`2.2%`** of Enemy Max HP Magic Damage for **`5`** Seconds 
-- Melee - [On-Ability Use & On-Hit] Burn Crit Enemy for **`5.5%`** of Enemy Max HP Magic Damage for **`3.5`** Seconds [This works only if you have Above or Equal a Total of **`950`** AP]
-
-- Ranged - [On-Hit] Burn Enemy for **`2%`** of Enemy Max HP Magic Damage for **`5`** Seconds 
-- Ranged - [On-Ability Use & On-Hit] Burn Crit Enemy for **`5.2%`** of Enemy Max HP Magic Damage for **`3.5`** Seconds [This works only if you have Above or Equal a Total of **`950`** AP]
+- [On-Hit] Burn Enemy for **`2%`** of Enemy Max HP Magic Damage for **`5`** Seconds 
+- [On-Ability Use & On-Hit] Burn Crit Enemy for **`5.2%`** of Enemy Max HP Magic Damage for **`3.5`** Seconds [This works only if you have Above or Equal a Total of **`950`** AP]
 
 ## Rod of Ages
 - Grants **`60%`** Attack Speed
