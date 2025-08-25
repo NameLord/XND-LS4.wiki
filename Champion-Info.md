@@ -13,8 +13,7 @@
 - His Q Increases his AP by **`50%`** for **`4`** Seconds
 - His Q No longer gives Invisibility
 - His W Box Duration increased to **`15`** Seconds
-- His W Box Attacks faster & Heals for **`50`** + **`10%`** AP
-- His W Box Max Health from **`150`** > **`1000`** + **`65%`** AP Max Health
+- His W Box **TRUE-RESIST** is flat **`500`**
 - His W Box Damage increased from **`35`** + **`15`** Per Level + **`20%`** AP >>> **`95`** + **`85`** Per Level + **`40%`** AP
 
 ## Gragas
