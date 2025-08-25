@@ -9,8 +9,10 @@
 - Her W Also Bleed for **`[ 95 | 245 | 650 | 900 | 999 ]`** Magical Damage for the Duration of the Stun.
 - If you have exactly or more **`250%`** Crit Chance, your Q does **`6969`** True Damage.
 
-## Volibear
-- His Base Stats per Level is Increased
+## Shaco
+- His Q Increases his AP by **`50%`** for **`4`** Seconds
+- His W Box Duration increased to **`15`** Seconds
+- His W Box Damage increased from **`35`** + **`15`** Per Level + **`20%`** AP >>> **`95`** + **`85`** Per Level + **`75%`** AP
 
 ## Gragas
 - His Passive now Heals with Every Ability use **`50`** + **`10%`** AP + **`1.5%`** of Max Health Health & Increase Max Health by **`0.5%`** of Max Health
@@ -44,6 +46,9 @@
 
 ## Nasus
 - His Q now Stacks **`12`** instead of **`3`**
+
+## Volibear
+- His Base Stats per Level is Increased
 
 ## Veigar
 - Stacking on Minions instead of Normal Stack, Give **`10`** AP | On Champions give **`150`** AP
