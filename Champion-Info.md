@@ -11,8 +11,9 @@
 
 ## Gragas
 - His Passive now Heals with Every Ability use **`50`** + **`10%`** AP + **`1.5%`** of Max Health Health & Increase Max Health by **`0.5%`** of Max Health
-- His E now Deals **`85`** + **`75`** Per Level + **`100%`** AP as Magic Damage And Stuns for **`2.5`** Seconds
-- His W-On Hit now Deals **`100`** + **`65%`** AP as Magic Damage in AOE & Stuns for **`1.5`** Seconds
+- His E now Deals **`85`** + **`75`** Per Level + **`100%`** AP as Magic Damage And Stuns for **`2.5`** Seconds + AOE Damage
+- His W-On Hit now Deals **`125`** + **`65%`** AP as Magic Damage
+- His R now Deals **`500`** + **`150%`** AP as Magic Damage & Stuns for **`3`** Seconds
 
 ## Cho'Gath
 - Your Q no longer Stuns
