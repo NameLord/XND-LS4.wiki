@@ -50,6 +50,9 @@
 ## Nasus
 - His Q now Stacks **`12`** instead of **`3`**
 
+## Diana
+- Her E now Stuns for **`2.5`** Seconds
+
 ## Volibear
 - His Base Stats per Level is Increased
 
