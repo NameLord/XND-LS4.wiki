@@ -11,6 +11,7 @@
 
 ## Shaco
 - His Q Increases his AP by **`50%`** for **`4`** Seconds
+- His Q Gives **`35%`** **TRUE-RESIST** for **`2.5`** Seconds
 - His Q No longer gives Invisibility
 - His W Box Duration increased to **`15`** Seconds
 - His W Box **TRUE-RESIST** is flat **`500`**
