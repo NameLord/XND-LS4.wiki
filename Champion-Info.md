@@ -9,6 +9,9 @@
 - Her W Also Bleed for **`[ 95 | 245 | 650 | 900 | 999 ]`** Magical Damage for the Duration of the Stun.
 - If you have exactly or more **`250%`** Crit Chance, your Q does **`6969`** True Damage.
 
+## Volibear
+- His Base Stats per Level is Increased
+
 ## Gragas
 - His Passive now Heals with Every Ability use **`50`** + **`10%`** AP + **`1.5%`** of Max Health Health & Increase Max Health by **`0.5%`** of Max Health
 - His E now Deals **`85`** + **`75`** Per Level + **`100%`** AP as Magic Damage And Stuns for **`2.5`** Seconds + AOE Damage & is Gonna cast GragasW Buff. for **`5`** Seconds
