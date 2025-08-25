@@ -15,7 +15,7 @@
 - His W Box Duration increased to **`15`** Seconds
 - His W Box Attacks faster & Heals for **`50`** + **`10%`** AP
 - His W Box Max Health from **`150`** > **`1000`** + **`65%`** AP Max Health
-- His W Box Damage increased from **`35`** + **`15`** Per Level + **`20%`** AP >>> **`95`** + **`85`** Per Level + **`75%`** AP
+- His W Box Damage increased from **`35`** + **`15`** Per Level + **`20%`** AP >>> **`95`** + **`85`** Per Level + **`40%`** AP
 
 ## Gragas
 - His Passive now Heals with Every Ability use **`50`** + **`10%`** AP + **`1.5%`** of Max Health Health & Increase Max Health by **`0.5%`** of Max Health
