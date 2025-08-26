@@ -31,6 +31,13 @@
 - His R now Deals **`300`** + **`175`** Per Level + **`40%`** Max Health as Magic Damage
 - Feast now stacks **`90`** + **`1.5%`** Max Health as Max Health
 
+## Nunu
+- His Q Healing is increased > **`65`** + **`10%`** Max Health + **`40%`** AP
+- His Q Resets his E if its on Cooldown
+- His E Makes him Invurnerable & Untargetable for **`2`** Seconds
+- His E now Deals 95 + 70 Per level + Total AP 
+- His E no longer slows
+
 ## Lulu
 - Her W now also gives **`40%`** Attack Speed
 - Her W Applies **`5`** [ **Dendro** ] Stacks to an Ally.
