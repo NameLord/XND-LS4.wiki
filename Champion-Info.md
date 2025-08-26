@@ -32,9 +32,9 @@
 - Feast now stacks **`90`** + **`1.5%`** Max Health as Max Health
 
 ## Nunu
-- His Q Healing is increased > **`65`** + **`10%`** Max Health + **`40%`** AP
+- His Q Healing is increased > **`65`** + **`15%`** Max Health + **`60%`** AP
 - His Q Resets his E if its on Cooldown
-- His E Makes him Invurnerable & Untargetable for **`3`** Seconds [ Soo when hes out of Stun youll have 2 Seconds of this effect :D ]
+- His Q Makes him Invurnerable & Untargetable for **`2`** Seconds
 - His E now Deals **`95`** + **`70`** Per level + Total AP 
 - His E now Stuns for **`1`** Second
 - His E no longer slows
