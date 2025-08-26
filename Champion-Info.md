@@ -7,6 +7,7 @@
 - Her Q does **`[ 20 | 120 | 235 | 450 | 850 ]`** + **`130%`** Total AD Physical Damage
 - Her W Stuns for **`4`** Seconds
 - Her W Also Bleed for **`[ 95 | 245 | 650 | 900 | 999 ]`** Magical Damage for the Duration of the Stun.
+- Her E Makes her Invurnerable & Untargetable for 2 Seconds
 - If you have exactly or more **`250%`** Crit Chance, your Q does **`6969`** True Damage.
 
 ## Shaco
