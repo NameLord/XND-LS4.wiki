@@ -52,6 +52,10 @@
 
 ## Diana
 - Her E now Stuns for **`2.5`** Seconds
+- Her R now Stuns for **`1`** Second
+- Her R spawns a shaco box Dealing **`25`** + **`45%`** AD + **`20%`** AP as True Damage, Duration is **`2`** seconds
+- Her W makes her Ranged and AA deals **`100`** + **`40%`** AD + **`15%`** AP as True Damage for **`4`** Seconds
+- Her W also Resets E & R Ability if they are on Cooldown
 
 ## Volibear
 - His Base Stats per Level is Increased
