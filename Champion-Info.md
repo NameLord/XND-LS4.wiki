@@ -7,7 +7,7 @@
 - Her Q does **`[ 20 | 120 | 235 | 450 | 850 ]`** + **`130%`** Total AD Physical Damage
 - Her W Stuns for **`4`** Seconds
 - Her W Also Bleed for **`[ 95 | 245 | 650 | 900 | 999 ]`** Magical Damage for the Duration of the Stun.
-- Her E Makes her Invurnerable & Untargetable for 2 Seconds
+- Her E Makes her Invurnerable & Untargetable for **`2`** Seconds
 - If you have exactly or more **`250%`** Crit Chance, your Q does **`6969`** True Damage.
 
 ## Shaco
@@ -20,6 +20,7 @@
 ## Gragas
 - His Passive now Heals with Every Ability use **`50`** + **`10%`** AP + **`1.5%`** of Max Health Health & Increase Max Health by **`0.5%`** of Max Health
 - His E now Deals **`85`** + **`75`** Per Level + **`100%`** AP as Magic Damage And Stuns for **`2.5`** Seconds + AOE Damage & is Gonna cast GragasW Buff. for **`5`** Seconds
+- His W Charging grants him Invurnerable & Untargetable till W is charged
 - His W-On Hit now Deals **`125`** + **`65%`** AP as Magic Damage AOE
 - His R now Deals **`500`** + **`150%`** AP as Magic Damage & Stuns for **`3`** Seconds
 
@@ -54,7 +55,7 @@
 - Her Health / Armor / Magic Resist Per Level are Increased
 - Her E now Stuns for **`2.5`** Seconds
 - Her R now Stuns for **`1`** Second
-- Her R now Makes her Invurnerable & Untargetable for 2 Seconds
+- Her R now Makes her Invurnerable & Untargetable for **`2`** Seconds
 - Her W makes her Ranged and AA deals **`100`** + **`40%`** AD + **`15%`** AP as True Damage & Gives **`120%`** Attack Speed for **`4`** Seconds
 - Her W also Resets E & R Ability if they are on Cooldown
 
