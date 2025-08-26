@@ -53,7 +53,7 @@
 ## Diana
 - Her E now Stuns for **`2.5`** Seconds
 - Her R now Stuns for **`1`** Second
-- Her W makes her Ranged and AA deals **`100`** + **`40%`** AD + **`15%`** AP as True Damage for **`4`** Seconds
+- Her W makes her Ranged and AA deals **`100`** + **`40%`** AD + **`15%`** AP as True Damage & Gives **`120%`** Attack Speed for **`4`** Seconds
 - Her W also Resets E & R Ability if they are on Cooldown
 
 ## Volibear
