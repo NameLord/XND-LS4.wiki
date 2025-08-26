@@ -23,4 +23,6 @@
 - **`+2500`** Max HP | **`+150`** AD | **`+300`** AP | **`+200`** Armor | **`+300`** Magic Resist | **`+25%`** Size |
 
 # Summoner Spells [Buffed]
-- Ignite: Damage over-time from 10 + 4 Per Champion Level > 20 + 7.5 Per Champion Level
+- Ignite: Damage over-time from **`10`** + **`4`** Per Champion Level > **`20`** + **`7.5`** Per Champion Level
+- Exhaust: Slow for **`60%`** , Attack Speed Reduced by **`40%`** | Armor & Magic Resist Reduced by **`45`**
+- Revive: Gives **`120%`** Movement Speed for **`12`** Seconds, +**`25%`** AD +**`25%`** AP | Armor & Magic Resist Increased by **`100`** for **`240`** Seconds
