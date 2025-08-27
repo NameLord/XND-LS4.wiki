@@ -11,11 +11,8 @@
 - If you have exactly or more **`250%`** Crit Chance, your Q does **`6969`** True Damage.
 
 ## Shaco
-- His Q Gives **`55%`** **TRUE-RESIST** for **`2.5`** Seconds
+- His Q Gives **`75%`** **TRUE-RESIST** for **`3.5`** Seconds
 - His Q No longer gives Invisibility
-- His W Box Duration increased to **`15`** Seconds
-- His W Box **TRUE-RESIST** is flat **`500`**
-- His W Box Damage increased from **`35`** + **`15`** Per Level + **`20%`** AP >>> **`95`** + **`85`** Per Level + **`40%`** AP
 
 ## Gragas
 - His Passive now Heals with Every Ability use **`50`** + **`10%`** AP + **`1.5%`** of Max Health Health & Increase Max Health by **`0.5%`** of Max Health
@@ -35,7 +32,8 @@
 - His Q Healing is increased > **`65`** + **`15%`** Max Health + **`60%`** AP
 - His Q Resets his E if its on Cooldown
 - His Q Makes him Invurnerable & Untargetable for **`2`** Seconds
-- His E now Deals **`95`** + **`70`** Per level + Total AP 
+- His E now Deals **`95`** + **`70`** Per level + Total AP
+- His E now Shields you for **`140`** + **`60%`** AP
 - His E now Stuns for **`1`** Second
 - His E no longer slows
 
