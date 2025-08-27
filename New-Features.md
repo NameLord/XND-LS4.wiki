@@ -10,6 +10,9 @@
 # Red & Blue Buff
 - Works on the New Summoner Rift Map.
 
+# Shield System
+- Working as expected, Check Diana Ability Info
+
 # Mega Swarm on a Single Inhibitor Destroyed
 - Spawns about [ **`x4`** Super Minions | **`x8`** Cannons | **`x4`** Melee Minions | **`x6`** Casters ]
 
