@@ -10,16 +10,20 @@
 - Her E Gives her **`120`** + **`235%`** AP as Mixed Shield for **`3`** Seconds
 - If you have exactly or more **`250%`** Crit Chance, your Q does **`6969`** True Damage.
 
-## Shaco
-- His Q Gives **`75%`** **TRUE-RESIST** for **`3.5`** Seconds
-- His Q No longer gives Invisibility
-
 ## Gragas
 - His Passive now Heals with Every Ability use **`50`** + **`10%`** AP + **`1.5%`** of Max Health Health & Increase Max Health by **`0.5%`** of Max Health
 - His E now Deals **`85`** + **`75`** Per Level + **`100%`** AP as Magic Damage And Stuns for **`2.5`** Seconds + AOE Damage & is Gonna cast GragasW Buff. for **`5`** Seconds
 - His W Charging grants him Invurnerable & Untargetable till W is charged
 - His W-On Hit now Deals **`125`** + **`65%`** AP as Magic Damage AOE
 - His R now Deals **`500`** + **`150%`** AP as Magic Damage & Stuns for **`3`** Seconds
+
+## Diana
+- Her Health / Armor / Magic Resist Per Level are Increased
+- Her E now Stuns for **`1.0`** Seconds
+- Her R now Stuns for **`0.75`** Second
+- Her W Gives her **`120`** + **`235%`** AD + **`155%`** AP as Mixed Shield for **`4`** Seconds
+- Her W makes her Ranged and AA deals **`100`** + **`40%`** AD + **`15%`** AP as True Damage & Gives **`120%`** Attack Speed for **`4`** Seconds
+- Her W also Resets E & R Ability if they are on Cooldown
 
 ## Cho'Gath
 - Your Q no longer Stuns
@@ -57,13 +61,9 @@
 ## Nasus
 - His Q now Stacks **`12`** instead of **`3`**
 
-## Diana
-- Her Health / Armor / Magic Resist Per Level are Increased
-- Her E now Stuns for **`1.0`** Seconds
-- Her R now Stuns for **`0.75`** Second
-- Her W Gives her **`120`** + **`235%`** AD + **`155%`** AP as Mixed Shield for **`4`** Seconds
-- Her W makes her Ranged and AA deals **`100`** + **`40%`** AD + **`15%`** AP as True Damage & Gives **`120%`** Attack Speed for **`4`** Seconds
-- Her W also Resets E & R Ability if they are on Cooldown
+## Shaco
+- His Q Gives **`75%`** **TRUE-RESIST** for **`3.5`** Seconds
+- His Q No longer gives Invisibility
 
 ## Volibear
 - His Base Stats per Level is Increased
