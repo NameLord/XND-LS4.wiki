@@ -7,7 +7,7 @@
 - Her Q does **`[ 20 | 120 | 235 | 450 | 850 ]`** + **`130%`** Total AD Physical Damage
 - Her W Stuns for **`4`** Seconds
 - Her W Also Bleed for **`[ 95 | 245 | 650 | 900 | 999 ]`** Magical Damage for the Duration of the Stun.
-- Her E Makes her Invurnerable & Untargetable for **`2`** Seconds
+- Her E Gives her **`120`** + **`235%`** AP as Mixed Shield for **`3`** Seconds
 - If you have exactly or more **`250%`** Crit Chance, your Q does **`6969`** True Damage.
 
 ## Shaco
@@ -64,6 +64,7 @@
 - Her E now Stuns for **`2.5`** Seconds
 - Her R now Stuns for **`1`** Second
 - Her R now Makes her Invurnerable & Untargetable for **`2`** Seconds
+- Her W Gives her **`90`** + **`175%`** + **`120%`** AP as Mixed Shield for **`4`** Seconds
 - Her W makes her Ranged and AA deals **`100`** + **`40%`** AD + **`15%`** AP as True Damage & Gives **`120%`** Attack Speed for **`4`** Seconds
 - Her W also Resets E & R Ability if they are on Cooldown
 
