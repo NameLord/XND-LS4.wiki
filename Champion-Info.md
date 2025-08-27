@@ -37,7 +37,7 @@
 - His Q Resets his E if its on Cooldown
 - His Q Makes him Invurnerable & Untargetable for **`2`** Seconds
 - His E now Deals **`95`** + **`70`** Per level + Total AP
-- His E now Shields you for **`140`** + **`60%`** AP
+- His E now Shields you for **`140`** + **`60%`** AP for **`5`** Seconds
 - His E now Stuns for **`1`** Second
 - His E no longer slows
 
