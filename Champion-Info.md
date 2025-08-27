@@ -72,6 +72,7 @@
 - Stacking on Minions instead of Normal Stack, Give **`10`** AP | On Champions give **`150`** AP
 
 ## Pantheon
+- His Q Shields you for **`90`** + **`120%`** AD for **`3`** Seconds
 - W Stun: Instead of **`1`** Second Stun, Give **`2.5`** Seconds.
 
 ## Darius
