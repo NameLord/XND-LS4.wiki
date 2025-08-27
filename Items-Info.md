@@ -50,7 +50,7 @@
 - Needs Feedback, Doesn't have any effects but i don't have any ideas for custom efffect.
 
 ## Stattik Shiv
-- After charging to **`100`** Deal **`100`** + **`25%`** AP + **`10%`** AD + **`1.5%`** Max Health Magic Damage up to **`3`** Targets & Grant **`40%`** Movement Speed for **`1`** Second
+- After charging to **`100`** Deal **`100`** + **`25%`** AP + **`10%`** AD + **`1.5%`** Max Health Magic Damage up to **`3`** Targets
 
 ## Rabadon's Deathcap
 - [Removed] No longer grants AP on bought
