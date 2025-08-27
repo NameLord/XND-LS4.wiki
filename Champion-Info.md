@@ -61,10 +61,9 @@
 
 ## Diana
 - Her Health / Armor / Magic Resist Per Level are Increased
-- Her E now Stuns for **`2.5`** Seconds
-- Her R now Stuns for **`1`** Second
-- Her R now Makes her Invurnerable & Untargetable for **`2`** Seconds
-- Her W Gives her **`90`** + **`175%`** + **`120%`** AP as Mixed Shield for **`4`** Seconds
+- Her E now Stuns for **`1.0`** Seconds
+- Her R now Stuns for **`0.75`** Second
+- Her W Gives her **`120`** + **`235%`** + **`155%`** AP as Mixed Shield for **`4`** Seconds
 - Her W makes her Ranged and AA deals **`100`** + **`40%`** AD + **`15%`** AP as True Damage & Gives **`120%`** Attack Speed for **`4`** Seconds
 - Her W also Resets E & R Ability if they are on Cooldown
 
